@@ -117,10 +117,8 @@ export const ToolPageShell: React.FC<ToolPageShellProps> = ({
         {children}
       </section>
 
-      {/* Zero-CLS AdSlot Placement */}
-      <section aria-label="Pariwara Sponsor" className="my-8">
-        <AdSlot slotId={adSlotId} format="in-feed" />
-      </section>
+      {/* Zero-CLS AdSlot Placement (hidden until AdSense approved) */}
+      <AdSlot slotId={adSlotId} format="in-feed" />
 
       {/* Authoritative Thick Content in Native Details Dropdowns */}
       <section aria-label="Panduan dan Analisis Mendalam">

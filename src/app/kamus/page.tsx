@@ -188,10 +188,8 @@ export default function KamusPage() {
         {/* Client Interactive Search & Dictionary Grid */}
         <KamusClient terms={MOCK_KAMUS} />
 
-        {/* AdSense In-Feed AdSlot */}
-        <section aria-label="Pariwara Sponsor" className="my-10">
-          <AdSlot slotId="kamus-directory-bottom" format="banner" />
-        </section>
+        {/* AdSense In-Feed AdSlot (hidden until AdSense approved) */}
+        <AdSlot slotId="kamus-directory-bottom" format="banner" />
 
         {/* Authoritative Thick Content in Native Details Dropdowns */}
         <ThickContentSection

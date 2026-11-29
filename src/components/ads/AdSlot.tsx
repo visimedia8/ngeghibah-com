@@ -15,10 +15,12 @@ export const AdSlot: React.FC<AdSlotProps> = ({
   className = '',
   adClient = process.env.NEXT_PUBLIC_ADSENSE_CLIENT || 'ca-pub-4090835276472949',
 }) => {
+  const isAdSenseEnabled = process.env.NEXT_PUBLIC_ADSENSE_ENABLED === 'true';
   const adRef = useRef<HTMLDivElement>(null);
   const pushedRef = useRef(false);
 
   useEffect(() => {
+    if (!isAdSenseEnabled) return;
     // Safely initialize AdSense if script is present on window
     try {
       if (typeof window !== 'undefined' && (window as any).adsbygoogle && !pushedRef.current) {
@@ -28,7 +30,12 @@ export const AdSlot: React.FC<AdSlotProps> = ({
     } catch {
       // Ignore adsbygoogle errors
     }
-  }, []);
+  }, [isAdSenseEnabled]);
+
+  // Hide ad placeholders completely before AdSense approval
+  if (!isAdSenseEnabled) {
+    return null;
+  }
 
   // Format height mappings to guarantee 0 CLS
   const heightClasses = {

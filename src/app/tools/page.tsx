@@ -303,10 +303,8 @@ export default function ToolsHubPage() {
           </Link>
         </section>
 
-        {/* AdSense In-Feed AdSlot */}
-        <section aria-label="Pariwara Sponsor" className="my-8">
-          <AdSlot slotId="tools-hub-infeed" format="in-feed" />
-        </section>
+        {/* AdSense In-Feed AdSlot (hidden until AdSense approved) */}
+        <AdSlot slotId="tools-hub-infeed" format="in-feed" />
 
         {/* Authoritative Thick Content Sections (Clickable Dropdowns) */}
         <ThickContentSection
