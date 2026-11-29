@@ -95,23 +95,68 @@ export const Footer = () => {
             </ul>
           </div>
 
-          {/* Categories Column */}
-          <div className="space-y-3">
-            <h4 className="text-xs font-mono uppercase tracking-wider text-neon-pink font-bold">
-              KATEGORI POP-KULTUR
-            </h4>
-            <ul className="space-y-2 text-xs">
-              {categoryLinks.map((link) => (
-                <li key={link.label}>
-                  <Link
-                    href={link.href}
-                    className="text-slate-400 hover:text-white hover:underline transition-colors block py-1"
-                  >
-                    {link.label}
+          {/* Categories & Tools Column */}
+          <div className="space-y-4">
+            <div>
+              <h4 className="text-xs font-mono uppercase tracking-wider text-neon-pink font-bold mb-2">
+                KATEGORI POP-KULTUR
+              </h4>
+              <ul className="space-y-1.5 text-xs">
+                {categoryLinks.map((link) => (
+                  <li key={link.label}>
+                    <Link
+                      href={link.href}
+                      className="text-slate-400 hover:text-white hover:underline transition-colors block py-0.5"
+                    >
+                      {link.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="pt-3 border-t border-slate-800/60">
+              <h4 className="text-xs font-mono uppercase tracking-wider text-neon-cyan font-bold mb-2">
+                TOOLS & FORENSIK
+              </h4>
+              <ul className="space-y-1.5 text-xs">
+                <li>
+                  <Link href="/tools" className="text-neon-pink font-semibold hover:underline block py-0.5">
+                    Koleksi Semua Tools ➔
                   </Link>
                 </li>
-              ))}
-            </ul>
+                <li>
+                  <Link href="/tools/kalkulator-rate-card" className="text-slate-400 hover:text-white hover:underline block py-0.5">
+                    Kalkulator Rate Card
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/tools/cek-engagement-rate" className="text-slate-400 hover:text-white hover:underline block py-0.5">
+                    Cek Engagement Rate
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/tools/cek-keaslian-foto" className="text-slate-400 hover:text-white hover:underline block py-0.5">
+                    Cek Keaslian Foto (ELA)
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/tools/peta-circle-seleb" className="text-slate-400 hover:text-white hover:underline block py-0.5">
+                    Peta Circle Selebritas
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/tools/hoax-decoder" className="text-slate-400 hover:text-white hover:underline block py-0.5">
+                    Hoax & Clickbait Decoder
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/tools/generator-klarifikasi" className="text-slate-400 hover:text-white hover:underline block py-0.5">
+                    Generator Klarifikasi Satir
+                  </Link>
+                </li>
+              </ul>
+            </div>
           </div>
 
           {/* Newsletter Box */}

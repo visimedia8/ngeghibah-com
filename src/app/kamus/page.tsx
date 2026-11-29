@@ -1,51 +1,35 @@
-'use client';
-
-import React, { useState, useMemo } from 'react';
+import React from 'react';
+import type { Metadata } from 'next';
 import Link from 'next/link';
-import {
-  BookOpen,
-  Search,
-  AlertTriangle,
-  ShieldCheck,
-  CheckCircle2,
-  Sparkles,
-  Share2,
-  ChevronRight,
-  HelpCircle,
-  Flame,
-} from 'lucide-react';
+import { BookOpen, ChevronRight, ShieldCheck } from 'lucide-react';
 import { MOCK_KAMUS } from '@/data/kamusData';
-import { KamusEntry } from '@/types';
 import { AdSlot } from '@/components/ads/AdSlot';
+import { KamusClient } from '@/components/kamus/KamusClient';
+import { ThickContentSection } from '@/components/tools/ThickContentSection';
+
+export const metadata: Metadata = {
+  title: 'Kamus Istilah Ghibah, Slang Medsos & Pop-Kultur | NgeGhibah',
+  description:
+    'Glosarium resmi istilah bahasa gaul internet, slang drama selebritas, etika jejak digital, dan analisis risiko hukum UU ITE di Indonesia.',
+  alternates: {
+    canonical: 'https://ngeghibah.com/kamus',
+  },
+  openGraph: {
+    title: 'Kamus Istilah Pop-Kultur & Ghibah Nusantara | NgeGhibah.com',
+    description:
+      'Pahami 40+ kosakata drama internet: Blind Item, Spill, Cegil, Receipts, hingga batas hukum pers dan UU ITE.',
+    url: 'https://ngeghibah.com/kamus',
+    siteName: 'NgeGhibah.com',
+    type: 'website',
+  },
+};
 
 export default function KamusPage() {
-  const [selectedCategory, setSelectedCategory] = useState<string>('semua');
-  const [searchQuery, setSearchQuery] = useState<string>('');
+  const directAnswer =
+    'Kamus Istilah Ghibah & Pop-Kultur NgeGhibah adalah glosarium referensi resmi yang membedah lebih dari 40 kosakata tren media sosial Indonesia, etimologi slang internet (seperti "Blind Item", "Receipts", "Spill", dan "Cegil"), taktik publisitas showbiz, serta analisis risiko delik hukum pencemaran nama baik berdasarkan Pasal 27A UU ITE dan Pedoman Pemberitaan Media Siber Dewan Pers.';
 
-  const categories = [
-    { id: 'semua', label: 'Semua Istilah' },
-    { id: 'Slang Warganet', label: 'Slang Warganet' },
-    { id: 'Industri Media', label: 'Industri Media' },
-    { id: 'Hukum & Verifikasi', label: 'Hukum & Verifikasi' },
-    { id: 'Fandom & K-Pop', label: 'Fandom & K-Pop' },
-  ];
-
-  const filteredTerms = useMemo(() => {
-    return MOCK_KAMUS.filter((item) => {
-      const matchCat =
-        selectedCategory === 'semua' || item.category === selectedCategory;
-      const q = searchQuery.trim().toLowerCase();
-      const matchQuery =
-        !q ||
-        item.term.toLowerCase().includes(q) ||
-        item.shortDef.toLowerCase().includes(q) ||
-        item.fullDef.toLowerCase().includes(q);
-      return matchCat && matchQuery;
-    });
-  }, [selectedCategory, searchQuery]);
-
-  // DefinedTermSet JSON-LD Schema for SEO
-  const jsonLd = {
+  // DefinedTermSet JSON-LD Schema for Semantic Search Engines
+  const termSetJsonLd = {
     '@context': 'https://schema.org',
     '@type': 'DefinedTermSet',
     name: 'Kamus Istilah Pop-Kultur & Ghibah Nusantara',
@@ -60,11 +44,99 @@ export default function KamusPage() {
     })),
   };
 
+  const thickSections = [
+    {
+      id: 'evolusi-slang-internet',
+      title: 'Evolusi Bahasa Gaul Internet Indonesia: Dari Era Kaskus, X (Twitter), hingga Algoritma TikTok',
+      badge: 'Linguistik Digital',
+      defaultOpen: true,
+      content: (
+        <div className="space-y-4">
+          <p>
+            Perkembangan bahasa slang di ruang siber Indonesia mencerminkan transformasi platform komunikasi yang dominan pada setiap zamannya. Pada era forum Kaskus (dekade 2000-an), kosakata komunitas internet didominasi oleh istilah transaksi dan forum seperti <em>&quot;Pertamax&quot;</em>, <em>&quot;Cendol&quot;</em>, dan <em>&quot;Mimin/Momod&quot;</em>.
+          </p>
+          <p>
+            Ketika pusat percakapan berpindah ke platform mikroblog X (Twitter) dan Instagram pada dekade 2010-an, bahasa slang bertransformasi menjadi alat diskursus sosial. Istilah serapan bahasa Inggris seperti <em>&quot;Spill the Tea&quot;</em> (membongkar rahasia) dan <em>&quot;Receipts&quot;</em> (bukti tangkapan layar) menjadi istilah baku warganet saat membicarakan dinamika figur publik.
+          </p>
+          <p>
+            Di era algoritma video vertikal TikTok kontemporer (2020-an hingga 2026), perputaran istilah baru berlangsung dalam hitungan hari. Slang seperti <em>&quot;Cegil&quot;</em> (cewek gila / obsesif), <em>&quot;Delulu&quot;</em> (delusional), dan <em>&quot;Red Flag&quot;</em> diadopsi secara luas oleh generasi Z dan milenial sebagai label kepribadian dan instrumen kritik sosial.
+          </p>
+        </div>
+      ),
+    },
+    {
+      id: 'delik-hukum-istilah',
+      title: 'Delik Hukum UU ITE di Balik Istilah "Spill Teh", "Blind Item", dan "Receipts"',
+      badge: 'Analisis Yuridis',
+      defaultOpen: false,
+      content: (
+        <div className="space-y-4">
+          <p>
+            Banyak warganet mengira bahwa menyamarkan identitas subjek menggunakan teknik <em>Blind Item</em> (misalnya hanya menyebutkan inisial nama atau ciri-ciri profesi) dapat melepaskan mereka dari jerat hukum. Pandangan ini adalah kekeliruan fatal dalam penegakan hukum siber di Indonesia:
+          </p>
+          <ul className="list-disc pl-5 space-y-2 text-xs sm:text-sm">
+            <li>
+              <strong>Yurisprudensi Pengenalan Identitas:</strong> Berdasarkan putusan pengadilan pidana ITE, jika ciri-ciri yang disebutkan dalam <em>Blind Item</em> sudah cukup mengarahkan opini publik kepada satu individu spesifik dan menyebabkan pencemaran nama baik, unsur Pasal 27A UU ITE tetap terpenuhi.
+            </li>
+            <li>
+              <strong>Penyebaran Bukti Privat (Doxing):</strong> Mengunggah tangkapan layar (<em>receipts</em>) obrolan privat tanpa persetujuan para pihak dapat dikategorikan sebagai pelanggaran perlindungan data pribadi dan pelanggaran hak privasi.
+            </li>
+          </ul>
+          <p>
+            Untuk memverifikasi apakah suatu tangkapan layar chat adalah rekayasa atau otentik, gunakan instrumen <Link href="/tools/cek-keaslian-foto" className="text-neon-amber underline hover:text-white">Cek Keaslian Foto (ELA Forensik)</Link> dan pelajari hak klarifikasi di <Link href="/hak-jawab" className="text-emerald-400 underline hover:text-white">Permohonan Hak Jawab</Link>.
+          </p>
+        </div>
+      ),
+    },
+    {
+      id: 'kritik-vs-cyberbullying',
+      title: 'Garis Batas Etis: Membedakan Kritik Karya dari Perundungan Siber (Cyberbullying)',
+      badge: 'Etika Media',
+      defaultOpen: false,
+      content: (
+        <div className="space-y-4">
+          <p>
+            Salah satu tantangan terbesar jurnalisme pop-kultur modern adalah memisahkan ulasan kritis terhadap kualitas karya seorang artis dari serangan personal (<em>ad hominem</em>).
+          </p>
+          <p>
+            Redaksi NgeGhibah memegang pedoman ketat: kritik terhadap kemampuan akting, vokal musik, atau strategi bisnis kreator dilindungi oleh kebebasan berekspresi. Namun, perundungan terhadap fisik (<em>body shaming</em>), spekulasi tanpa dasar mengenai moralitas ruang privat, dan penghasutan massa untuk memboikot tanpa bukti hukum melanggar <Link href="/pedoman-media-siber" className="text-neon-cyan underline hover:text-white">Pedoman Pemberitaan Media Siber</Link>.
+          </p>
+          <p>
+            Bagi warganet yang ingin menguji keabsahan sebuah narasi viral, kami menyediakan instrumen verifikasi <Link href="/tools/hoax-decoder" className="text-rose-400 underline hover:text-white">Anti-Clickbait & Hoax Decoder</Link>.
+          </p>
+        </div>
+      ),
+    },
+  ];
+
+  const faqs = [
+    {
+      question: 'Apakah istilah dalam Kamus NgeGhibah ini terus diperbarui?',
+      answer:
+        'Ya. Tim redaksi dan analis bahasa digital NgeGhibah secara rutin mendokumentasikan istilah-istilah slang dan taksonomi baru yang muncul di platform media sosial X, TikTok, dan forum komunitas.',
+    },
+    {
+      question: 'Bagaimana cara mengusulkan istilah baru untuk dimasukkan ke kamus?',
+      answer:
+        'Warganet dapat mengirimkan usulan kata baru beserta contoh konteks penggunaannya melalui formulir Kontak Kami atau melalui mention di media sosial resmi redaksi.',
+    },
+    {
+      question: 'Apa arti tingkatan risiko hukum (Tinggi, Sedang, Rendah) pada setiap istilah?',
+      answer:
+        'Tingkatan risiko menandakan potensi jeratan delik pidana UU ITE (pencemaran nama baik, fitnah, pelanggaran privasi) jika istilah tersebut digunakan secara sembarangan oleh warganet di ruang publik digital.',
+    },
+    {
+      question: 'Apakah seluruh istilah di kamus ini memiliki padanan bahasa Indonesia resmi?',
+      answer:
+        'Sebagian besar merupakan istilah gaul (slang) atau serapan budaya pop internasional yang belum dibakukan dalam KBBI, namun memiliki arti fungsional yang sangat dipahami oleh komunitas internet Indonesia.',
+    },
+  ];
+
   return (
     <>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(termSetJsonLd) }}
       />
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
@@ -88,11 +160,15 @@ export default function KamusPage() {
             <h1 className="font-display font-extrabold text-3xl sm:text-5xl text-white tracking-tight leading-tight">
               Kamus Istilah Ghibah & Slang Pop-Kultur
             </h1>
-            <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
-              Panduan lengkap memahami kosakata drama warganet, taktik showbiz industri hiburan,
-              hingga risiko delik hukum UU ITE di balik setiap istilah viral. Kupas tuntas agar
-              tidak tersesat dalam perang narasi medsos.
-            </p>
+
+            {/* Direct Answer Block (Koray Semantic SEO Compliance) */}
+            <div className="p-4 sm:p-5 rounded-2xl bg-obsidian-deep/80 border border-neon-cyan/20 text-slate-300 text-xs sm:text-sm leading-relaxed">
+              <div className="flex items-center gap-2 text-neon-cyan text-xs font-mono font-bold uppercase tracking-wider mb-2">
+                <ShieldCheck className="w-4 h-4 text-emerald-400" />
+                <span>DUDUK PERKARA & DEFINISI FORMAL</span>
+              </div>
+              <p>{directAnswer}</p>
+            </div>
 
             {/* Quick Metrics */}
             <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-4 border-t border-slate-800/80 text-xs font-mono text-slate-400">
@@ -109,168 +185,21 @@ export default function KamusPage() {
           </div>
         </header>
 
-        {/* Search & Filter Toolbar */}
-        <section className="mb-8 space-y-4">
-          <div className="flex flex-col md:flex-row gap-3 items-stretch md:items-center justify-between">
-            {/* Search Input */}
-            <div className="relative flex-1 max-w-md">
-              <Search className="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2 text-neon-cyan" />
-              <input
-                type="text"
-                placeholder="Cari istilah gaul (misal: Blind Item, Spill, Cegil, Receipts)..."
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full bg-velvet border border-slate-700/80 rounded-xl pl-10 pr-4 py-2.5 text-xs sm:text-sm text-white placeholder-slate-400 focus:outline-none focus:border-neon-pink focus:ring-1 focus:ring-neon-pink"
-              />
-              {searchQuery && (
-                <button
-                  onClick={() => setSearchQuery('')}
-                  className="absolute right-3 top-1/2 -translate-y-1/2 text-xs text-slate-400 hover:text-white"
-                >
-                  ✕
-                </button>
-              )}
-            </div>
+        {/* Client Interactive Search & Dictionary Grid */}
+        <KamusClient terms={MOCK_KAMUS} />
 
-            {/* Category Pills */}
-            <div className="flex flex-wrap gap-1.5 sm:gap-2">
-              {categories.map((cat) => (
-                <button
-                  key={cat.id}
-                  onClick={() => setSelectedCategory(cat.id)}
-                  className={`min-h-[38px] px-3.5 py-1.5 rounded-xl text-xs font-mono font-medium transition-all cursor-pointer ${
-                    selectedCategory === cat.id
-                      ? 'bg-neon-pink text-white font-bold shadow-neon-pink'
-                      : 'bg-velvet border border-slate-800 text-slate-300 hover:text-white hover:border-slate-700'
-                  }`}
-                >
-                  {cat.label}
-                </button>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Dictionary Entries Grid */}
-        <section className="space-y-6">
-          <div className="flex items-center justify-between text-xs font-mono text-slate-400">
-            <span>Menampilkan {filteredTerms.length} Istilah Pop-Kultur</span>
-            {selectedCategory !== 'semua' && (
-              <span className="text-neon-cyan">Filter: {selectedCategory}</span>
-            )}
-          </div>
-
-          {filteredTerms.length > 0 ? (
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              {filteredTerms.map((item) => {
-                const isHighRisk = item.legalRisk.includes('Tinggi');
-                const isMedRisk = item.legalRisk.includes('Sedang');
-
-                return (
-                  <article
-                    key={item.id}
-                    id={item.slug}
-                    className="p-6 sm:p-7 rounded-3xl bg-velvet/60 border border-slate-800 hover:border-slate-700 transition-all shadow-lg flex flex-col justify-between"
-                  >
-                    <div>
-                      {/* Top Badges */}
-                      <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-                        <span className="text-[11px] font-mono font-bold uppercase tracking-wider px-2.5 py-1 rounded-lg bg-obsidian-deep border border-slate-700 text-neon-cyan">
-                          {item.category}
-                        </span>
-
-                        {/* Risk Badge */}
-                        <div
-                          className={`text-[10px] font-mono px-2.5 py-0.5 rounded-full flex items-center gap-1 font-semibold ${
-                            isHighRisk
-                              ? 'bg-rose-950/60 text-rose-400 border border-rose-800/40'
-                              : isMedRisk
-                              ? 'bg-amber-950/60 text-amber-400 border border-amber-800/40'
-                              : 'bg-emerald-950/60 text-emerald-400 border border-emerald-800/40'
-                          }`}
-                        >
-                          {isHighRisk ? (
-                            <AlertTriangle className="w-3 h-3" />
-                          ) : isMedRisk ? (
-                            <AlertTriangle className="w-3 h-3" />
-                          ) : (
-                            <ShieldCheck className="w-3 h-3" />
-                          )}
-                          <span>Risiko: {item.legalRisk}</span>
-                        </div>
-                      </div>
-
-                      {/* Headword Term */}
-                      <h2 className="font-display font-extrabold text-2xl text-white mb-2 tracking-tight">
-                        {item.term}
-                      </h2>
-
-                      {/* Short Definition */}
-                      <p className="text-sm font-medium text-neon-pink/90 mb-4 leading-snug">
-                        {item.shortDef}
-                      </p>
-
-                      {/* Full Explanation */}
-                      <p className="text-xs sm:text-sm text-slate-300 leading-relaxed mb-4">
-                        {item.fullDef}
-                      </p>
-
-                      {/* Context & Real World Example */}
-                      <div className="space-y-2 pt-3 border-t border-slate-800/80 text-xs">
-                        <div className="p-3 rounded-xl bg-obsidian-deep/80 border border-slate-800">
-                          <span className="font-mono text-neon-cyan font-bold block mb-1">
-                            KONTEKS PENGGUNAAN DI MEDSOS:
-                          </span>
-                          <span className="text-slate-300 leading-relaxed">
-                            {item.contextUsage}
-                          </span>
-                        </div>
-
-                        <div className="p-3 rounded-xl bg-obsidian-deep/50 border border-slate-800">
-                          <span className="font-mono text-slate-400 font-bold block mb-1">
-                            CONTOH KASUS INDUSTRI:
-                          </span>
-                          <span className="text-slate-300 italic">
-                            "{item.realWorldExample}"
-                          </span>
-                        </div>
-                      </div>
-                    </div>
-
-                    {/* Bottom Action Footer */}
-                    <div className="mt-5 pt-4 border-t border-slate-800 flex items-center justify-between text-xs font-mono text-slate-400">
-                      <Link
-                        href={`/kategori/seleb-lokal`}
-                        className="text-slate-400 hover:text-white transition-colors flex items-center gap-1"
-                      >
-                        <span>Lihat Kasus Terkait</span>
-                        <ChevronRight className="w-3 h-3" />
-                      </Link>
-                      <span className="text-[10px] text-slate-500 font-mono">
-                        #{item.slug}
-                      </span>
-                    </div>
-                  </article>
-                );
-              })}
-            </div>
-          ) : (
-            <div className="py-16 text-center rounded-3xl bg-velvet/40 border border-slate-800 text-slate-400 space-y-2">
-              <HelpCircle className="w-8 h-8 mx-auto text-slate-500" />
-              <p className="font-mono text-sm">
-                Istilah "{searchQuery}" belum terdaftar di kamus ini.
-              </p>
-              <p className="text-xs text-slate-500">
-                Punya usulan kata gaul atau slang baru? Ajukan via kanal kontak resmi redaksi.
-              </p>
-            </div>
-          )}
-        </section>
-
-        {/* AdSlot */}
-        <div className="my-10">
+        {/* AdSense In-Feed AdSlot */}
+        <section aria-label="Pariwara Sponsor" className="my-10">
           <AdSlot slotId="kamus-directory-bottom" format="banner" />
-        </div>
+        </section>
+
+        {/* Authoritative Thick Content in Native Details Dropdowns */}
+        <ThickContentSection
+          title="Panduan Linguistik, Sosiologi Internet & Mitigasi Risiko Hukum"
+          subtitle="Kupas tuntas evolusi slang media sosial, konsekuensi delik Pasal 27A UU ITE, dan batasan etis kebebasan berekspresi di ruang digital."
+          sections={thickSections}
+          faqs={faqs}
+        />
       </div>
     </>
   );

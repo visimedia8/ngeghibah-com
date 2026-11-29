@@ -10,6 +10,13 @@ export const onRequestGet = async (context: { request: Request; env: Env }) => {
 
   const staticUrls = [
     { loc: '', changefreq: 'daily', priority: '1.0' },
+    { loc: '/tools', changefreq: 'daily', priority: '0.9' },
+    { loc: '/tools/kalkulator-rate-card', changefreq: 'weekly', priority: '0.9' },
+    { loc: '/tools/cek-engagement-rate', changefreq: 'weekly', priority: '0.9' },
+    { loc: '/tools/cek-keaslian-foto', changefreq: 'weekly', priority: '0.9' },
+    { loc: '/tools/peta-circle-seleb', changefreq: 'weekly', priority: '0.8' },
+    { loc: '/tools/hoax-decoder', changefreq: 'weekly', priority: '0.8' },
+    { loc: '/tools/generator-klarifikasi', changefreq: 'weekly', priority: '0.8' },
     { loc: '/seleb', changefreq: 'daily', priority: '0.8' },
     { loc: '/kamus', changefreq: 'weekly', priority: '0.8' },
     { loc: '/kategori/seleb-lokal', changefreq: 'daily', priority: '0.8' },

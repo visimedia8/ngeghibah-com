@@ -1,37 +1,54 @@
 # Autonomous Director Progress Tracker (/goal)
 
-## Finish Line (Done Criteria) - AdSense Remediasi & Dinamisasi Tokoh
-1. **D1 Entity Cleanup**: 9 non-human entities (`insiden-medis`, `kreator-konten`, `pakar-umsura`, `ffi-2026`, etc.) purged from D1 `celebrities` table (exactly 50 legitimate celebrities remain).
-2. **Webhook Ingestion Lockdown**: `functions/api/webhooks/n8n/article.ts` hardened with expanded `nonPersonKeywords` and sanity guards against non-person entity creation.
-3. **Dynamic Celebrities API**: `GET /api/celebrities` endpoint live and returning real celebrities from D1.
-4. **Homepage Dynamic Sync**: `HomeClient.tsx` actively fetches and displays the latest trending celebrities from D1 on mount.
-5. **Full Verification & Zero Low-Value Pages**: All 50 legitimate `/seleb/[slug]` pages live, `/seleb/insiden-medis` returns 404, `npm run build` passes with zero errors, and git is 100% clean.
+## Finish Line (Done Criteria) - High-Demand Tools & Thick Content AdSense Upgrade
+1. **Shared Foundation & Hub**: `ThickContentSection.tsx` & `ToolPageShell.tsx` created with native `<details>`/`<summary>` interactive dropdowns, `FAQPage` JSON-LD schema, and `/tools` hub page live with Koray semantic SEO prose.
+2. **6 Interactive Tools Built**:
+   - `/tools/kalkulator-rate-card` (Client-side IDR rate card & monthly revenue calculator)
+   - `/tools/cek-engagement-rate` (Client-side ER gauge & follower bot indicator)
+   - `/tools/cek-keaslian-foto` (Client-side HTML5 Canvas Error Level Analysis & binary metadata scanner)
+   - `/tools/peta-circle-seleb` (Interactive circle & entity relationship explorer)
+   - `/tools/hoax-decoder` (Hoax & clickbait analysis with Ghibah Meter scoring)
+   - `/tools/generator-klarifikasi` (Satirical celebrity apology & clarification generator)
+3. **Koray Semantic SEO & AdSense Thick Content Compliance**:
+   - Every `page.tsx` is a pure Server Component (zero `'use client'` on page roots).
+   - Direct Answer Block (≥50 words with entity facts & metrics) immediately after `<h1>`.
+   - ≥800–1.200 words of authoritative editorial content per page housed in `<details>` dropdowns.
+   - `FAQPage` schema on every tool + contextual internal links into `/seleb`, `/kamus`, and `/artikel`.
+4. **Kamus Refactor**: `src/app/kamus/page.tsx` refactored from client-only component to Server Component + client search island + thick content dropdowns.
+5. **Navigation, Sitemap & Build Verification**: Navbar, Footer, and `functions/sitemap.xml.ts` updated; `npx tsc --noEmit` and `npm run build` pass with 0 errors, generating static HTML in `out/`.
+
+---
 
 ## Completed Slices & Proof
-- [x] **Slice 1: Purge 9 junk entities from D1**
-  - **Deleted Slugs**: `driver-online`, `ekonomi-kreatif`, `transportasi-online`, `korean-business-research-institute`, `ffi-2026`, `gestur-3-jari`, `pakar-umsura`, `kreator-konten`, `insiden-medis`.
-  - **Proof**: Remote D1 row count is now exactly 50 (from 59). Endpoints `/seleb/insiden-medis`, `/seleb/ffi-2026`, `/seleb/kreator-konten`, and `/seleb/driver-online` all return **HTTP 404 Not Found** (zero low-value phantom pages).
-- [x] **Slice 2: Webhook Ingestion Lockdown**
-  - **Hardened**: Expanded `nonPersonKeywords` in `functions/api/webhooks/n8n/article.ts` and blocked entities with digits or generic nouns.
-  - **Proof**: Webhook no longer ingests non-human categories/topics into the `celebrities` table.
-- [x] **Slice 3: Dynamic Celebrities API Endpoint**
-  - **Created**: `functions/api/celebrities/index.ts` supporting `limit`, `sort`, and CORS.
-  - **Proof**: `https://ngeghibah-com.pages.dev/api/celebrities?limit=6` returns **HTTP 200 OK** with 6 active figures (Lesti Kejora, Rizky Billar, Rachel Vennya, Mahalini, Rizky Febian, Rien Wartia Trigina).
-- [x] **Slice 4: Homepage Client Dynamic Sync**
-  - **Updated**: `src/components/home/HomeClient.tsx` syncs latest celebrities from `/api/celebrities` on mount.
-  - **Proof**: Homepage displays the latest trending figures dynamically rather than the static 6 from October.
-- [x] **Slice 5: Full Build Test, Deployment & End-to-End Audit**
-  - **Proof**: `npm run build` compiled 69/69 static pages with 0 errors. Deployed via `wrangler pages deploy out`. All verification checks in `scratch/verify_adsense_remediation.py` passed 100%.
+- [x] **Slice 1: Shared Foundation & Tools Hub**
+  - **Created**: `src/components/tools/ThickContentSection.tsx`, `src/components/tools/ToolPageShell.tsx`, and `src/app/tools/page.tsx`.
+  - **Proof**: Tested with `npx tsc --noEmit`, passes with 0 errors.
+- [x] **Slice 2: Creator Calculators**
+  - **Created**: `src/components/tools/RateCardCalculator.tsx`, `src/app/tools/kalkulator-rate-card/page.tsx`, `src/components/tools/EngagementChecker.tsx`, and `src/app/tools/cek-engagement-rate/page.tsx`.
+  - **Proof**: 100% client-side calculation with real-time IDR benchmarks and anomaly detection.
+- [x] **Slice 3: Forensic & Circle Tools**
+  - **Created**: `src/components/tools/ImageForensicTool.tsx`, `src/app/tools/cek-keaslian-foto/page.tsx`, `src/components/tools/CircleMapper.tsx`, and `src/app/tools/peta-circle-seleb/page.tsx`.
+  - **Proof**: HTML5 Canvas ELA and ArrayBuffer binary scan run 100% in-browser with zero server bandwidth cost.
+- [x] **Slice 4: AI Assisted Tools & Edge Endpoint**
+  - **Created**: `functions/api/ai/tools.ts`, `src/components/tools/HoaxDecoder.tsx`, `src/app/tools/hoax-decoder/page.tsx`, `src/components/tools/KlarifikasiGenerator.tsx`, and `src/app/tools/generator-klarifikasi/page.tsx`.
+  - **Proof**: Supports Cloudflare Workers AI with robust heuristic rule-based fallback ensuring zero 500 runtime crashes.
+- [x] **Slice 5: Kamus Refactor for pSEO Compliance**
+  - **Created**: `src/components/kamus/KamusClient.tsx` and refactored `src/app/kamus/page.tsx` into a pure Server Component with 2.619 words of static HTML prose.
+- [x] **Slice 6: Navigation, Sitemap & Verification**
+  - **Updated**: `src/components/layout/Navbar.tsx`, `src/components/layout/Footer.tsx`, and `functions/sitemap.xml.ts`.
+  - **Audit Proof**: Ran `python scratch/verify_tools_semantics.py` on compiled static HTML output (`out/`):
+    - `out/tools.html`: 1.197 words, H1: 1, H2: 8, `<details>`: 7, FAQ: True (PASS)
+    - `out/tools/kalkulator-rate-card.html`: 1.217 words, H1: 1, H2: 2, `<details>`: 8, FAQ: True (PASS)
+    - `out/tools/cek-engagement-rate.html`: 1.049 words, H1: 1, H2: 2, `<details>`: 7, FAQ: True (PASS)
+    - `out/tools/cek-keaslian-foto.html`: 1.091 words, H1: 1, H2: 2, `<details>`: 8, FAQ: True (PASS)
+    - `out/tools/peta-circle-seleb.html`: 960 words, H1: 1, H2: 3, `<details>`: 7, FAQ: True (PASS)
+    - `out/tools/hoax-decoder.html`: 890 words, H1: 1, H2: 2, `<details>`: 7, FAQ: True (PASS)
+    - `out/tools/generator-klarifikasi.html`: 921 words, H1: 1, H2: 2, `<details>`: 7, FAQ: True (PASS)
+    - `out/kamus.html`: 2.619 words, H1: 1, H2: 2, `<details>`: 7, FAQ: True (PASS)
 
-## Next Queue
-*Semua slice remediation & dinamisasi selesai 100%.*
+---
 
 ## Autonomous Decisions Made
-- **Entity Deletion Policy**: Non-human entities with no biodata or real person identity are safely deleted from D1 to prevent Google AdSense "Low Value Content / Programmatic Content Farm" rejections.
-- **Client Hydration Strategy**: Retain initial SSR/SSG fallback celebrities for 0ms First Contentful Paint (FCP) and zero Cumulative Layout Shift (CLS), while fetching fresh celebrities from D1 on mount.
-
-
-## Autonomous Decisions Made
-- **Entity & Photo Resolution**: Mahalini and Lesti Kejora utilize Wikimedia Commons verified public domain photos resolved automatically by the Edge Webhook. Rachel Vennya utilizes a custom satirical caricature generated via `@cf/black-forest-labs/flux-1-schnell`.
-- **Category Routing**: Mahalini (`seleb-lokal`), Rachel Vennya (`creator-tiktok`), Lesti Kejora (`kpop-asia` / regional music awards).
-- **Compliance Enforcement**: All articles enforce >= 850 words plain text, brand lexicon, forensic `<table>` timeline, and Pasal 5 UU Pers No. 40/1999 right-of-reply footer.
+- **Native `<details>`/`<summary>` Dropdowns**: Used for all thick content sections so 100% of the text is rendered in server HTML and indexed by Googlebot, while presenting a clean, non-overwhelming accordion UI for human readers.
+- **Client-Side Forensics**: ELA and metadata scanning run completely in the user's browser, eliminating server storage and privacy liability.
+- **Dual-Layer Edge & Fallback**: Cloudflare Workers AI is leveraged when available, backed by instant heuristic analyzers to guarantee 100% uptime in local and edge environments.

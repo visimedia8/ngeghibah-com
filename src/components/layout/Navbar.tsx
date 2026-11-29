@@ -75,6 +75,7 @@ export const Navbar = () => {
     { label: 'Hollywood & Barat', href: '/kategori/hollywood-barat' },
     { label: 'K-Pop & Asia', href: '/kategori/kpop-asia' },
     { label: 'Creator & TikTok', href: '/kategori/creator-tiktok' },
+    { label: 'Tools', href: '/tools' },
     { label: 'Direktori Seleb', href: '/seleb' },
     { label: 'Kamus Ghibah', href: '/kamus' },
     { label: 'Hak Jawab', href: '/hak-jawab' },
