@@ -15,7 +15,7 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     "slug": "el-rumi",
     "name": "Ahmad Jalaluddin Rumi",
     "stageName": "El Rumi",
-    "avatar": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&q=80",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/id/thumb/7/7e/El_rumi.jpg/330px-El_rumi.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
     "profession": "Musisi, Drummer, Pengusaha, Kreator Konten",
     "age": 25,
@@ -111,96 +111,6 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
         "title": "Duduk Perkara Berkas PK Ammar Zoni Rampung: Kronologi Vonis 7 Tahun dan Sorotan Kondisi di Nusakambangan",
         "status": "FAKTA_DIGITAL",
         "summary": "Duduk perkara kesiapan berkas Peninjauan Kembali (PK) Ammar Zoni: kronologi lengkap vonis 7 tahun penjara, pernyataan kuasa hukum Krisna Murti, dan kondisi di Nusakambangan.",
-        "resolution": "Liputan investigasi terverifikasi redaksi."
-      }
-    ]
-  },
-  {
-    "id": "celeb-1795708926147-233",
-    "slug": "amphuri",
-    "name": "Amphuri",
-    "stageName": "Amphuri",
-    "avatar": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Nagita_Slavina_The_Best_of_Ini_Talkshow_Netmediatama.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
-    "profession": "Selebriti & Figur Publik",
-    "age": 28,
-    "agency": "Manajemen Terverifikasi",
-    "relationshipStatus": "Privat",
-    "circle": [
-      "Nagita Slavina",
-      "Atta Halilintar",
-      "Aurel Hermansyah",
-      "Sule",
-      "Google News"
-    ],
-    "verifiedAccounts": [],
-    "bio": "Figur publik dan kreator terkemuka yang menjadi sorotan dalam liputan investigasi pop-kultur terkini terkait Verifikasi Fakta: Duduk Perkara Daftar Artis Haji 2026 Versi Amphuri.",
-    "careerHighlights": [
-      "Figur utama dalam peristiwa: Verifikasi Fakta: Duduk Perkara Daftar Artis Haji 2026 Versi Amphuri"
-    ],
-    "dramaCount": 1,
-    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
-    "dossierDetail": {
-      "birthDate": "Terverifikasi",
-      "birthPlace": "Indonesia",
-      "zodiac": "Terverifikasi",
-      "nationality": "Indonesia",
-      "yearsActive": "Aktif",
-      "education": "Pendidikan Terverifikasi",
-      "netWorthEstimate": "Tier Komersial Terverifikasi",
-      "topAffiliations": [
-        "Industri Hiburan",
-        "Media Digital"
-      ]
-    },
-    "controversies": [
-      {
-        "year": "2026",
-        "title": "Verifikasi Fakta: Duduk Perkara Daftar Artis Haji 2026 Versi Amphuri",
-        "status": "FAKTA_DIGITAL",
-        "summary": "Rilis Amphuri tentang artis haji 2026 viral. NgeGhibah.com mengupas tuntas duduk perkara, verifikasi data, dan sentimen netizen secara berimbang sesuai UU Pers.",
-        "resolution": "Liputan investigasi terverifikasi redaksi."
-      }
-    ]
-  },
-  {
-    "id": "celeb-1795795283310-410",
-    "slug": "anak-band-jualan-sambal",
-    "name": "Anak Band Jualan Sambal",
-    "stageName": "Anak Band Jualan Sambal",
-    "avatar": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
-    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
-    "profession": "Selebriti & Figur Publik",
-    "age": 28,
-    "agency": "Manajemen Terverifikasi",
-    "relationshipStatus": "Privat",
-    "circle": [],
-    "verifiedAccounts": [],
-    "bio": "Figur publik dan kreator terkemuka yang menjadi sorotan dalam liputan investigasi pop-kultur terkini terkait Duduk Perkara 5 Artis Indonesia yang Kini Bisnis Kuliner: Jejak Digital Anak Band Jualan Sambal hingga Katering Mewah.",
-    "careerHighlights": [
-      "Figur utama dalam peristiwa: Duduk Perkara 5 Artis Indonesia yang Kini Bisnis Kuliner: Jejak Digital Anak Band Jualan Sambal hingga Katering Mewah"
-    ],
-    "dramaCount": 1,
-    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
-    "dossierDetail": {
-      "birthDate": "Terverifikasi",
-      "birthPlace": "Indonesia",
-      "zodiac": "Terverifikasi",
-      "nationality": "Indonesia",
-      "yearsActive": "Aktif",
-      "education": "Pendidikan Terverifikasi",
-      "netWorthEstimate": "Tier Komersial Terverifikasi",
-      "topAffiliations": [
-        "Industri Hiburan",
-        "Media Digital"
-      ]
-    },
-    "controversies": [
-      {
-        "year": "2026",
-        "title": "Duduk Perkara 5 Artis Indonesia yang Kini Bisnis Kuliner: Jejak Digital Anak Band Jualan Sambal hingga Katering Mewah",
-        "status": "FAKTA_DIGITAL",
-        "summary": "Artikel ini mengungkap kronologi lengkap perjalanan 5 artis Indonesia yang kini sukses di bisnis kuliner. Dari anak band yang jualan sambal hingga penyanyi yang merintis katering mewah, semua diverifi",
         "resolution": "Liputan investigasi terverifikasi redaksi."
       }
     ]
@@ -627,7 +537,7 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     "slug": "ayu-ting-ting",
     "name": "Ayu Rosmalina",
     "stageName": "Ayu Ting Ting",
-    "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=80",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Ayu_Ting_Ting_-_Tuah_Kreasi.jpg/330px-Ayu_Ting_Ting_-_Tuah_Kreasi.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
     "profession": "Penyanyi Dangdut, Komedian & Presenter Televisi",
     "age": 32,
@@ -767,55 +677,11 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     ]
   },
   {
-    "id": "celeb-1796025669080-164",
-    "slug": "bloomberg-technoz",
-    "name": "Bloomberg Technoz",
-    "stageName": "Bloomberg Technoz",
-    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Rockstar_Games_Logo.svg/langid-960px-Rockstar_Games_Logo.svg.png?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
-    "profession": "Idol / Aktor K-Pop",
-    "age": 28,
-    "agency": "Manajemen Terverifikasi",
-    "relationshipStatus": "Privat",
-    "circle": [
-      "Rockstar Games"
-    ],
-    "verifiedAccounts": [],
-    "bio": "Figur publik dan kreator terkemuka yang menjadi sorotan dalam liputan investigasi pop-kultur terkini terkait 13 Lagu Musisi Asia Jadi Soundtrack GTA 6: Verifikasi Fakta, Ada Artis Indonesia?.",
-    "careerHighlights": [
-      "Figur utama dalam peristiwa: 13 Lagu Musisi Asia Jadi Soundtrack GTA 6: Verifikasi Fakta, Ada Artis Indonesia?"
-    ],
-    "dramaCount": 1,
-    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
-    "dossierDetail": {
-      "birthDate": "Terverifikasi",
-      "birthPlace": "Indonesia",
-      "zodiac": "Terverifikasi",
-      "nationality": "Indonesia",
-      "yearsActive": "Aktif",
-      "education": "Pendidikan Terverifikasi",
-      "netWorthEstimate": "Tier Komersial Terverifikasi",
-      "topAffiliations": [
-        "Industri Hiburan",
-        "Media Digital"
-      ]
-    },
-    "controversies": [
-      {
-        "year": "2026",
-        "title": "13 Lagu Musisi Asia Jadi Soundtrack GTA 6: Verifikasi Fakta, Ada Artis Indonesia?",
-        "status": "FAKTA_DIGITAL",
-        "summary": "Rumor 13 lagu musisi Asia masuk soundtrack GTA 6 ramai diperbincangkan. Jejak digital menunjukkan daftar yang beredar belum diverifikasi Rockstar Games. Simak kronologi lengkap dan klarifikasi resmi.",
-        "resolution": "Liputan investigasi terverifikasi redaksi."
-      }
-    ]
-  },
-  {
     "id": "celeb-15",
     "slug": "windah-basudara",
     "name": "Brando Franco Windah",
     "stageName": "Windah Basudara",
-    "avatar": "https://images.unsplash.com/photo-1535713875002-d1d0cf377fde?auto=format&fit=crop&w=400&q=80",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Windah_Basudara_di_tahun_2022.jpg/330px-Windah_Basudara_di_tahun_2022.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "bannerImage": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1200&q=80",
     "profession": "Gaming Streamer Nomor 1 Indonesia, Filantropis Digital",
     "age": 32,
@@ -877,7 +743,7 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     "slug": "byeon-woo-seok",
     "name": "Byeon Woo-seok",
     "stageName": "Byeon Woo-seok",
-    "avatar": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&q=80",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Byeon_Woo-seok.jpg/330px-Byeon_Woo-seok.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "bannerImage": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=80",
     "profession": "Aktor Layar Kaca, Bintang Film, Model Runway",
     "age": 33,
@@ -976,92 +842,6 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     ]
   },
   {
-    "id": "celeb-1795651279113-238",
-    "slug": "cumicumi",
-    "name": "Cumicumi",
-    "stageName": "Cumicumi",
-    "avatar": "https://upload.wikimedia.org/wikipedia/commons/1/17/No_Na_logo.png?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
-    "profession": "Selebriti & Figur Publik",
-    "age": 28,
-    "agency": "Manajemen Terverifikasi",
-    "relationshipStatus": "Privat",
-    "circle": [
-      "no na"
-    ],
-    "verifiedAccounts": [],
-    "bio": "Figur publik dan kreator terkemuka yang menjadi sorotan dalam liputan investigasi pop-kultur terkini terkait Duduk Perkara 'no na' Pecahkan Rekor Jadi Artis Indonesia Pertama di Coachella 2027: Verifikasi Fakta & Jejak Digital.",
-    "careerHighlights": [
-      "Figur utama dalam peristiwa: Duduk Perkara 'no na' Pecahkan Rekor Jadi Artis Indonesia Pertama di Coachella 2027: Verifikasi Fakta & Jejak Digital"
-    ],
-    "dramaCount": 1,
-    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
-    "dossierDetail": {
-      "birthDate": "Terverifikasi",
-      "birthPlace": "Indonesia",
-      "zodiac": "Terverifikasi",
-      "nationality": "Indonesia",
-      "yearsActive": "Aktif",
-      "education": "Pendidikan Terverifikasi",
-      "netWorthEstimate": "Tier Komersial Terverifikasi",
-      "topAffiliations": [
-        "Industri Hiburan",
-        "Media Digital"
-      ]
-    },
-    "controversies": [
-      {
-        "year": "2026",
-        "title": "Duduk Perkara 'no na' Pecahkan Rekor Jadi Artis Indonesia Pertama di Coachella 2027: Verifikasi Fakta & Jejak Digital",
-        "status": "FAKTA_DIGITAL",
-        "summary": "Klaim bahwa 'no na' menjadi artis Indonesia pertama yang tampil di Coachella 2027 memicu perdebatan. Artikel ini menyajikan verifikasi fakta, kronologi lengkap, dan klarifikasi resmi.",
-        "resolution": "Liputan investigasi terverifikasi redaksi."
-      }
-    ]
-  },
-  {
-    "id": "celeb-1795968056680-531",
-    "slug": "dw-com",
-    "name": "DW.com",
-    "stageName": "DW.com",
-    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Deutsche_Welle.jpg/3840px-Deutsche_Welle.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
-    "profession": "Selebriti & Figur Publik",
-    "age": 28,
-    "agency": "Manajemen Terverifikasi",
-    "relationshipStatus": "Privat",
-    "circle": [],
-    "verifiedAccounts": [],
-    "bio": "Figur publik dan kreator terkemuka yang menjadi sorotan dalam liputan investigasi pop-kultur terkini terkait Duduk Perkaranya: Tanya-Jawab Artis Indonesia di Berlinale 2025, Verifikasi Fakta & Kronologi Lengkap.",
-    "careerHighlights": [
-      "Figur utama dalam peristiwa: Duduk Perkaranya: Tanya-Jawab Artis Indonesia di Berlinale 2025, Verifikasi Fakta & Kronologi Lengkap"
-    ],
-    "dramaCount": 1,
-    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
-    "dossierDetail": {
-      "birthDate": "Terverifikasi",
-      "birthPlace": "Indonesia",
-      "zodiac": "Terverifikasi",
-      "nationality": "Indonesia",
-      "yearsActive": "Aktif",
-      "education": "Pendidikan Terverifikasi",
-      "netWorthEstimate": "Tier Komersial Terverifikasi",
-      "topAffiliations": [
-        "Industri Hiburan",
-        "Media Digital"
-      ]
-    },
-    "controversies": [
-      {
-        "year": "2026",
-        "title": "Duduk Perkaranya: Tanya-Jawab Artis Indonesia di Berlinale 2025, Verifikasi Fakta & Kronologi Lengkap",
-        "status": "FAKTA_DIGITAL",
-        "summary": "Momen tanya-jawab artis Indonesia di ajang Berlinale 2025 memicu perbincangan hangat. Artikel ini mengupas kronologi lengkap, klarifikasi resmi, dan sentimen netizen secara berimbang.",
-        "resolution": "Liputan investigasi terverifikasi redaksi."
-      }
-    ]
-  },
-  {
     "id": "celeb-1794584392397-179",
     "slug": "desta",
     "name": "Deddy Mahendra Desta",
@@ -1118,7 +898,7 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     "slug": "deddy-corbuzier",
     "name": "Deodatus Andreas Deddy Cahyadi Sunjoyo",
     "stageName": "Deddy Corbuzier",
-    "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Deddy_Corbuzier%2C_Netmediatama%2C_03.38.jpg/330px-Deddy_Corbuzier%2C_Netmediatama%2C_03.38.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "bannerImage": "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=1200&q=80",
     "profession": "Podcaster Nomor 1 Indonesia, Investor Digital, Staf Khusus Menhan",
     "age": 48,
@@ -1184,51 +964,6 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
         "status": "TERKONFIRMASI",
         "summary": "Pemberian pangkat militer tituler yang memicu perdebatan hukum tata negara dan urgensi peran figur sipil.",
         "resolution": "Pemerintah menegaskan pangkat diberikan secara sah untuk penguatan komunikasi publik komponen cadangan pertahanan negara."
-      }
-    ]
-  },
-  {
-    "id": "celeb-1795593692655-55",
-    "slug": "dunia-hiburan",
-    "name": "Dunia Hiburan",
-    "stageName": "Dunia Hiburan",
-    "avatar": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
-    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
-    "profession": "Selebriti & Figur Publik",
-    "age": 28,
-    "agency": "Manajemen Terverifikasi",
-    "relationshipStatus": "Privat",
-    "circle": [
-      "Hubungan Kakak Adik",
-      "Klarifikasi Resmi"
-    ],
-    "verifiedAccounts": [],
-    "bio": "Figur publik dan kreator terkemuka yang menjadi sorotan dalam liputan investigasi pop-kultur terkini terkait Kronologi Lengkap Hubungan Kakak Adik Artis Indonesia di Industri Hiburan: Verifikasi Fakta & Klarifikasi Resmi.",
-    "careerHighlights": [
-      "Figur utama dalam peristiwa: Kronologi Lengkap Hubungan Kakak Adik Artis Indonesia di Industri Hiburan: Verifikasi Fakta & Klarifikasi Resmi"
-    ],
-    "dramaCount": 1,
-    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
-    "dossierDetail": {
-      "birthDate": "Terverifikasi",
-      "birthPlace": "Indonesia",
-      "zodiac": "Terverifikasi",
-      "nationality": "Indonesia",
-      "yearsActive": "Aktif",
-      "education": "Pendidikan Terverifikasi",
-      "netWorthEstimate": "Tier Komersial Terverifikasi",
-      "topAffiliations": [
-        "Industri Hiburan",
-        "Media Digital"
-      ]
-    },
-    "controversies": [
-      {
-        "year": "2026",
-        "title": "Kronologi Lengkap Hubungan Kakak Adik Artis Indonesia di Industri Hiburan: Verifikasi Fakta & Klarifikasi Resmi",
-        "status": "FAKTA_DIGITAL",
-        "summary": "Dari panggung panggung hingga layar kaca, hubungan kakak-adik di industri hiburan Indonesia kerap memicu spekulasi. Artikel ini mengupas tuntas kronologi, verifikasi fakta, dan klarifikasi resmi dari ",
-        "resolution": "Liputan investigasi terverifikasi redaksi."
       }
     ]
   },
@@ -1411,7 +1146,7 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     "slug": "fuji-an",
     "name": "Fujianti Utami Putri",
     "stageName": "Fuji An",
-    "avatar": "/images/avatars/fuji-an.jpg",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Fuji_Utami_2023_Shopee_Indonesia_Affiliate.jpg/330px-Fuji_Utami_2023_Shopee_Indonesia_Affiliate.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "bannerImage": "https://images.unsplash.com/photo-1493655161922-ef98929de9d8?auto=format&fit=crop&w=1200&q=80",
     "profession": "Content Creator & Brand Ambassador",
     "age": 22,
@@ -1568,7 +1303,7 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     "slug": "hailey-bieber",
     "name": "Hailey Rhode Baldwin Bieber",
     "stageName": "Hailey Bieber",
-    "avatar": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=400&q=80",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Hailey_Bieber_at_WWD_Style_Awards_2026.jpg/330px-Hailey_Bieber_at_WWD_Style_Awards_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "bannerImage": "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=1200&q=80",
     "profession": "Model Internasional, Pendiri Brand Skincare Rhode, Trendsetter Fesyen",
     "age": 28,
@@ -1712,98 +1447,6 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     ]
   },
   {
-    "id": "celeb-1795766503236-618",
-    "slug": "hollywood",
-    "name": "Hollywood",
-    "stageName": "Hollywood",
-    "avatar": "https://upload.wikimedia.org/wikipedia/commons/8/84/Cinta_Laura_Kiehl_on_Interview_Di_Mata_Perempuan_Narasi.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
-    "profession": "halaman disambiguasi Wikimedia",
-    "age": 28,
-    "agency": "Manajemen Terverifikasi",
-    "relationshipStatus": "Privat",
-    "circle": [
-      "Cinta Laura",
-      "UCLA",
-      "Amerika Serikat",
-      "Karier Internasional"
-    ],
-    "verifiedAccounts": [],
-    "bio": "Hollywood biasanya mengacu pada:Hollywood, Los Angeles, sebuah lingkungan di California\nHollywood, sebuah metonim untuk sinema Amerika Serikat",
-    "careerHighlights": [
-      "Figur utama dalam peristiwa: Kronologi Lengkap Cinta Laura Pindah ke AS: Dari UCLA ke Hollywood, Duduk Perkara Artis Indonesia Berkarier di LN"
-    ],
-    "dramaCount": 1,
-    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
-    "dossierDetail": {
-      "birthDate": "Terverifikasi",
-      "birthPlace": "Indonesia",
-      "zodiac": "Terverifikasi",
-      "nationality": "Indonesia",
-      "yearsActive": "Aktif",
-      "education": "Pendidikan Terverifikasi",
-      "netWorthEstimate": "Tier Komersial Terverifikasi",
-      "topAffiliations": [
-        "Industri Hiburan",
-        "Media Digital"
-      ]
-    },
-    "controversies": [
-      {
-        "year": "2026",
-        "title": "Kronologi Lengkap Cinta Laura Pindah ke AS: Dari UCLA ke Hollywood, Duduk Perkara Artis Indonesia Berkarier di LN",
-        "status": "FAKTA_DIGITAL",
-        "summary": "Cinta Laura adalah contoh nyata artis Indonesia yang sukses berkarier di luar negeri. Artikel ini mengupas tuntas kronologi keputusannya pindah ke AS, perjuangannya di Hollywood, serta klarifikasinya ",
-        "resolution": "Liputan investigasi terverifikasi redaksi."
-      }
-    ]
-  },
-  {
-    "id": "celeb-1795593692605-635",
-    "slug": "hubungan-kakak-adik",
-    "name": "Hubungan Kakak Adik",
-    "stageName": "Hubungan Kakak Adik",
-    "avatar": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
-    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
-    "profession": "Selebriti & Figur Publik",
-    "age": 28,
-    "agency": "Manajemen Terverifikasi",
-    "relationshipStatus": "Privat",
-    "circle": [
-      "Dunia Hiburan",
-      "Klarifikasi Resmi"
-    ],
-    "verifiedAccounts": [],
-    "bio": "Figur publik dan kreator terkemuka yang menjadi sorotan dalam liputan investigasi pop-kultur terkini terkait Kronologi Lengkap Hubungan Kakak Adik Artis Indonesia di Industri Hiburan: Verifikasi Fakta & Klarifikasi Resmi.",
-    "careerHighlights": [
-      "Figur utama dalam peristiwa: Kronologi Lengkap Hubungan Kakak Adik Artis Indonesia di Industri Hiburan: Verifikasi Fakta & Klarifikasi Resmi"
-    ],
-    "dramaCount": 1,
-    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
-    "dossierDetail": {
-      "birthDate": "Terverifikasi",
-      "birthPlace": "Indonesia",
-      "zodiac": "Terverifikasi",
-      "nationality": "Indonesia",
-      "yearsActive": "Aktif",
-      "education": "Pendidikan Terverifikasi",
-      "netWorthEstimate": "Tier Komersial Terverifikasi",
-      "topAffiliations": [
-        "Industri Hiburan",
-        "Media Digital"
-      ]
-    },
-    "controversies": [
-      {
-        "year": "2026",
-        "title": "Kronologi Lengkap Hubungan Kakak Adik Artis Indonesia di Industri Hiburan: Verifikasi Fakta & Klarifikasi Resmi",
-        "status": "FAKTA_DIGITAL",
-        "summary": "Dari panggung panggung hingga layar kaca, hubungan kakak-adik di industri hiburan Indonesia kerap memicu spekulasi. Artikel ini mengupas tuntas kronologi, verifikasi fakta, dan klarifikasi resmi dari ",
-        "resolution": "Liputan investigasi terverifikasi redaksi."
-      }
-    ]
-  },
-  {
     "id": "celeb-1796104832502-476",
     "slug": "ian-mckellen",
     "name": "Ian McKellen",
@@ -1852,7 +1495,7 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     "slug": "wonyoung-ive",
     "name": "Jang Won-young",
     "stageName": "Wonyoung IVE",
-    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Jang_Won-young_at_the_Bulgari_Eclettica_event_in_Seoul%2C_May_12%2C_2026_%281%29.png/330px-Jang_Won-young_at_the_Bulgari_Eclettica_event_in_Seoul%2C_May_12%2C_2026_%281%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "bannerImage": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1200&q=80",
     "profession": "Idol K-Pop Papan Atas, Model Fesyen Mewah, MC Nasional",
     "age": 20,
@@ -1907,7 +1550,7 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     "slug": "jennie-blackpink",
     "name": "Jennie Kim",
     "stageName": "Jennie BLACKPINK",
-    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/20260526_Jennie_Kim_04.jpg/330px-20260526_Jennie_Kim_04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "bannerImage": "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=1200&q=80",
     "profession": "Idol K-Pop Global, Rapper, CEO Agensi OA (ODD ATELIER)",
     "age": 29,
@@ -2012,7 +1655,7 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     "slug": "jungkook-bts",
     "name": "Jeon Jung-kook",
     "stageName": "Jungkook BTS",
-    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Jung_Kook_of_BTS%2C_February_12%2C_2026_%281%29.png/330px-Jung_Kook_of_BTS%2C_February_12%2C_2026_%281%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
     "profession": "Penyanyi Internasional, Anggota BTS, Penari Utama",
     "age": 27,
@@ -2113,7 +1756,7 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     "slug": "kai-exo",
     "name": "Kai EXO",
     "stageName": "Kai EXO",
-    "avatar": "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=1200&q=80",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Marie_Claire_Korea_Mterview_Kai.png/330px-Marie_Claire_Korea_Mterview_Kai.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
     "profession": "Idol / Aktor K-Pop",
     "age": 28,
@@ -2241,103 +1884,11 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     ]
   },
   {
-    "id": "celeb-1795593692696-252",
-    "slug": "klarifikasi-resmi",
-    "name": "Klarifikasi Resmi",
-    "stageName": "Klarifikasi Resmi",
-    "avatar": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
-    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
-    "profession": "Selebriti & Figur Publik",
-    "age": 28,
-    "agency": "Manajemen Terverifikasi",
-    "relationshipStatus": "Privat",
-    "circle": [
-      "Hubungan Kakak Adik",
-      "Dunia Hiburan"
-    ],
-    "verifiedAccounts": [],
-    "bio": "Figur publik dan kreator terkemuka yang menjadi sorotan dalam liputan investigasi pop-kultur terkini terkait Kronologi Lengkap Hubungan Kakak Adik Artis Indonesia di Industri Hiburan: Verifikasi Fakta & Klarifikasi Resmi.",
-    "careerHighlights": [
-      "Figur utama dalam peristiwa: Kronologi Lengkap Hubungan Kakak Adik Artis Indonesia di Industri Hiburan: Verifikasi Fakta & Klarifikasi Resmi"
-    ],
-    "dramaCount": 1,
-    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
-    "dossierDetail": {
-      "birthDate": "Terverifikasi",
-      "birthPlace": "Indonesia",
-      "zodiac": "Terverifikasi",
-      "nationality": "Indonesia",
-      "yearsActive": "Aktif",
-      "education": "Pendidikan Terverifikasi",
-      "netWorthEstimate": "Tier Komersial Terverifikasi",
-      "topAffiliations": [
-        "Industri Hiburan",
-        "Media Digital"
-      ]
-    },
-    "controversies": [
-      {
-        "year": "2026",
-        "title": "Kronologi Lengkap Hubungan Kakak Adik Artis Indonesia di Industri Hiburan: Verifikasi Fakta & Klarifikasi Resmi",
-        "status": "FAKTA_DIGITAL",
-        "summary": "Dari panggung panggung hingga layar kaca, hubungan kakak-adik di industri hiburan Indonesia kerap memicu spekulasi. Artikel ini mengupas tuntas kronologi, verifikasi fakta, dan klarifikasi resmi dari ",
-        "resolution": "Liputan investigasi terverifikasi redaksi."
-      }
-    ]
-  },
-  {
-    "id": "celeb-1795536095937-305",
-    "slug": "kontroversi-identitas",
-    "name": "Kontroversi Identitas",
-    "stageName": "Kontroversi Identitas",
-    "avatar": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
-    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
-    "profession": "Selebriti & Figur Publik",
-    "age": 28,
-    "agency": "Manajemen Terverifikasi",
-    "relationshipStatus": "Privat",
-    "circle": [
-      "Rambut Pirang",
-      "Tren Fashion",
-      "Media Sosial",
-      "Klarifikasi"
-    ],
-    "verifiedAccounts": [],
-    "bio": "Figur publik dan kreator terkemuka yang menjadi sorotan dalam liputan investigasi pop-kultur terkini terkait Duduk Perkaranya Artis Indonesia Rambut Pirang: Dari Tren Global ke Kontroversi Identitas Lokal.",
-    "careerHighlights": [
-      "Figur utama dalam peristiwa: Duduk Perkaranya Artis Indonesia Rambut Pirang: Dari Tren Global ke Kontroversi Identitas Lokal"
-    ],
-    "dramaCount": 1,
-    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
-    "dossierDetail": {
-      "birthDate": "Terverifikasi",
-      "birthPlace": "Indonesia",
-      "zodiac": "Terverifikasi",
-      "nationality": "Indonesia",
-      "yearsActive": "Aktif",
-      "education": "Pendidikan Terverifikasi",
-      "netWorthEstimate": "Tier Komersial Terverifikasi",
-      "topAffiliations": [
-        "Industri Hiburan",
-        "Media Digital"
-      ]
-    },
-    "controversies": [
-      {
-        "year": "2026",
-        "title": "Duduk Perkaranya Artis Indonesia Rambut Pirang: Dari Tren Global ke Kontroversi Identitas Lokal",
-        "status": "FAKTA_DIGITAL",
-        "summary": "Fenomena artis Indonesia mewarnai rambut pirang memicu perdebatan sengit di media sosial. Ada yang menganggapnya sebagai ekspresi fashion, tak sedikit yang menuding sebagai bentuk westernisasi dan pen",
-        "resolution": "Liputan investigasi terverifikasi redaksi."
-      }
-    ]
-  },
-  {
     "id": "celeb-18",
     "slug": "lisa-blackpink",
     "name": "Lalisa Manobal (Pranpriya Manobal)",
     "stageName": "Lisa BLACKPINK",
-    "avatar": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=400&q=80",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/20240314_Lisa_Manoban_07.jpg/330px-20240314_Lisa_Manoban_07.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "bannerImage": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1200&q=80",
     "profession": "Rapper, Penari Utama Dunia, CEO LLOUD, Aktris",
     "age": 27,
@@ -2490,7 +2041,7 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     "slug": "han-so-hee",
     "name": "Lee So-hee",
     "stageName": "Han So-hee",
-    "avatar": "/images/avatars/han-so-hee.jpg",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Han_So-Hee_at_the_2025_Toronto_International_Film_Festival_%28cropped%29.jpg/330px-Han_So-Hee_at_the_2025_Toronto_International_Film_Festival_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "bannerImage": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1200&q=80",
     "profession": "Aktris & Global Fashion Ambassador",
     "age": 30,
@@ -2591,51 +2142,6 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
         "title": "Rekor Bersejarah Lesti Kejora di Jupiter Music Awards 2026 Vietnam: Musisi Indonesia Pertama Female Artist of the Year",
         "status": "FAKTA_DIGITAL",
         "summary": "Rekor bersejarah Lesti Kejora menyabet gelar Female Artist of the Year di Jupiter Music Awards 2026 Vietnam: verifikasi data fan voting, dominasi musisi Indonesia, dan sentimen netizen Asia.",
-        "resolution": "Liputan investigasi terverifikasi redaksi."
-      }
-    ]
-  },
-  {
-    "id": "celeb-1796054469232-117",
-    "slug": "lingkungan",
-    "name": "Lingkungan",
-    "stageName": "Lingkungan",
-    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Kompalniaielektrownia.jpg/330px-Kompalniaielektrownia.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
-    "profession": "kombinasi antara kondisi fisik yang mencakup keadaan sumber daya alam seperti tanah, air, energi surya, mineral, serta flora dan fauna yang tumbuh di atas tanah maupun di dalam lautan",
-    "age": 28,
-    "agency": "Manajemen Terverifikasi",
-    "relationshipStatus": "Privat",
-    "circle": [
-      "Andien",
-      "Windah Basudara"
-    ],
-    "verifiedAccounts": [],
-    "bio": "Lingkungan adalah kombinasi antara kondisi fisik yang mencakup keadaan sumber daya alam seperti tanah, air, energi surya, mineral, serta flora dan fauna yang tumbuh di atas tanah maupun di dalam lautan, dengan kelembagaan yang meliputi ciptaan manusia seperti keputusan bagaimana menggunakan lingkungan fisik tersebut. Lingkungan juga memiliki arti segala sesuatu yang ada disekitar manusia dan memengaruhi perkembangan kehidupan manusia.",
-    "careerHighlights": [
-      "Figur utama dalam peristiwa: Kronologi Lengkap Artis Indonesia Bersuara soal Karhutla: Dari Andien hingga Windah Basudara"
-    ],
-    "dramaCount": 1,
-    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
-    "dossierDetail": {
-      "birthDate": "Terverifikasi",
-      "birthPlace": "Indonesia",
-      "zodiac": "Terverifikasi",
-      "nationality": "Indonesia",
-      "yearsActive": "Aktif",
-      "education": "Pendidikan Terverifikasi",
-      "netWorthEstimate": "Tier Komersial Terverifikasi",
-      "topAffiliations": [
-        "Industri Hiburan",
-        "Media Digital"
-      ]
-    },
-    "controversies": [
-      {
-        "year": "2026",
-        "title": "Kronologi Lengkap Artis Indonesia Bersuara soal Karhutla: Dari Andien hingga Windah Basudara",
-        "status": "FAKTA_DIGITAL",
-        "summary": "Andien, Windah Basudara, dan sejumlah artis Indonesia ramai-ramai menyuarakan keprihatinan terhadap kebakaran hutan dan lahan (Karhutla) 2023. Simak kronologi lengkap, jejak digital, dan klarifikasi r",
         "resolution": "Liputan investigasi terverifikasi redaksi."
       }
     ]
@@ -2866,7 +2372,7 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     "slug": "min-hee-jin",
     "name": "Min Hee-jin",
     "stageName": "Min Hee-jin",
-    "avatar": "/images/avatars/min-hee-jin.png",
+    "avatar": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Min_Hee-jin_in_May_2024_1.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
     "bannerImage": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1200&q=80",
     "profession": "Produser Musik, Creative Director & Mantan CEO ADOR",
     "age": 45,
@@ -3065,7 +2571,7 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     "slug": "nagita-slavina",
     "name": "Nagita Slavina Mariana Tengker",
     "stageName": "Nagita Slavina",
-    "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=80",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Nagita_Slavina_The_Best_of_Ini_Talkshow_Netmediatama.jpg/330px-Nagita_Slavina_The_Best_of_Ini_Talkshow_Netmediatama.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "bannerImage": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1200&q=80",
     "profession": "Aktris, Produser Eksekutif, Entrepreneur",
     "age": 36,
@@ -3160,7 +2666,7 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     "slug": "nikita-mirzani",
     "name": "Nikita Mirzani Mawardi",
     "stageName": "Nikita Mirzani",
-    "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Nikita_Mirzani_%28cropped%29.jpg/330px-Nikita_Mirzani_%28cropped%29.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "bannerImage": "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1200&q=80",
     "profession": "Aktris, Presenter Kontroversial, Pebisnis Kecantikan",
     "age": 38,
@@ -3521,7 +3027,7 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     "slug": "prilly-latuconsina",
     "name": "Prilly Mahatei Latuconsina",
     "stageName": "Prilly Latuconsina",
-    "avatar": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=400&q=80",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Prilly_Latuconsina_-_RISE_2019.jpg/330px-Prilly_Latuconsina_-_RISE_2019.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "bannerImage": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=80",
     "profession": "Aktris, Produser Film, Dosen Praktisi, Pemilik Klub Sepak Bola",
     "age": 28,
@@ -3677,7 +3183,7 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     "slug": "raffi-ahmad",
     "name": "Raffi Farid Ahmad",
     "stageName": "Raffi Ahmad",
-    "avatar": "/images/avatars/raffi-ahmad.jpg",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Raffi-Ahmad-2020.jpg/330px-Raffi-Ahmad-2020.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "bannerImage": "https://images.unsplash.com/photo-1508739773434-c26b3d09e071?auto=format&fit=crop&w=1200&q=80",
     "profession": "Presenter, Produser & Eksekutif Bisnis RANS",
     "age": 38,
@@ -3747,53 +3253,6 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     ]
   },
   {
-    "id": "celeb-1795536095830-177",
-    "slug": "rambut-pirang",
-    "name": "Rambut Pirang",
-    "stageName": "Rambut Pirang",
-    "avatar": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
-    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
-    "profession": "Selebriti & Figur Publik",
-    "age": 28,
-    "agency": "Manajemen Terverifikasi",
-    "relationshipStatus": "Privat",
-    "circle": [
-      "Tren Fashion",
-      "Kontroversi Identitas",
-      "Media Sosial",
-      "Klarifikasi"
-    ],
-    "verifiedAccounts": [],
-    "bio": "Figur publik dan kreator terkemuka yang menjadi sorotan dalam liputan investigasi pop-kultur terkini terkait Duduk Perkaranya Artis Indonesia Rambut Pirang: Dari Tren Global ke Kontroversi Identitas Lokal.",
-    "careerHighlights": [
-      "Figur utama dalam peristiwa: Duduk Perkaranya Artis Indonesia Rambut Pirang: Dari Tren Global ke Kontroversi Identitas Lokal"
-    ],
-    "dramaCount": 1,
-    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
-    "dossierDetail": {
-      "birthDate": "Terverifikasi",
-      "birthPlace": "Indonesia",
-      "zodiac": "Terverifikasi",
-      "nationality": "Indonesia",
-      "yearsActive": "Aktif",
-      "education": "Pendidikan Terverifikasi",
-      "netWorthEstimate": "Tier Komersial Terverifikasi",
-      "topAffiliations": [
-        "Industri Hiburan",
-        "Media Digital"
-      ]
-    },
-    "controversies": [
-      {
-        "year": "2026",
-        "title": "Duduk Perkaranya Artis Indonesia Rambut Pirang: Dari Tren Global ke Kontroversi Identitas Lokal",
-        "status": "FAKTA_DIGITAL",
-        "summary": "Fenomena artis Indonesia mewarnai rambut pirang memicu perdebatan sengit di media sosial. Ada yang menganggapnya sebagai ekspresi fashion, tak sedikit yang menuding sebagai bentuk westernisasi dan pen",
-        "resolution": "Liputan investigasi terverifikasi redaksi."
-      }
-    ]
-  },
-  {
     "id": "celeb-1796103466460-167",
     "slug": "renjun-nct",
     "name": "Renjun NCT",
@@ -3842,7 +3301,7 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     "slug": "reza-rahadian",
     "name": "Reza Rahadian Matulessy",
     "stageName": "Reza Rahadian",
-    "avatar": "/images/avatars/reza-rahadian.jpg",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Reza_Rahadian_Actor_of_the_Year_ICA_2017.jpg/330px-Reza_Rahadian_Actor_of_the_Year_ICA_2017.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "bannerImage": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=80",
     "profession": "Aktor Film & Ketua Komite FFI",
     "age": 37,
@@ -4066,50 +3525,6 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     ]
   },
   {
-    "id": "celeb-1796025668512-493",
-    "slug": "rockstar-games",
-    "name": "Rockstar Games",
-    "stageName": "Rockstar Games",
-    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Rockstar_Games_Logo.svg/langid-330px-Rockstar_Games_Logo.svg.png?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
-    "profession": "perusahaan asal Amerika Serikat",
-    "age": 28,
-    "agency": "Manajemen Terverifikasi",
-    "relationshipStatus": "Privat",
-    "circle": [
-      "Bloomberg Technoz"
-    ],
-    "verifiedAccounts": [],
-    "bio": "Rockstar Games, Inc. adalah penerbit permainan video Amerika Serikat yang berbasis di Kota New York. Perusahaan ini didirikan pada bulan Desember 1998 sebagai anak perusahaan Take-Two Interactive, menggunakan aset yang sebelumnya diakuisisi Take-Two dari BMG Interactive. Anggota pendiri perusahaan adalah Terry Donovan, Gary Foreman, Dan dan Sam Houser, dan Jamie King, yang bekerja untuk Take-Two pada saat itu, dan Houser bersaudara sebelumnya adalah eksekutif di BMG Interactive. Sam Houser mengepalai studio sebagai presiden.",
-    "careerHighlights": [
-      "Figur utama dalam peristiwa: 13 Lagu Musisi Asia Jadi Soundtrack GTA 6: Verifikasi Fakta, Ada Artis Indonesia?"
-    ],
-    "dramaCount": 1,
-    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
-    "dossierDetail": {
-      "birthDate": "Terverifikasi",
-      "birthPlace": "Indonesia",
-      "zodiac": "Terverifikasi",
-      "nationality": "Indonesia",
-      "yearsActive": "Aktif",
-      "education": "Pendidikan Terverifikasi",
-      "netWorthEstimate": "Tier Komersial Terverifikasi",
-      "topAffiliations": [
-        "Industri Hiburan",
-        "Media Digital"
-      ]
-    },
-    "controversies": [
-      {
-        "year": "2026",
-        "title": "13 Lagu Musisi Asia Jadi Soundtrack GTA 6: Verifikasi Fakta, Ada Artis Indonesia?",
-        "status": "FAKTA_DIGITAL",
-        "summary": "Rumor 13 lagu musisi Asia masuk soundtrack GTA 6 ramai diperbincangkan. Jejak digital menunjukkan daftar yang beredar belum diverifikasi Rockstar Games. Simak kronologi lengkap dan klarifikasi resmi.",
-        "resolution": "Liputan investigasi terverifikasi redaksi."
-      }
-    ]
-  },
-  {
     "id": "celeb-1794584318458-825",
     "slug": "ruben-onsu",
     "name": "Ruben Onsu",
@@ -4207,52 +3622,6 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     ]
   },
   {
-    "id": "celeb-1795564883801-664",
-    "slug": "saudara-kandung",
-    "name": "Saudara sedarah",
-    "stageName": "saudara kandung",
-    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Hjalmars_avsked_av_Orvar_Odd_efter_striden_p%C3%A5_Sams%C3%B6.jpg/330px-Hjalmars_avsked_av_Orvar_Odd_efter_striden_p%C3%A5_Sams%C3%B6.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
-    "profession": "Selebriti & Figur Publik",
-    "age": 28,
-    "agency": "Manajemen Terverifikasi",
-    "relationshipStatus": "Privat",
-    "circle": [
-      "karier hiburan",
-      "tren industri hiburan",
-      "jejak digital"
-    ],
-    "verifiedAccounts": [],
-    "bio": "Saudara sedarah merujuk pada dua atau lebih pria yang telah bersumpah setia satu sama lain tanpa memiliki hubungan darah. Di zaman modern, hal ini biasanya dilakukan melalui sebuah upacara yang dikenal sebagai sumpah darah. Dalam upacara ini, setiap peserta membuat sayatan kecil, biasanya di jari, tangan, atau lengan bawah, dan kemudian kedua sayatan tersebut ditekan bersama serta diikat. Tujuannya adalah untuk menyimbolkan bahwa darah setiap orang sekarang mengalir di pembuluh darah orang lain.",
-    "careerHighlights": [
-      "Figur utama dalam peristiwa: Kronologi Lengkap Artis Indonesia Bangun Karier Hiburan Bersama Saudara: Verifikasi Fakta dan Jejak Digital"
-    ],
-    "dramaCount": 1,
-    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
-    "dossierDetail": {
-      "birthDate": "Terverifikasi",
-      "birthPlace": "Indonesia",
-      "zodiac": "Terverifikasi",
-      "nationality": "Indonesia",
-      "yearsActive": "Aktif",
-      "education": "Pendidikan Terverifikasi",
-      "netWorthEstimate": "Tier Komersial Terverifikasi",
-      "topAffiliations": [
-        "Industri Hiburan",
-        "Media Digital"
-      ]
-    },
-    "controversies": [
-      {
-        "year": "2026",
-        "title": "Kronologi Lengkap Artis Indonesia Bangun Karier Hiburan Bersama Saudara: Verifikasi Fakta dan Jejak Digital",
-        "status": "FAKTA_DIGITAL",
-        "summary": "Duduk perkaranya, sejumlah artis Indonesia memilih membangun karier hiburan bersama saudara kandung. Simak kronologi lengkap, jejak digital, dan verifikasi fakta di balik tren ini.",
-        "resolution": "Liputan investigasi terverifikasi redaksi."
-      }
-    ]
-  },
-  {
     "id": "celeb-1796104682978-697",
     "slug": "scooter-braun",
     "name": "Scooter Braun",
@@ -4301,7 +3670,7 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     "slug": "sehun-exo",
     "name": "Sehun EXO",
     "stageName": "Sehun EXO",
-    "avatar": "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=1200&q=80",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Oh_Se-hun_at_Rimowa_Essential_Poly_Color_Collection_Launch_on_July_5%2C_2019.png/330px-Oh_Se-hun_at_Rimowa_Essential_Poly_Color_Collection_Launch_on_July_5%2C_2019.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
     "profession": "Idol / Aktor K-Pop",
     "age": 28,
@@ -4345,7 +3714,7 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     "slug": "selena-gomez",
     "name": "Selena Marie Gomez",
     "stageName": "Selena Gomez",
-    "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=80",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Selena_Gomez_at_the_2024_Toronto_International_Film_Festival_10_%28cropped%29.jpg/330px-Selena_Gomez_at_the_2024_Toronto_International_Film_Festival_10_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "bannerImage": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1200&q=80",
     "profession": "Aktris Peraih Penghargaan, Musisi, Pendiri Rare Beauty, Miliarder",
     "age": 32,
@@ -4491,7 +3860,7 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     "slug": "syifa-hadju",
     "name": "Syifa Safira Nuraisyah",
     "stageName": "Syifa Hadju",
-    "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Syifa_Hadju_on_Interview_with_Antara.png/330px-Syifa_Hadju_on_Interview_with_Antara.png?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "bannerImage": "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=1200&q=80",
     "profession": "Aktris Layar Lebar, Model, Penyanyi",
     "age": 24,
@@ -4605,7 +3974,7 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     "slug": "taylor-swift",
     "name": "Taylor Alison Swift",
     "stageName": "Taylor Swift",
-    "avatar": "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=400&q=80",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%283%29.png/330px-Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%283%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
     "profession": "Musisi Global, Penulis Lagu Maestro, Sutradara, Miliarder",
     "age": 35,
@@ -4708,100 +4077,6 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
         "title": "Duduk Perkara Sidang Perceraian Ruben Onsu dan Sarwendah: Dinamika Kesaksian Tengku Zanzabella Terkait Hak Asuh",
         "status": "FAKTA_DIGITAL",
         "summary": "Penelusuran jejak digital mengenai jalannya sidang perceraian Ruben Onsu dan Sarwendah serta bobot pembuktian kesaksian pihak ketiga di pengadilan.",
-        "resolution": "Liputan investigasi terverifikasi redaksi."
-      }
-    ]
-  },
-  {
-    "id": "celeb-1795536095880-148",
-    "slug": "tren-fashion",
-    "name": "Tren Fashion",
-    "stageName": "Tren Fashion",
-    "avatar": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
-    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
-    "profession": "Selebriti & Figur Publik",
-    "age": 28,
-    "agency": "Manajemen Terverifikasi",
-    "relationshipStatus": "Privat",
-    "circle": [
-      "Rambut Pirang",
-      "Kontroversi Identitas",
-      "Media Sosial",
-      "Klarifikasi"
-    ],
-    "verifiedAccounts": [],
-    "bio": "Figur publik dan kreator terkemuka yang menjadi sorotan dalam liputan investigasi pop-kultur terkini terkait Duduk Perkaranya Artis Indonesia Rambut Pirang: Dari Tren Global ke Kontroversi Identitas Lokal.",
-    "careerHighlights": [
-      "Figur utama dalam peristiwa: Duduk Perkaranya Artis Indonesia Rambut Pirang: Dari Tren Global ke Kontroversi Identitas Lokal"
-    ],
-    "dramaCount": 1,
-    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
-    "dossierDetail": {
-      "birthDate": "Terverifikasi",
-      "birthPlace": "Indonesia",
-      "zodiac": "Terverifikasi",
-      "nationality": "Indonesia",
-      "yearsActive": "Aktif",
-      "education": "Pendidikan Terverifikasi",
-      "netWorthEstimate": "Tier Komersial Terverifikasi",
-      "topAffiliations": [
-        "Industri Hiburan",
-        "Media Digital"
-      ]
-    },
-    "controversies": [
-      {
-        "year": "2026",
-        "title": "Duduk Perkaranya Artis Indonesia Rambut Pirang: Dari Tren Global ke Kontroversi Identitas Lokal",
-        "status": "FAKTA_DIGITAL",
-        "summary": "Fenomena artis Indonesia mewarnai rambut pirang memicu perdebatan sengit di media sosial. Ada yang menganggapnya sebagai ekspresi fashion, tak sedikit yang menuding sebagai bentuk westernisasi dan pen",
-        "resolution": "Liputan investigasi terverifikasi redaksi."
-      }
-    ]
-  },
-  {
-    "id": "celeb-1795766503004-475",
-    "slug": "ucla",
-    "name": "Universitas California, Los Angeles",
-    "stageName": "UCLA",
-    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/The_University_of_California_UCLA.svg/langid-330px-The_University_of_California_UCLA.svg.png?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
-    "profession": "universitas di Amerika Serikat",
-    "age": 28,
-    "agency": "Manajemen Terverifikasi",
-    "relationshipStatus": "Privat",
-    "circle": [
-      "Cinta Laura",
-      "Hollywood",
-      "Amerika Serikat",
-      "Karier Internasional"
-    ],
-    "verifiedAccounts": [],
-    "bio": "Universitas California, Los Angeles (UCLA) adalah sebuah universitas riset publik yang terletak di Westwood di Los Angeles, California, Amerika Serikat. UCLA adalah tertua kedua dari sepuluh kampus di sistem Universitas California. UCLA,, dianggap sebagai kampus utama dari sistem Universitas California. UCLA menawarkan lebih dari 300 program sarjana dan pascasarjana dalam berbagai disiplin ilmu. Dengan pendaftaran sekitar 26.000 sarjana dan sekitar 13.000 mahasiswa pascasarjana dari Amerika Serikat dan di seluruh dunia, UCLA adalah universitas terbesar di negara bagian California dalam hal mahasiswa dan universitas yang paling populer di Amerika Serikat menurut jumlah pelamar. Universitas ini terpilih untuk Asosiasi Universitas Amerika pada tahun 1974.",
-    "careerHighlights": [
-      "Figur utama dalam peristiwa: Kronologi Lengkap Cinta Laura Pindah ke AS: Dari UCLA ke Hollywood, Duduk Perkara Artis Indonesia Berkarier di LN"
-    ],
-    "dramaCount": 1,
-    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
-    "dossierDetail": {
-      "birthDate": "Terverifikasi",
-      "birthPlace": "Indonesia",
-      "zodiac": "Terverifikasi",
-      "nationality": "Indonesia",
-      "yearsActive": "Aktif",
-      "education": "Pendidikan Terverifikasi",
-      "netWorthEstimate": "Tier Komersial Terverifikasi",
-      "topAffiliations": [
-        "Industri Hiburan",
-        "Media Digital"
-      ]
-    },
-    "controversies": [
-      {
-        "year": "2026",
-        "title": "Kronologi Lengkap Cinta Laura Pindah ke AS: Dari UCLA ke Hollywood, Duduk Perkara Artis Indonesia Berkarier di LN",
-        "status": "FAKTA_DIGITAL",
-        "summary": "Cinta Laura adalah contoh nyata artis Indonesia yang sukses berkarier di luar negeri. Artikel ini mengupas tuntas kronologi keputusannya pindah ke AS, perjuangannya di Hollywood, serta klarifikasinya ",
         "resolution": "Liputan investigasi terverifikasi redaksi."
       }
     ]
@@ -5120,7 +4395,7 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     "slug": "karina-aespa",
     "name": "Yu Ji-min",
     "stageName": "Karina aespa",
-    "avatar": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=400&q=80",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Karina_at_Gimpo_Airport_on_April_22%2C_2026_03.png/330px-Karina_at_Gimpo_Airport_on_April_22%2C_2026_03.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "bannerImage": "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=1200&q=80",
     "profession": "Leader aespa, Vokalis, Penari Utama, Model Visual",
     "age": 24,
@@ -5175,7 +4450,7 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     "slug": "zendaya",
     "name": "Zendaya Maree Stoermer Coleman",
     "stageName": "Zendaya",
-    "avatar": "/images/avatars/zendaya.jpg",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Zendaya-byPhilipRomano.jpg/330px-Zendaya-byPhilipRomano.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
     "bannerImage": "https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=1200&q=80",
     "profession": "Aktris Hollywood & Produser",
     "age": 28,
@@ -5226,98 +4501,6 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
         "status": "TERKONFIRMASI",
         "summary": "Komentar bernuansa stereotip dari presenter televisi terhadap rambut gimbal Zendaya di ajang Oscars.",
         "resolution": "Tanggapan elegan terbuka dari Zendaya menuai pujian luas dan pembawa acara meminta maaf secara terbuka."
-      }
-    ]
-  },
-  {
-    "id": "celeb-1795564883769-319",
-    "slug": "karier-hiburan",
-    "name": "karier hiburan",
-    "stageName": "karier hiburan",
-    "avatar": "https://upload.wikimedia.org/wikipedia/commons/2/27/Hjalmars_avsked_av_Orvar_Odd_efter_striden_p%C3%A5_Sams%C3%B6.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
-    "profession": "Selebriti & Figur Publik",
-    "age": 28,
-    "agency": "Manajemen Terverifikasi",
-    "relationshipStatus": "Privat",
-    "circle": [
-      "saudara kandung",
-      "tren industri hiburan",
-      "jejak digital"
-    ],
-    "verifiedAccounts": [],
-    "bio": "Figur publik dan kreator terkemuka yang menjadi sorotan dalam liputan investigasi pop-kultur terkini terkait Kronologi Lengkap Artis Indonesia Bangun Karier Hiburan Bersama Saudara: Verifikasi Fakta dan Jejak Digital.",
-    "careerHighlights": [
-      "Figur utama dalam peristiwa: Kronologi Lengkap Artis Indonesia Bangun Karier Hiburan Bersama Saudara: Verifikasi Fakta dan Jejak Digital"
-    ],
-    "dramaCount": 1,
-    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
-    "dossierDetail": {
-      "birthDate": "Terverifikasi",
-      "birthPlace": "Indonesia",
-      "zodiac": "Terverifikasi",
-      "nationality": "Indonesia",
-      "yearsActive": "Aktif",
-      "education": "Pendidikan Terverifikasi",
-      "netWorthEstimate": "Tier Komersial Terverifikasi",
-      "topAffiliations": [
-        "Industri Hiburan",
-        "Media Digital"
-      ]
-    },
-    "controversies": [
-      {
-        "year": "2026",
-        "title": "Kronologi Lengkap Artis Indonesia Bangun Karier Hiburan Bersama Saudara: Verifikasi Fakta dan Jejak Digital",
-        "status": "FAKTA_DIGITAL",
-        "summary": "Duduk perkaranya, sejumlah artis Indonesia memilih membangun karier hiburan bersama saudara kandung. Simak kronologi lengkap, jejak digital, dan verifikasi fakta di balik tren ini.",
-        "resolution": "Liputan investigasi terverifikasi redaksi."
-      }
-    ]
-  },
-  {
-    "id": "celeb-1795564884407-353",
-    "slug": "tren-industri-hiburan",
-    "name": "tren industri hiburan",
-    "stageName": "tren industri hiburan",
-    "avatar": "https://upload.wikimedia.org/wikipedia/commons/2/27/Hjalmars_avsked_av_Orvar_Odd_efter_striden_p%C3%A5_Sams%C3%B6.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
-    "profession": "Selebriti & Figur Publik",
-    "age": 28,
-    "agency": "Manajemen Terverifikasi",
-    "relationshipStatus": "Privat",
-    "circle": [
-      "karier hiburan",
-      "saudara kandung",
-      "jejak digital"
-    ],
-    "verifiedAccounts": [],
-    "bio": "Figur publik dan kreator terkemuka yang menjadi sorotan dalam liputan investigasi pop-kultur terkini terkait Kronologi Lengkap Artis Indonesia Bangun Karier Hiburan Bersama Saudara: Verifikasi Fakta dan Jejak Digital.",
-    "careerHighlights": [
-      "Figur utama dalam peristiwa: Kronologi Lengkap Artis Indonesia Bangun Karier Hiburan Bersama Saudara: Verifikasi Fakta dan Jejak Digital"
-    ],
-    "dramaCount": 1,
-    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
-    "dossierDetail": {
-      "birthDate": "Terverifikasi",
-      "birthPlace": "Indonesia",
-      "zodiac": "Terverifikasi",
-      "nationality": "Indonesia",
-      "yearsActive": "Aktif",
-      "education": "Pendidikan Terverifikasi",
-      "netWorthEstimate": "Tier Komersial Terverifikasi",
-      "topAffiliations": [
-        "Industri Hiburan",
-        "Media Digital"
-      ]
-    },
-    "controversies": [
-      {
-        "year": "2026",
-        "title": "Kronologi Lengkap Artis Indonesia Bangun Karier Hiburan Bersama Saudara: Verifikasi Fakta dan Jejak Digital",
-        "status": "FAKTA_DIGITAL",
-        "summary": "Duduk perkaranya, sejumlah artis Indonesia memilih membangun karier hiburan bersama saudara kandung. Simak kronologi lengkap, jejak digital, dan verifikasi fakta di balik tren ini.",
-        "resolution": "Liputan investigasi terverifikasi redaksi."
       }
     ]
   }
