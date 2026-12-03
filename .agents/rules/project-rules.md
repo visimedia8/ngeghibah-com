@@ -41,7 +41,27 @@ DILARANG menghapus atau merusak struktur halaman ini.
 
 ---
 
-## 4. DEPLOYMENT & DEPLOY HOOK SAFETY
+## 4. STRATEGI KONTEN MANUAL & NEXT-RUN SOP (3 ARTIKEL/HARI SAAT ONLINE)
+Untuk memaksimalkan traffic Google Discover, Google News, dan Evergreen Search tanpa bergantung penuh pada otomasi harian berbiaya tinggi:
+- **Komposisi Ideal per Sesi (3 Artikel/Hari)**:
+  1. **1 Second-Wave Explainer**: Topik viral hari itu yang dikupas tuntas (`>= 800–1.000 kata`, tabel kronologi forensik, fakta terverifikasi) dalam 1 halaman penuh untuk mengalahkan artikel tipis media mainstream.
+  2. **1 Blue-Ocean / Low-Competition**: Topik dengan *search demand* tinggi tetapi minim kompetitor SERP lokal (mis. *drachin*, drama Asia/Hollywood non-mainstream, ekonomi kreator, regulasi/hak cipta digital).
+  3. **1 Pre-Event / Evergreen Update**: Jadwal konser/fancon/rilis H-7 s/d H-30 atau pembaruan profil `/seleb/[slug]` figur publik yang sedang naik daun.
+- **Standar Penulisan & Entitas Wajib**:
+  - Gunakan metode **Koray Semantic SEO (`!koray-write`)** + Brand Lexicon wajib + klausul Hak Jawab Pasal 5 UU Pers No. 40/1999 (`/hak-jawab`).
+  - Array `entities` **WAJIB** hanya berisi **nama individu figur publik nyata** (dilarang keras memasukkan kata benda umum, nama portal media, atau frasa topik ke tabel `celebrities`).
+  - Sematkan tautan internal kontekstual ke `/seleb/[slug]` dan `/tools/` terkait.
+- **Alur Eksekusi Next-Run & Definition of Done (DoD)**:
+  1. Riset topik via `search_web` dan pastikan **0% kanibalisasi** terhadap artikel kanonikal eksisting.
+  2. Publish via `scripts/publish_article.py` (guardrail otomatis `>= 800 kata`, tabel forensik, anti-clickbait).
+  3. Perkaya foto (Wikimedia Commons) & biografi (Wikipedia) untuk selebritas baru di D1.
+  4. Sinkronkan D1 → `src/data/mockData.ts`.
+  5. Jalankan `npm run build` dan validasi **GSC Zero-Leak Gate** (`verify_gsc_zero_leak.py` harus `PASSED`).
+  6. Deploy ke Cloudflare Pages (`npx wrangler pages deploy out --project-name ngeghibah-com`) dan verifikasi live `HTTP 200 OK`.
+
+---
+
+## 5. DEPLOYMENT & DEPLOY HOOK SAFETY
 - **Method:** Next.js 14 Static Export (`output: 'export'`) ke folder `out/`.
 - **Deploy Command:** `npx wrangler pages deploy out --project-name ngeghibah-com`.
 - **Edge Functions:** Terletak di folder `functions/` (diproses otomatis oleh Cloudflare Pages).
