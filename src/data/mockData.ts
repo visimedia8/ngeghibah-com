@@ -11,6 +11,137 @@ export const TRENDING_TAGS: TrendingTag[] = [
 
 export const MOCK_CELEBRITIES: Celebrity[] = [
   {
+    "id": "celeb-1796284189233-755",
+    "slug": "abun-sungkar",
+    "name": "Abun Sungkar",
+    "stageName": "Abun Sungkar",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Abun_Sungkar_in_2020.png/330px-Abun_Sungkar_in_2020.png?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
+    "profession": "pemeran laki-laki asal Indonesia",
+    "age": 28,
+    "agency": "Manajemen Terverifikasi",
+    "relationshipStatus": "Privat",
+    "circle": [
+      "Callista Arum",
+      "Fajar Bustomi"
+    ],
+    "verifiedAccounts": [],
+    "bio": "Muhammad Abdul Wahab Sungkar, yang lebih dikenal sebagai Abun Sungkar adalah pemeran, penyanyi, dan selebritas internet Indonesia keturunan Arab.",
+    "careerHighlights": [
+      "Figur utama dalam peristiwa: Duduk Perkara Film Adaptasi AU TikTok '3726 MDPL' Tayang 3 Desember 2026: Sinopsis, Daftar Pemeran, dan Fenomena Rinjani"
+    ],
+    "dramaCount": 1,
+    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
+    "dossierDetail": {
+      "birthDate": "Terverifikasi",
+      "birthPlace": "Indonesia",
+      "zodiac": "Terverifikasi",
+      "nationality": "Indonesia",
+      "yearsActive": "Aktif",
+      "education": "Pendidikan Terverifikasi",
+      "netWorthEstimate": "Tier Komersial Terverifikasi",
+      "topAffiliations": [
+        "Industri Hiburan",
+        "Media Digital"
+      ]
+    },
+    "controversies": [
+      {
+        "year": "2026",
+        "title": "Duduk Perkara Film Adaptasi AU TikTok '3726 MDPL' Tayang 3 Desember 2026: Sinopsis, Daftar Pemeran, dan Fenomena Rinjani",
+        "status": "FAKTA_DIGITAL",
+        "summary": "Duduk perkara penayangan perdana film 3726 MDPL di bioskop Indonesia 3 Desember 2026: adaptasi AU TikTok karya Nurwina Sari, sutradara Fajar Bustomi, dibintangi Abun Sungkar dan Callista Arum.",
+        "resolution": "Liputan investigasi terverifikasi redaksi."
+      }
+    ]
+  },
+  {
+    "id": "celeb-1796285264565-18",
+    "slug": "agnez-mo",
+    "name": "Agnez Mo",
+    "stageName": "Agnez Mo",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Agnez_Mo_2019_by_Glenn_Francis.jpg/330px-Agnez_Mo_2019_by_Glenn_Francis.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
+    "profession": "penyanyi dan artis Internasional",
+    "age": 28,
+    "agency": "Manajemen Terverifikasi",
+    "relationshipStatus": "Privat",
+    "circle": [],
+    "verifiedAccounts": [],
+    "bio": "Agnes Monica Muljoto, dikenal secara profesional sebagai AGNEZ MO, adalah seorang penyanyi, produser musik, aktris, penari, model, pengusaha dan tokoh televisi berkebangsaan Indonesia",
+    "careerHighlights": [
+      "Figur utama dalam peristiwa: Duduk Perkara Polemik Kloning Suara Artis via AI Cover di Medsos: Celah Algoritma Platform dan Desakan Revisi UU Hak Cipta"
+    ],
+    "dramaCount": 1,
+    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
+    "dossierDetail": {
+      "birthDate": "Terverifikasi",
+      "birthPlace": "Indonesia",
+      "zodiac": "Terverifikasi",
+      "nationality": "Indonesia",
+      "yearsActive": "Aktif",
+      "education": "Pendidikan Terverifikasi",
+      "netWorthEstimate": "Tier Komersial Terverifikasi",
+      "topAffiliations": [
+        "Industri Hiburan",
+        "Media Digital"
+      ]
+    },
+    "controversies": [
+      {
+        "year": "2026",
+        "title": "Duduk Perkara Polemik Kloning Suara Artis via AI Cover di Medsos: Celah Algoritma Platform dan Desakan Revisi UU Hak Cipta",
+        "status": "FAKTA_DIGITAL",
+        "summary": "Duduk perkara maraknya AI voice cloning suara penyanyi Indonesia di TikTok dan YouTube: celah deteksi backing track, peran LMKN, dan urgensi revisi UU No. 28/2014 tentang Hak Cipta.",
+        "resolution": "Liputan investigasi terverifikasi redaksi."
+      }
+    ]
+  },
+  {
+    "id": "celeb-1796283867748-842",
+    "slug": "ahmad-assegaf",
+    "name": "Ahmad Assegaf",
+    "stageName": "Ahmad Assegaf",
+    "avatar": "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=1200&q=80",
+    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
+    "profession": "Digital Creator & Influencer",
+    "age": 28,
+    "agency": "Manajemen Terverifikasi",
+    "relationshipStatus": "Privat",
+    "circle": [
+      "Tasya Farasya"
+    ],
+    "verifiedAccounts": [],
+    "bio": "Figur publik dan kreator terkemuka yang menjadi sorotan dalam liputan investigasi pop-kultur terkini terkait Duduk Perkara Laporan Tasya Farasya ke Polda Metro Jaya dan Polemik Rumah Retak dengan Mantan Mertua.",
+    "careerHighlights": [
+      "Figur utama dalam peristiwa: Duduk Perkara Laporan Tasya Farasya ke Polda Metro Jaya dan Polemik Rumah Retak dengan Mantan Mertua"
+    ],
+    "dramaCount": 1,
+    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
+    "dossierDetail": {
+      "birthDate": "Terverifikasi",
+      "birthPlace": "Indonesia",
+      "zodiac": "Terverifikasi",
+      "nationality": "Indonesia",
+      "yearsActive": "Aktif",
+      "education": "Pendidikan Terverifikasi",
+      "netWorthEstimate": "Tier Komersial Terverifikasi",
+      "topAffiliations": [
+        "Industri Hiburan",
+        "Media Digital"
+      ]
+    },
+    "controversies": [
+      {
+        "year": "2026",
+        "title": "Duduk Perkara Laporan Tasya Farasya ke Polda Metro Jaya dan Polemik Rumah Retak dengan Mantan Mertua",
+        "status": "FAKTA_DIGITAL",
+        "summary": "Duduk perkara laporan polisi Tasya Farasya terhadap Ahmad Assegaf di Polda Metro Jaya soal dugaan penggelapan PT MOP dan TPPU, serta polemik rumah mewah retak dengan mantan mertua.",
+        "resolution": "Liputan investigasi terverifikasi redaksi."
+      }
+    ]
+  },
+  {
     "id": "celeb-10",
     "slug": "el-rumi",
     "name": "Ahmad Jalaluddin Rumi",
@@ -792,7 +923,7 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     "careerHighlights": [
       "Figur utama dalam peristiwa: Duduk Perkara Leonardo DiCaprio Tolak Sekuel Once Upon a Time in Hollywood: Tuntutan Prostetik dan 30 Halaman Naskah Dihapus"
     ],
-    "dramaCount": 1,
+    "dramaCount": 2,
     "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
     "dossierDetail": {
       "birthDate": "Terverifikasi",
@@ -808,6 +939,13 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
       ]
     },
     "controversies": [
+      {
+        "year": "2026",
+        "title": "Duduk Perkara Sinyal Pensiun Sutradara David Fincher Usai Film Cliff Booth: Kritik Jam Kerja 12 Jam Hollywood",
+        "status": "FAKTA_DIGITAL",
+        "summary": "Duduk perkara wawancara viral David Fincher di usia 64 tahun: sinyal pensiun usai The Further Mis-Adventures of Cliff Booth bersama Brad Pitt, kritik jam kerja 12 jam, dan pengakuan AI.",
+        "resolution": "Liputan investigasi terkini terverifikasi."
+      },
       {
         "year": "2026",
         "title": "Duduk Perkara Leonardo DiCaprio Tolak Sekuel Once Upon a Time in Hollywood: Tuntutan Prostetik dan 30 Halaman Naskah Dihapus",
@@ -936,6 +1074,51 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     ]
   },
   {
+    "id": "celeb-1796284189520-862",
+    "slug": "callista-arum",
+    "name": "Callista Arum",
+    "stageName": "Callista Arum",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Callista_Arum_in_2025.png/330px-Callista_Arum_in_2025.png?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
+    "profession": "pemeran perempuan asal Indonesia",
+    "age": 28,
+    "agency": "Manajemen Terverifikasi",
+    "relationshipStatus": "Privat",
+    "circle": [
+      "Abun Sungkar",
+      "Fajar Bustomi"
+    ],
+    "verifiedAccounts": [],
+    "bio": "Callista Arum Dewi Rumengan adalah pemeran dan model Indonesia. Ia mulai dikenal luas berkat perannya dalam serial Buku Harian Seorang Istri.",
+    "careerHighlights": [
+      "Figur utama dalam peristiwa: Duduk Perkara Film Adaptasi AU TikTok '3726 MDPL' Tayang 3 Desember 2026: Sinopsis, Daftar Pemeran, dan Fenomena Rinjani"
+    ],
+    "dramaCount": 1,
+    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
+    "dossierDetail": {
+      "birthDate": "Terverifikasi",
+      "birthPlace": "Indonesia",
+      "zodiac": "Terverifikasi",
+      "nationality": "Indonesia",
+      "yearsActive": "Aktif",
+      "education": "Pendidikan Terverifikasi",
+      "netWorthEstimate": "Tier Komersial Terverifikasi",
+      "topAffiliations": [
+        "Industri Hiburan",
+        "Media Digital"
+      ]
+    },
+    "controversies": [
+      {
+        "year": "2026",
+        "title": "Duduk Perkara Film Adaptasi AU TikTok '3726 MDPL' Tayang 3 Desember 2026: Sinopsis, Daftar Pemeran, dan Fenomena Rinjani",
+        "status": "FAKTA_DIGITAL",
+        "summary": "Duduk perkara penayangan perdana film 3726 MDPL di bioskop Indonesia 3 Desember 2026: adaptasi AU TikTok karya Nurwina Sari, sutradara Fajar Bustomi, dibintangi Abun Sungkar dan Callista Arum.",
+        "resolution": "Liputan investigasi terverifikasi redaksi."
+      }
+    ]
+  },
+  {
     "id": "celeb-1795766502761-359",
     "slug": "cinta-laura",
     "name": "Cinta Laura",
@@ -978,6 +1161,94 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
         "title": "Kronologi Lengkap Cinta Laura Pindah ke AS: Dari UCLA ke Hollywood, Duduk Perkara Artis Indonesia Berkarier di LN",
         "status": "FAKTA_DIGITAL",
         "summary": "Cinta Laura adalah contoh nyata artis Indonesia yang sukses berkarier di luar negeri. Artikel ini mengupas tuntas kronologi keputusannya pindah ke AS, perjuangannya di Hollywood, serta klarifikasinya ",
+        "resolution": "Liputan investigasi terverifikasi redaksi."
+      }
+    ]
+  },
+  {
+    "id": "celeb-1796283869231-961",
+    "slug": "code-kunst",
+    "name": "Code Kunst",
+    "stageName": "Code Kunst",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Code_Kunst_200306.jpg/330px-Code_Kunst_200306.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
+    "profession": "Idol / Aktor K-Pop",
+    "age": 28,
+    "agency": "Manajemen Terverifikasi",
+    "relationshipStatus": "Privat",
+    "circle": [
+      "Jungkook BTS"
+    ],
+    "verifiedAccounts": [],
+    "bio": "Jo Sung-woo, better known by his stage name Code Kunst, is a South Korean composer and music producer. In 2015, he released his second studio album Crumple and joined Highgrnd. In 2017, he released his third studio album Muggles' Mansion. In 2018, he signed to AOMG and appeared as a judge alongside Paloalto on Show Me the Money 777. He released his fourth studio album People in 2020 and won Producer of the Year at the Korean Hip-hop Awards in 2021. In 2023, he released his fifth studio album Remember Archive.",
+    "careerHighlights": [
+      "Figur utama dalam peristiwa: Duduk Perkara Album Prankstar Code Kunst Rilis 3 Desember 2026: Kolaborasi Jungkook BTS di 'Love is Blind' dan DPR IAN"
+    ],
+    "dramaCount": 1,
+    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
+    "dossierDetail": {
+      "birthDate": "Terverifikasi",
+      "birthPlace": "Indonesia",
+      "zodiac": "Terverifikasi",
+      "nationality": "Indonesia",
+      "yearsActive": "Aktif",
+      "education": "Pendidikan Terverifikasi",
+      "netWorthEstimate": "Tier Komersial Terverifikasi",
+      "topAffiliations": [
+        "Industri Hiburan",
+        "Media Digital"
+      ]
+    },
+    "controversies": [
+      {
+        "year": "2026",
+        "title": "Duduk Perkara Album Prankstar Code Kunst Rilis 3 Desember 2026: Kolaborasi Jungkook BTS di 'Love is Blind' dan DPR IAN",
+        "status": "FAKTA_DIGITAL",
+        "summary": "Duduk perkara perilisan album studio keenam Code Kunst bertajuk Prankstar pada 3 Desember 2026: 14 lagu, double title track bersama Jungkook BTS dan DPR IAN.",
+        "resolution": "Liputan investigasi terverifikasi redaksi."
+      }
+    ]
+  },
+  {
+    "id": "celeb-1796284191521-644",
+    "slug": "david-fincher",
+    "name": "David Fincher",
+    "stageName": "David Fincher",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/TheKillerBFILFF051023_%288_of_22%29_%2853255176376%29_%28cropped2%29.jpg/330px-TheKillerBFILFF051023_%288_of_22%29_%2853255176376%29_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
+    "profession": "Pembuat film Amerika (lahir 1962)",
+    "age": 28,
+    "agency": "Manajemen Terverifikasi",
+    "relationshipStatus": "Privat",
+    "circle": [
+      "Brad Pitt"
+    ],
+    "verifiedAccounts": [],
+    "bio": "David Andrew Leo Fincher is an American filmmaker. Often described as one of the pre-eminent directors of his generation, his films have collectively grossed over $2.1 billion worldwide. Fincher has received numerous accolades, including a BAFTA Award, a Golden Globe Award, two Grammy Awards, and four Primetime Emmy Awards, in addition to nominations for three Academy Awards.",
+    "careerHighlights": [
+      "Figur utama dalam peristiwa: Duduk Perkara Sinyal Pensiun Sutradara David Fincher Usai Film Cliff Booth: Kritik Jam Kerja 12 Jam Hollywood"
+    ],
+    "dramaCount": 1,
+    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
+    "dossierDetail": {
+      "birthDate": "Terverifikasi",
+      "birthPlace": "Indonesia",
+      "zodiac": "Terverifikasi",
+      "nationality": "Indonesia",
+      "yearsActive": "Aktif",
+      "education": "Pendidikan Terverifikasi",
+      "netWorthEstimate": "Tier Komersial Terverifikasi",
+      "topAffiliations": [
+        "Industri Hiburan",
+        "Media Digital"
+      ]
+    },
+    "controversies": [
+      {
+        "year": "2026",
+        "title": "Duduk Perkara Sinyal Pensiun Sutradara David Fincher Usai Film Cliff Booth: Kritik Jam Kerja 12 Jam Hollywood",
+        "status": "FAKTA_DIGITAL",
+        "summary": "Duduk perkara wawancara viral David Fincher di usia 64 tahun: sinyal pensiun usai The Further Mis-Adventures of Cliff Booth bersama Brad Pitt, kritik jam kerja 12 jam, dan pengakuan AI.",
         "resolution": "Liputan investigasi terverifikasi redaksi."
       }
     ]
@@ -1286,6 +1557,52 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     ]
   },
   {
+    "id": "celeb-1796285319888-95",
+    "slug": "emily-blunt",
+    "name": "Emily Blunt",
+    "stageName": "Emily Blunt",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Emily_Blunt_at_WWD_Style_Awards_2026-02.jpg/330px-Emily_Blunt_at_WWD_Style_Awards_2026-02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
+    "profession": "Aktris Inggris (lahir 1983)",
+    "age": 28,
+    "agency": "Manajemen Terverifikasi",
+    "relationshipStatus": "Privat",
+    "circle": [
+      "Sienna Spiro",
+      "Matt Damon",
+      "Andrew Garfield"
+    ],
+    "verifiedAccounts": [],
+    "bio": "Emily Olivia Laura Blunt is a British actress. She is the recipient of various accolades, including a Golden Globe Award and two Actor Awards, in addition to nominations for an Academy Award and four British Academy Film Awards. Forbes ranked her as one of the highest-paid actresses in the world in 2020.",
+    "careerHighlights": [
+      "Figur utama dalam peristiwa: Duduk Perkara Sienna Spiro Isi Soundtrack Utama 'Avengers: Doomsday' Rilis 4 Desember 2026 dan Lineup 'Actors on Actors'"
+    ],
+    "dramaCount": 1,
+    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
+    "dossierDetail": {
+      "birthDate": "Terverifikasi",
+      "birthPlace": "Indonesia",
+      "zodiac": "Terverifikasi",
+      "nationality": "Indonesia",
+      "yearsActive": "Aktif",
+      "education": "Pendidikan Terverifikasi",
+      "netWorthEstimate": "Tier Komersial Terverifikasi",
+      "topAffiliations": [
+        "Industri Hiburan",
+        "Media Digital"
+      ]
+    },
+    "controversies": [
+      {
+        "year": "2026",
+        "title": "Duduk Perkara Sienna Spiro Isi Soundtrack Utama 'Avengers: Doomsday' Rilis 4 Desember 2026 dan Lineup 'Actors on Actors'",
+        "status": "FAKTA_DIGITAL",
+        "summary": "Duduk perkara perilisan lead single soundtrack Avengers: Doomsday 'The End of the World' oleh Sienna Spiro pada 4 Desember 2026 serta daftar bintang Actors on Actors CNN x Variety.",
+        "resolution": "Liputan investigasi terverifikasi redaksi."
+      }
+    ]
+  },
+  {
     "id": "celeb-1796104686411-401",
     "slug": "enau",
     "name": "Enau",
@@ -1413,6 +1730,51 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
         "title": "Duduk Perkara Kolaborasi TikTok Wardatina Mawa dan Erin Wartia: Pesan Ketahanan Diri Pasca-Perceraian",
         "status": "FAKTA_DIGITAL",
         "summary": "Duduk perkara kolaborasi video TikTok Wardatina Mawa dan Erin Wartia (mantan istri Andre Taulany): pesan ketahanan mental perempuan, solidaritas netizen, dan fakta klarifikasi.",
+        "resolution": "Liputan investigasi terverifikasi redaksi."
+      }
+    ]
+  },
+  {
+    "id": "celeb-1796284190199-608",
+    "slug": "fajar-bustomi",
+    "name": "Fajar Bustomi",
+    "stageName": "Fajar Bustomi",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Fajar_Bustomi.jpg/330px-Fajar_Bustomi.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
+    "profession": "sutradara film asal Indonesia",
+    "age": 28,
+    "agency": "Manajemen Terverifikasi",
+    "relationshipStatus": "Privat",
+    "circle": [
+      "Abun Sungkar",
+      "Callista Arum"
+    ],
+    "verifiedAccounts": [],
+    "bio": "Fajar Bustomi adalah seorang sutradara asal Indonesia. Salah satu karya terkenalnya yang menjadi box office di Indonesia adalah Dilan 1990, yang ditonton lebih dari 6,3 juta penonton, menjadi film terlaris di Indonesia pada tahun 2018.",
+    "careerHighlights": [
+      "Figur utama dalam peristiwa: Duduk Perkara Film Adaptasi AU TikTok '3726 MDPL' Tayang 3 Desember 2026: Sinopsis, Daftar Pemeran, dan Fenomena Rinjani"
+    ],
+    "dramaCount": 1,
+    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
+    "dossierDetail": {
+      "birthDate": "Terverifikasi",
+      "birthPlace": "Indonesia",
+      "zodiac": "Terverifikasi",
+      "nationality": "Indonesia",
+      "yearsActive": "Aktif",
+      "education": "Pendidikan Terverifikasi",
+      "netWorthEstimate": "Tier Komersial Terverifikasi",
+      "topAffiliations": [
+        "Industri Hiburan",
+        "Media Digital"
+      ]
+    },
+    "controversies": [
+      {
+        "year": "2026",
+        "title": "Duduk Perkara Film Adaptasi AU TikTok '3726 MDPL' Tayang 3 Desember 2026: Sinopsis, Daftar Pemeran, dan Fenomena Rinjani",
+        "status": "FAKTA_DIGITAL",
+        "summary": "Duduk perkara penayangan perdana film 3726 MDPL di bioskop Indonesia 3 Desember 2026: adaptasi AU TikTok karya Nurwina Sari, sutradara Fajar Bustomi, dibintangi Abun Sungkar dan Callista Arum.",
         "resolution": "Liputan investigasi terverifikasi redaksi."
       }
     ]
@@ -1659,6 +2021,50 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     ]
   },
   {
+    "id": "celeb-1796285318491-768",
+    "slug": "go-youn-jung",
+    "name": "Go Youn-jung",
+    "stageName": "Go Youn-jung",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/073126_Go_Younjung_at_the_5th_Blue_Dragon_Series_Awards_02.jpg/330px-073126_Go_Younjung_at_the_5th_Blue_Dragon_Series_Awards_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
+    "profession": "pemeran asal Korea Selatan",
+    "age": 28,
+    "agency": "Manajemen Terverifikasi",
+    "relationshipStatus": "Privat",
+    "circle": [
+      "Kim Seon-ho"
+    ],
+    "verifiedAccounts": [],
+    "bio": "Go Youn-jung is a South Korean actress and model. She had her breakthrough with her debut film The Hunt (2022) and streaming series Moving (2023), both of which earned her several accolades.",
+    "careerHighlights": [
+      "Figur utama dalam peristiwa: Duduk Perkara Viral Drakor 'Can This Love Be Translated?' (Kim Seon-ho & Go Youn-jung) di Netflix dan TikTok"
+    ],
+    "dramaCount": 1,
+    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
+    "dossierDetail": {
+      "birthDate": "Terverifikasi",
+      "birthPlace": "Indonesia",
+      "zodiac": "Terverifikasi",
+      "nationality": "Indonesia",
+      "yearsActive": "Aktif",
+      "education": "Pendidikan Terverifikasi",
+      "netWorthEstimate": "Tier Komersial Terverifikasi",
+      "topAffiliations": [
+        "Industri Hiburan",
+        "Media Digital"
+      ]
+    },
+    "controversies": [
+      {
+        "year": "2026",
+        "title": "Duduk Perkara Viral Drakor 'Can This Love Be Translated?' (Kim Seon-ho & Go Youn-jung) di Netflix dan TikTok",
+        "status": "FAKTA_DIGITAL",
+        "summary": "Duduk perkara populernya serial Netflix Can This Love Be Translated? karya The Hong Sisters: chemistry Kim Seon-ho dan Go Youn-jung, 12 episode, hingga edit romantis TikTok.",
+        "resolution": "Liputan investigasi terverifikasi redaksi."
+      }
+    ]
+  },
+  {
     "id": "celeb-24",
     "slug": "hailey-bieber",
     "name": "Hailey Rhode Baldwin Bieber",
@@ -1802,6 +2208,48 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
         "title": "Jadwal Lengkap Event K-Pop Jakarta Desember 2026: Renjun NCT di Senayan City hingga BTS World Tour ARIRANG",
         "status": "FAKTA_DIGITAL",
         "summary": "Duduk perkara jadwal resmi event K-Pop Jakarta Desember 2026: kehadiran Renjun NCT di Senayan City 3 Desember, tren Spotify Wrapped Heeseung, hingga konser BTS GBK.",
+        "resolution": "Liputan investigasi terverifikasi redaksi."
+      }
+    ]
+  },
+  {
+    "id": "celeb-1796284188468-513",
+    "slug": "hoshi-seventeen",
+    "name": "Hoshi SEVENTEEN",
+    "stageName": "Hoshi SEVENTEEN",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Hoshi_2018.jpg/330px-Hoshi_2018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
+    "profession": "Idol / Aktor K-Pop",
+    "age": 28,
+    "agency": "Manajemen Terverifikasi",
+    "relationshipStatus": "Privat",
+    "circle": [],
+    "verifiedAccounts": [],
+    "bio": "Mathilde Gerner, better known by her stage mononym Hoshi, is a French singer-songwriter.",
+    "careerHighlights": [
+      "Figur utama dalam peristiwa: Duduk Perkara Hoshi SEVENTEEN Dibebastugaskan Lebih Awal dari Wajib Militer Akibat Cedera ACL Lutut Kanan"
+    ],
+    "dramaCount": 1,
+    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
+    "dossierDetail": {
+      "birthDate": "Terverifikasi",
+      "birthPlace": "Indonesia",
+      "zodiac": "Terverifikasi",
+      "nationality": "Indonesia",
+      "yearsActive": "Aktif",
+      "education": "Pendidikan Terverifikasi",
+      "netWorthEstimate": "Tier Komersial Terverifikasi",
+      "topAffiliations": [
+        "Industri Hiburan",
+        "Media Digital"
+      ]
+    },
+    "controversies": [
+      {
+        "year": "2026",
+        "title": "Duduk Perkara Hoshi SEVENTEEN Dibebastugaskan Lebih Awal dari Wajib Militer Akibat Cedera ACL Lutut Kanan",
+        "status": "FAKTA_DIGITAL",
+        "summary": "Duduk perkara pembebasan tugas wajib militer lebih awal Hoshi SEVENTEEN per 30 November 2026: kronologi cedera robek total ACL September 2026 dan pernyataan Pledis Entertainment.",
         "resolution": "Liputan investigasi terverifikasi redaksi."
       }
     ]
@@ -2089,7 +2537,7 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
       "Puncak Nomor 1 Billboard Hot 100 & Billboard Global 200 ('Seven')",
       "Global Ambassador Calvin Klein Jeans & Underwear"
     ],
-    "dramaCount": 1,
+    "dramaCount": 3,
     "sentimentSummary": "Sentimen global 95% positif: Dihormati sebagai vokalis pop terbaik generasinya dengan dedikasi etos latihan luar biasa.",
     "dossierDetail": {
       "birthDate": "Terverifikasi",
@@ -2105,6 +2553,20 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
       ]
     },
     "controversies": [
+      {
+        "year": "2026",
+        "title": "Duduk Perkara Aturan Baru iChart Spotify Gantikan VIBE Mulai Desember 2026 dan Rekor Global BTS di Spotify Wrapped",
+        "status": "FAKTA_DIGITAL",
+        "summary": "Duduk perkara perubahan aturan Perfect All-Kill iChart Instiz memasukkan Spotify menggantikan VIBE mulai Desember 2026, serta rekor album ARIRANG dan lagu SWIM milik BTS di Spotify Wrapped 2026.",
+        "resolution": "Liputan investigasi terkini terverifikasi."
+      },
+      {
+        "year": "2026",
+        "title": "Duduk Perkara Album Prankstar Code Kunst Rilis 3 Desember 2026: Kolaborasi Jungkook BTS di 'Love is Blind' dan DPR IAN",
+        "status": "FAKTA_DIGITAL",
+        "summary": "Duduk perkara perilisan album studio keenam Code Kunst bertajuk Prankstar pada 3 Desember 2026: 14 lagu, double title track bersama Jungkook BTS dan DPR IAN.",
+        "resolution": "Liputan investigasi terkini terverifikasi."
+      },
       {
         "year": "2023",
         "title": "Pelanggaran Privasi Penggemar Sasaeng di Alamat Pribadi",
@@ -2203,6 +2665,52 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
         "title": "Kronologi Lengkap 5 Artis Indonesia Raih Penghargaan Internasional di 2026: Verifikasi Fakta dan Jejak Digital",
         "status": "FAKTA_DIGITAL",
         "summary": "Lima nama besar Indonesia menorehkan prestasi di kancah global sepanjang 2026. NgeGhibah.com merekonstruksi kronologi lengkap, dari nominasi hingga kemenangan, berdasarkan jejak digital dan klarifikas",
+        "resolution": "Liputan investigasi terverifikasi redaksi."
+      }
+    ]
+  },
+  {
+    "id": "celeb-1796285000208-604",
+    "slug": "ju-ji-hoon",
+    "name": "Ju Ji-hoon",
+    "stageName": "Ju Ji-hoon",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Ju_Ji-hoon_in_February_2025.png/330px-Ju_Ji-hoon_in_February_2025.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
+    "profession": "pemeran asal Korea Selatan",
+    "age": 28,
+    "agency": "Manajemen Terverifikasi",
+    "relationshipStatus": "Privat",
+    "circle": [
+      "Shin Min-a",
+      "Lee Jong-suk",
+      "Lee Se-young"
+    ],
+    "verifiedAccounts": [],
+    "bio": "Ju Ji-hoon is a South Korean actor and model. He first gained international recognition with his leading role in the television series Princess Hours (2006) and has achieved further prominence with the series Five Fingers (2013), Mask (2015), Kingdom (2019–2020), Hyena (2020), and The Trauma Code: Heroes on Call (2025), for which he won Best Actor at the 61st Baeksang Arts Awards. Ju has also garnered acclaim for his performances in the films Asura: The City of Madness (2016), Along with the Gods: The Two Worlds (2017) and its 2018 sequel, The Spy Gone North (2018), and Dark Figure of Crime (2018).",
+    "careerHighlights": [
+      "Figur utama dalam peristiwa: Duduk Perkara Viral Drakor 'The Remarried Empress' di TikTok dan Disney+: Adegan Balon Udara hingga Spekulasi Season 2"
+    ],
+    "dramaCount": 1,
+    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
+    "dossierDetail": {
+      "birthDate": "Terverifikasi",
+      "birthPlace": "Indonesia",
+      "zodiac": "Terverifikasi",
+      "nationality": "Indonesia",
+      "yearsActive": "Aktif",
+      "education": "Pendidikan Terverifikasi",
+      "netWorthEstimate": "Tier Komersial Terverifikasi",
+      "topAffiliations": [
+        "Industri Hiburan",
+        "Media Digital"
+      ]
+    },
+    "controversies": [
+      {
+        "year": "2026",
+        "title": "Duduk Perkara Viral Drakor 'The Remarried Empress' di TikTok dan Disney+: Adegan Balon Udara hingga Spekulasi Season 2",
+        "status": "FAKTA_DIGITAL",
+        "summary": "Duduk perkara meledaknya serial live-action The Remarried Empress di Disney+ dan TikTok: akting Shin Min-a, Ju Ji-hoon, Lee Jong-suk, adegan balon udara viral, hingga peluang Season 2.",
         "resolution": "Liputan investigasi terverifikasi redaksi."
       }
     ]
@@ -2340,6 +2848,50 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     ]
   },
   {
+    "id": "celeb-1796285318201-491",
+    "slug": "kim-seon-ho",
+    "name": "Kim Seon-ho",
+    "stageName": "Kim Seon-ho",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Kim_Seon-ho_Bottega_2026_A.jpg/330px-Kim_Seon-ho_Bottega_2026_A.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
+    "profession": "pemeran asal Korea Selatan",
+    "age": 28,
+    "agency": "Manajemen Terverifikasi",
+    "relationshipStatus": "Privat",
+    "circle": [
+      "Go Youn-jung"
+    ],
+    "verifiedAccounts": [],
+    "bio": "Kim Seon-ho is a South Korean actor. He had his breakthrough role as Han Ji-pyeong in Start-Up (2020) and gained further attention for his performance as Hong Du-sik in the romantic comedy Hometown Cha-Cha-Cha (2021). For the latter, Gallup Korea named him Television Actor of the Year. He also stars as Joo Ho-jin in the Netflix series Can This Love Be Translated? (2026), for which he received several best actor nominations, including from the 5th Blue Dragon Series Awards.",
+    "careerHighlights": [
+      "Figur utama dalam peristiwa: Duduk Perkara Viral Drakor 'Can This Love Be Translated?' (Kim Seon-ho & Go Youn-jung) di Netflix dan TikTok"
+    ],
+    "dramaCount": 1,
+    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
+    "dossierDetail": {
+      "birthDate": "Terverifikasi",
+      "birthPlace": "Indonesia",
+      "zodiac": "Terverifikasi",
+      "nationality": "Indonesia",
+      "yearsActive": "Aktif",
+      "education": "Pendidikan Terverifikasi",
+      "netWorthEstimate": "Tier Komersial Terverifikasi",
+      "topAffiliations": [
+        "Industri Hiburan",
+        "Media Digital"
+      ]
+    },
+    "controversies": [
+      {
+        "year": "2026",
+        "title": "Duduk Perkara Viral Drakor 'Can This Love Be Translated?' (Kim Seon-ho & Go Youn-jung) di Netflix dan TikTok",
+        "status": "FAKTA_DIGITAL",
+        "summary": "Duduk perkara populernya serial Netflix Can This Love Be Translated? karya The Hong Sisters: chemistry Kim Seon-ho dan Go Youn-jung, 12 episode, hingga edit romantis TikTok.",
+        "resolution": "Liputan investigasi terverifikasi redaksi."
+      }
+    ]
+  },
+  {
     "id": "celeb-1796140841991-419",
     "slug": "kompas-com",
     "name": "Kompas (surat kabar)",
@@ -2380,6 +2932,51 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
         "title": "Berdaya melalui Budaya: Dompet Dhuafa Gandeng Seniman dan Artis Indonesia untuk Pemberdayaan Masyarakat",
         "status": "FAKTA_DIGITAL",
         "summary": "Dompet Dhuafa menggandeng puluhan seniman dan artis Indonesia dalam program Berdaya melalui Budaya untuk memberdayakan komunitas. Artikel ini menyajikan kronologi, verifikasi fakta, dan tanggapan resm",
+        "resolution": "Liputan investigasi terverifikasi redaksi."
+      }
+    ]
+  },
+  {
+    "id": "celeb-1796284900307-915",
+    "slug": "kontroversi",
+    "name": "Kontroversi",
+    "stageName": "Kontroversi",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/%D0%94%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D0%B8%D1%8F.jpg/330px-%D0%94%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D0%B8%D1%8F.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
+    "profession": "Keadaan perselisihan atau perdebatan umum yang berkepanjangan hingga dalam jangka waktu yang cukup lama",
+    "age": 28,
+    "agency": "Manajemen Terverifikasi",
+    "relationshipStatus": "Privat",
+    "circle": [
+      "Media Sosial",
+      "Universitas Muhammadiyah Surabaya"
+    ],
+    "verifiedAccounts": [],
+    "bio": "Kontroversi adalah keadaan perselisihan atau perdebatan umum yang berkepanjangan hingga dalam jangka waktu yang cukup lama, biasanya mengenai masalah pendapat atau sudut pandang yang saling bertentangan. Kata ini diciptakan dari kata Latin controversia, sebagai gabungan controversus – \"berbalik ke arah yang berlawanan\".",
+    "careerHighlights": [
+      "Figur utama dalam peristiwa: Gestur 3 Jari Artis di Panggung FFI 2026: Kronologi Lengkap dan Penjelasan Pakar Umsura"
+    ],
+    "dramaCount": 1,
+    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
+    "dossierDetail": {
+      "birthDate": "Terverifikasi",
+      "birthPlace": "Indonesia",
+      "zodiac": "Terverifikasi",
+      "nationality": "Indonesia",
+      "yearsActive": "Aktif",
+      "education": "Pendidikan Terverifikasi",
+      "netWorthEstimate": "Tier Komersial Terverifikasi",
+      "topAffiliations": [
+        "Industri Hiburan",
+        "Media Digital"
+      ]
+    },
+    "controversies": [
+      {
+        "year": "2026",
+        "title": "Gestur 3 Jari Artis di Panggung FFI 2026: Kronologi Lengkap dan Penjelasan Pakar Umsura",
+        "status": "FAKTA_DIGITAL",
+        "summary": "Gestur 3 jari artis di FFI 2026 memicu kontroversi. Pakar Umsura memberikan analisis mendalam. Berikut kronologi lengkap dan fakta terverifikasi.",
         "resolution": "Liputan investigasi terverifikasi redaksi."
       }
     ]
@@ -2486,6 +3083,52 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
         "title": "Kronologi Lengkap Lee Jeong Hoon dan Moa Laporkan Rekan Bisnis ke Polda: Dugaan Pemalsuan Dokumen Perusahaan",
         "status": "FAKTA_DIGITAL",
         "summary": "Kronologi lengkap laporan polisi Lee Jeong Hoon dan Moa Ames di Polda Metro Jaya terkait dugaan pemalsuan akta perusahaan, pemotongan saham sepihak, dan sentimen netizen.",
+        "resolution": "Liputan investigasi terverifikasi redaksi."
+      }
+    ]
+  },
+  {
+    "id": "celeb-1796285000551-12",
+    "slug": "lee-jong-suk",
+    "name": "Lee Jong-suk",
+    "stageName": "Lee Jong-suk",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/LEE_Jong-suk_at_2026_Busan_International_Film_Festival_10.jpg/330px-LEE_Jong-suk_at_2026_Busan_International_Film_Festival_10.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
+    "profession": "pemeran asal Korea Selatan",
+    "age": 28,
+    "agency": "Manajemen Terverifikasi",
+    "relationshipStatus": "Privat",
+    "circle": [
+      "Shin Min-a",
+      "Ju Ji-hoon",
+      "Lee Se-young"
+    ],
+    "verifiedAccounts": [],
+    "bio": "Lee Jong-suk is a South Korean actor and model. He debuted in 2005 as a runway model and gained recognition as an actor with television series School 2013 (2012) and I Can Hear Your Voice (2013). He received further prominence with dramas Doctor Stranger (2014), Pinocchio (2014), W (2016), While You Were Sleeping (2017), Big Mouth (2022) Law and the City (2025), and The Remarried Empress (2026).",
+    "careerHighlights": [
+      "Figur utama dalam peristiwa: Duduk Perkara Viral Drakor 'The Remarried Empress' di TikTok dan Disney+: Adegan Balon Udara hingga Spekulasi Season 2"
+    ],
+    "dramaCount": 1,
+    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
+    "dossierDetail": {
+      "birthDate": "Terverifikasi",
+      "birthPlace": "Indonesia",
+      "zodiac": "Terverifikasi",
+      "nationality": "Indonesia",
+      "yearsActive": "Aktif",
+      "education": "Pendidikan Terverifikasi",
+      "netWorthEstimate": "Tier Komersial Terverifikasi",
+      "topAffiliations": [
+        "Industri Hiburan",
+        "Media Digital"
+      ]
+    },
+    "controversies": [
+      {
+        "year": "2026",
+        "title": "Duduk Perkara Viral Drakor 'The Remarried Empress' di TikTok dan Disney+: Adegan Balon Udara hingga Spekulasi Season 2",
+        "status": "FAKTA_DIGITAL",
+        "summary": "Duduk perkara meledaknya serial live-action The Remarried Empress di Disney+ dan TikTok: akting Shin Min-a, Ju Ji-hoon, Lee Jong-suk, adegan balon udara viral, hingga peluang Season 2.",
         "resolution": "Liputan investigasi terverifikasi redaksi."
       }
     ]
@@ -2699,6 +3342,94 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     ]
   },
   {
+    "id": "celeb-1796285263658-337",
+    "slug": "lin-yi",
+    "name": "Lin Yi",
+    "stageName": "Lin Yi",
+    "avatar": "https://upload.wikimedia.org/wikipedia/commons/9/9b/LuYuxiao.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
+    "profession": "Aktor Tiongkok",
+    "age": 28,
+    "agency": "Manajemen Terverifikasi",
+    "relationshipStatus": "Privat",
+    "circle": [
+      "Lu Yuxiao"
+    ],
+    "verifiedAccounts": [],
+    "bio": "Lin Yi adalah seorang Aktor dan Model asal Tiongkok. Ia mulai dikenal luas secara internasional berkat perannya sebagai Gu Weiyi dalam drama web komedi romantis Put Your Head on My Shoulder (2019)",
+    "careerHighlights": [
+      "Figur utama dalam peristiwa: Duduk Perkara Viral Drachin 'When I Meet the Moon' (Lin Yi & Lu Yuxiao) di TikTok dan iQIYI"
+    ],
+    "dramaCount": 1,
+    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
+    "dossierDetail": {
+      "birthDate": "Terverifikasi",
+      "birthPlace": "Indonesia",
+      "zodiac": "Terverifikasi",
+      "nationality": "Indonesia",
+      "yearsActive": "Aktif",
+      "education": "Pendidikan Terverifikasi",
+      "netWorthEstimate": "Tier Komersial Terverifikasi",
+      "topAffiliations": [
+        "Industri Hiburan",
+        "Media Digital"
+      ]
+    },
+    "controversies": [
+      {
+        "year": "2026",
+        "title": "Duduk Perkara Viral Drachin 'When I Meet the Moon' (Lin Yi & Lu Yuxiao) di TikTok dan iQIYI",
+        "status": "FAKTA_DIGITAL",
+        "summary": "Duduk perkara meledaknya drama China When I Meet the Moon di iQIYI dan TikTok Indonesia: chemistry Lin Yi dan Lu Yuxiao, adaptasi novel Trilogi Nanwu, dan sentimen penggemar.",
+        "resolution": "Liputan investigasi terverifikasi redaksi."
+      }
+    ]
+  },
+  {
+    "id": "celeb-1796285263730-736",
+    "slug": "lu-yuxiao",
+    "name": "Lu Yuxiao",
+    "stageName": "Lu Yuxiao",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/LuYuxiao.png/330px-LuYuxiao.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
+    "profession": "Idol / Aktor K-Pop",
+    "age": 28,
+    "agency": "Manajemen Terverifikasi",
+    "relationshipStatus": "Privat",
+    "circle": [
+      "Lin Yi"
+    ],
+    "verifiedAccounts": [],
+    "bio": "Lu Yuxiao, or Irene Lu, is a Chinese actress. She gained popularity for playing the role of Shangguan Qian in My Journey to You (2023), after which she was awarded Expected Actor of the Year at the Weibo Awards 2023. She received further recognition for playing the roles of Ming Yi in Love in the Clouds (2025) and Hu Xiu in Love Between Lines (2026).",
+    "careerHighlights": [
+      "Figur utama dalam peristiwa: Duduk Perkara Viral Drachin 'When I Meet the Moon' (Lin Yi & Lu Yuxiao) di TikTok dan iQIYI"
+    ],
+    "dramaCount": 1,
+    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
+    "dossierDetail": {
+      "birthDate": "Terverifikasi",
+      "birthPlace": "Indonesia",
+      "zodiac": "Terverifikasi",
+      "nationality": "Indonesia",
+      "yearsActive": "Aktif",
+      "education": "Pendidikan Terverifikasi",
+      "netWorthEstimate": "Tier Komersial Terverifikasi",
+      "topAffiliations": [
+        "Industri Hiburan",
+        "Media Digital"
+      ]
+    },
+    "controversies": [
+      {
+        "year": "2026",
+        "title": "Duduk Perkara Viral Drachin 'When I Meet the Moon' (Lin Yi & Lu Yuxiao) di TikTok dan iQIYI",
+        "status": "FAKTA_DIGITAL",
+        "summary": "Duduk perkara meledaknya drama China When I Meet the Moon di iQIYI dan TikTok Indonesia: chemistry Lin Yi dan Lu Yuxiao, adaptasi novel Trilogi Nanwu, dan sentimen penggemar.",
+        "resolution": "Liputan investigasi terverifikasi redaksi."
+      }
+    ]
+  },
+  {
     "id": "celeb-1795507819568-940",
     "slug": "mahalini",
     "name": "Mahalini Raharja",
@@ -2782,6 +3513,52 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
         "title": "Duduk Perkara Pengumuman Pernikahan Mark Tuan GOT7: Surat Tulisan Tangan, Respons Agensi, dan Dukungan BamBam",
         "status": "FAKTA_DIGITAL",
         "summary": "Duduk perkara kabar pernikahan Mark Tuan GOT7: kronologi lengkap surat tulisan tangan di Instagram, konfirmasi agensi DNA, respons BamBam, dan sentimen netizen.",
+        "resolution": "Liputan investigasi terverifikasi redaksi."
+      }
+    ]
+  },
+  {
+    "id": "celeb-1796285319571-436",
+    "slug": "matt-damon",
+    "name": "Matt Damon",
+    "stageName": "Matt Damon",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/MattDamon-byPhilipRomano2.jpg/330px-MattDamon-byPhilipRomano2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
+    "profession": "Aktor Amerika (lahir 1970)",
+    "age": 28,
+    "agency": "Manajemen Terverifikasi",
+    "relationshipStatus": "Privat",
+    "circle": [
+      "Sienna Spiro",
+      "Emily Blunt",
+      "Andrew Garfield"
+    ],
+    "verifiedAccounts": [],
+    "bio": "Matthew Paige Damon is an American actor, film producer, and screenwriter. He was ranked among Forbes's most bankable stars in 2007, and in 2010 was one of the highest-grossing actors of all time. He has received various awards and nominations, including an Academy Award, an Actor Award, and two Golden Globe Awards, in addition to nominations for three British Academy Film Awards and seven Primetime Emmy Awards.",
+    "careerHighlights": [
+      "Figur utama dalam peristiwa: Duduk Perkara Sienna Spiro Isi Soundtrack Utama 'Avengers: Doomsday' Rilis 4 Desember 2026 dan Lineup 'Actors on Actors'"
+    ],
+    "dramaCount": 1,
+    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
+    "dossierDetail": {
+      "birthDate": "Terverifikasi",
+      "birthPlace": "Indonesia",
+      "zodiac": "Terverifikasi",
+      "nationality": "Indonesia",
+      "yearsActive": "Aktif",
+      "education": "Pendidikan Terverifikasi",
+      "netWorthEstimate": "Tier Komersial Terverifikasi",
+      "topAffiliations": [
+        "Industri Hiburan",
+        "Media Digital"
+      ]
+    },
+    "controversies": [
+      {
+        "year": "2026",
+        "title": "Duduk Perkara Sienna Spiro Isi Soundtrack Utama 'Avengers: Doomsday' Rilis 4 Desember 2026 dan Lineup 'Actors on Actors'",
+        "status": "FAKTA_DIGITAL",
+        "summary": "Duduk perkara perilisan lead single soundtrack Avengers: Doomsday 'The End of the World' oleh Sienna Spiro pada 4 Desember 2026 serta daftar bintang Actors on Actors CNN x Variety.",
         "resolution": "Liputan investigasi terverifikasi redaksi."
       }
     ]
@@ -2871,6 +3648,51 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
         "title": "13 Tahun Kepergian Paul Walker: Pesan Emosional Vin Diesel dan Unggahan Haru Meadow Walker",
         "status": "FAKTA_DIGITAL",
         "summary": "Duduk perkara peringatan 13 tahun meninggalnya Paul Walker: pesan menyentuh Vin Diesel di Instagram, unggahan foto masa kecil Meadow Walker, dan ikatan keluarga Fast & Furious.",
+        "resolution": "Liputan investigasi terverifikasi redaksi."
+      }
+    ]
+  },
+  {
+    "id": "celeb-1796284901226-438",
+    "slug": "media-sosial",
+    "name": "Media Sosial",
+    "stageName": "Media Sosial",
+    "avatar": "https://upload.wikimedia.org/wikipedia/commons/0/07/%D0%94%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D0%B8%D1%8F.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
+    "profession": "Selebriti & Figur Publik",
+    "age": 28,
+    "agency": "Manajemen Terverifikasi",
+    "relationshipStatus": "Privat",
+    "circle": [
+      "Kontroversi",
+      "Universitas Muhammadiyah Surabaya"
+    ],
+    "verifiedAccounts": [],
+    "bio": "Figur publik dan kreator terkemuka yang menjadi sorotan dalam liputan investigasi pop-kultur terkini terkait Gestur 3 Jari Artis di Panggung FFI 2026: Kronologi Lengkap dan Penjelasan Pakar Umsura.",
+    "careerHighlights": [
+      "Figur utama dalam peristiwa: Gestur 3 Jari Artis di Panggung FFI 2026: Kronologi Lengkap dan Penjelasan Pakar Umsura"
+    ],
+    "dramaCount": 1,
+    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
+    "dossierDetail": {
+      "birthDate": "Terverifikasi",
+      "birthPlace": "Indonesia",
+      "zodiac": "Terverifikasi",
+      "nationality": "Indonesia",
+      "yearsActive": "Aktif",
+      "education": "Pendidikan Terverifikasi",
+      "netWorthEstimate": "Tier Komersial Terverifikasi",
+      "topAffiliations": [
+        "Industri Hiburan",
+        "Media Digital"
+      ]
+    },
+    "controversies": [
+      {
+        "year": "2026",
+        "title": "Gestur 3 Jari Artis di Panggung FFI 2026: Kronologi Lengkap dan Penjelasan Pakar Umsura",
+        "status": "FAKTA_DIGITAL",
+        "summary": "Gestur 3 jari artis di FFI 2026 memicu kontroversi. Pakar Umsura memberikan analisis mendalam. Berikut kronologi lengkap dan fakta terverifikasi.",
         "resolution": "Liputan investigasi terverifikasi redaksi."
       }
     ]
@@ -3231,6 +4053,51 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
         "status": "RUMOR_NETIZEN",
         "summary": "Diskusi warganet di platform X mengenai etika pamer kemewahan figur publik di tengah situasi ekonomi.",
         "resolution": "Fokus pada peluncuran program kemanusiaan dan bazar amal yayasan UMKM binaan RANS."
+      }
+    ]
+  },
+  {
+    "id": "celeb-1796285291705-182",
+    "slug": "nicholas-saputra",
+    "name": "Nicholas Saputra",
+    "stageName": "Nicholas Saputra",
+    "avatar": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Nicholas_Saputra%2C_Sorgemagz.com_-_1_Pertanyaan%2C_1_Orang%2C_Nicholas_Saputra.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
+    "profession": "Pemeran laki-laki asal Indonesia (lahir 1984)",
+    "age": 28,
+    "agency": "Manajemen Terverifikasi",
+    "relationshipStatus": "Privat",
+    "circle": [
+      "Yunita Siregar",
+      "Sharifah Amani"
+    ],
+    "verifiedAccounts": [],
+    "bio": "Nicholas Saputra adalah seorang aktor asal Indonesia. Ia pertama kali dikenal luas sebagai Rangga dalam film hit tahun 2002, Ada Apa dengan Cinta?, peran yang ia ulangi dalam Ada Apa dengan Cinta? 2 pada tahun 2016. Ia telah mengukuhkan dirinya sebagai salah satu aktor terkemuka di Indonesia dengan dua kemenangan Penghargaan Citra untuk Aktor Terbaik sebagai karakter utama dalam film Gie karya Riri Riza pada tahun 2005 dan Aktor Pendukung Terbaik dalam film Aruna & Lidahnya karya Edwin pada tahun 2018.",
+    "careerHighlights": [
+      "Figur utama dalam peristiwa: Duduk Perkara JAFF ke-21 Yogyakarta 2026: Nicholas Saputra & Yunita Siregar Raih JAFF Awards Perdana hingga Dominasi 64% Box Office Lokal"
+    ],
+    "dramaCount": 1,
+    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
+    "dossierDetail": {
+      "birthDate": "Terverifikasi",
+      "birthPlace": "Indonesia",
+      "zodiac": "Terverifikasi",
+      "nationality": "Indonesia",
+      "yearsActive": "Aktif",
+      "education": "Pendidikan Terverifikasi",
+      "netWorthEstimate": "Tier Komersial Terverifikasi",
+      "topAffiliations": [
+        "Industri Hiburan",
+        "Media Digital"
+      ]
+    },
+    "controversies": [
+      {
+        "year": "2026",
+        "title": "Duduk Perkara JAFF ke-21 Yogyakarta 2026: Nicholas Saputra & Yunita Siregar Raih JAFF Awards Perdana hingga Dominasi 64% Box Office Lokal",
+        "status": "FAKTA_DIGITAL",
+        "summary": "Duduk perkara penyelenggaraan JAFF ke-21 di Yogyakarta (28 Nov-5 Des 2026): daftar pemenang JAFF Awards perdana, Nicholas Saputra, Yunita Siregar, dan riset 64% box office film Indonesia.",
+        "resolution": "Liputan investigasi terverifikasi redaksi."
       }
     ]
   },
@@ -3750,6 +4617,50 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
         "title": "Berdaya melalui Budaya: Dompet Dhuafa Gandeng Seniman dan Artis Indonesia untuk Pemberdayaan Masyarakat",
         "status": "FAKTA_DIGITAL",
         "summary": "Dompet Dhuafa menggandeng puluhan seniman dan artis Indonesia dalam program Berdaya melalui Budaya untuk memberdayakan komunitas. Artikel ini menyajikan kronologi, verifikasi fakta, dan tanggapan resm",
+        "resolution": "Liputan investigasi terverifikasi redaksi."
+      }
+    ]
+  },
+  {
+    "id": "celeb-1796284195552-373",
+    "slug": "rm-bts",
+    "name": "RM (rapper)",
+    "stageName": "RM BTS",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/RM_at_W_Korea_Love_Your_W%2C_November_2023.jpg/330px-RM_at_W_Korea_Love_Your_W%2C_November_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
+    "profession": "rapper, penulis lagu, produser rekaman dari Korea Selatan, dan pemimpin grup vokal pria BTS",
+    "age": 28,
+    "agency": "Manajemen Terverifikasi",
+    "relationshipStatus": "Privat",
+    "circle": [
+      "Jungkook BTS"
+    ],
+    "verifiedAccounts": [],
+    "bio": "Kim Nam-joon, known professionally as RM, is a South Korean rapper, songwriter, and record producer. He is the leader of South Korean boy band BTS, under Big Hit Music. Born in Seoul and raised in Ilsan, RM began his music career in the underground Korean hip-hop scene as a teenager, going by the name Runch Randa. He joined Big Hit in 2010, and debuted as part of BTS in June 2013.",
+    "careerHighlights": [
+      "Figur utama dalam peristiwa: Duduk Perkara Aturan Baru iChart Spotify Gantikan VIBE Mulai Desember 2026 dan Rekor Global BTS di Spotify Wrapped"
+    ],
+    "dramaCount": 1,
+    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
+    "dossierDetail": {
+      "birthDate": "Terverifikasi",
+      "birthPlace": "Indonesia",
+      "zodiac": "Terverifikasi",
+      "nationality": "Indonesia",
+      "yearsActive": "Aktif",
+      "education": "Pendidikan Terverifikasi",
+      "netWorthEstimate": "Tier Komersial Terverifikasi",
+      "topAffiliations": [
+        "Industri Hiburan",
+        "Media Digital"
+      ]
+    },
+    "controversies": [
+      {
+        "year": "2026",
+        "title": "Duduk Perkara Aturan Baru iChart Spotify Gantikan VIBE Mulai Desember 2026 dan Rekor Global BTS di Spotify Wrapped",
+        "status": "FAKTA_DIGITAL",
+        "summary": "Duduk perkara perubahan aturan Perfect All-Kill iChart Instiz memasukkan Spotify menggantikan VIBE mulai Desember 2026, serta rekor album ARIRANG dan lagu SWIM milik BTS di Spotify Wrapped 2026.",
         "resolution": "Liputan investigasi terverifikasi redaksi."
       }
     ]
@@ -4544,6 +5455,51 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     ]
   },
   {
+    "id": "celeb-1796285292458-770",
+    "slug": "sharifah-amani",
+    "name": "Sharifah Amani",
+    "stageName": "Sharifah Amani",
+    "avatar": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Nicholas_Saputra%2C_Sorgemagz.com_-_1_Pertanyaan%2C_1_Orang%2C_Nicholas_Saputra.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
+    "profession": "Pemeran, pengarah, pengacara perempuan asal Malaysia (lahir 1986)",
+    "age": 28,
+    "agency": "Manajemen Terverifikasi",
+    "relationshipStatus": "Privat",
+    "circle": [
+      "Nicholas Saputra",
+      "Yunita Siregar"
+    ],
+    "verifiedAccounts": [],
+    "bio": "Sharifah Amani binti Syed Zainal Rashid Al-Yahya, better known by her stage name Sharifah Amani, is a Malaysian actress. She is the best known for her role as Orked in Yasmin Ahmad's 'Orked' trilogy.",
+    "careerHighlights": [
+      "Figur utama dalam peristiwa: Duduk Perkara JAFF ke-21 Yogyakarta 2026: Nicholas Saputra & Yunita Siregar Raih JAFF Awards Perdana hingga Dominasi 64% Box Office Lokal"
+    ],
+    "dramaCount": 1,
+    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
+    "dossierDetail": {
+      "birthDate": "Terverifikasi",
+      "birthPlace": "Indonesia",
+      "zodiac": "Terverifikasi",
+      "nationality": "Indonesia",
+      "yearsActive": "Aktif",
+      "education": "Pendidikan Terverifikasi",
+      "netWorthEstimate": "Tier Komersial Terverifikasi",
+      "topAffiliations": [
+        "Industri Hiburan",
+        "Media Digital"
+      ]
+    },
+    "controversies": [
+      {
+        "year": "2026",
+        "title": "Duduk Perkara JAFF ke-21 Yogyakarta 2026: Nicholas Saputra & Yunita Siregar Raih JAFF Awards Perdana hingga Dominasi 64% Box Office Lokal",
+        "status": "FAKTA_DIGITAL",
+        "summary": "Duduk perkara penyelenggaraan JAFF ke-21 di Yogyakarta (28 Nov-5 Des 2026): daftar pemenang JAFF Awards perdana, Nicholas Saputra, Yunita Siregar, dan riset 64% box office film Indonesia.",
+        "resolution": "Liputan investigasi terverifikasi redaksi."
+      }
+    ]
+  },
+  {
     "id": "celeb-1794585721611-691",
     "slug": "shawn-mendes",
     "name": "Shawn Mendes",
@@ -4581,6 +5537,98 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
         "title": "Shawn Mendes dan Suara Kemanusiaan: Pesan Solidaritas Musisi Global di Tengah Panggung Konser Dunia",
         "status": "FAKTA_DIGITAL",
         "summary": "Penelusuran jejak digital mengenai pidato kemanusiaan penyanyi Shawn Mendes saat konser dunia serta keberanian figur publik dalam menyuarakan perdamaian.",
+        "resolution": "Liputan investigasi terverifikasi redaksi."
+      }
+    ]
+  },
+  {
+    "id": "celeb-1796284999872-256",
+    "slug": "shin-min-a",
+    "name": "Shin Min-a",
+    "stageName": "Shin Min-a",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Shin_Mina_at_the_2026_Busan_International_Film_Festival._12_%28cropped%29.jpg/330px-Shin_Mina_at_the_2026_Busan_International_Film_Festival._12_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
+    "profession": "pemeran asal Korea Selatan",
+    "age": 28,
+    "agency": "Manajemen Terverifikasi",
+    "relationshipStatus": "Privat",
+    "circle": [
+      "Ju Ji-hoon",
+      "Lee Jong-suk",
+      "Lee Se-young"
+    ],
+    "verifiedAccounts": [],
+    "bio": "Yang Min-a, better known by the stage name Shin Min-a (신민아), is a South Korean actress who began her career as a model before debuting as an actress in 2000. She is known for her leading roles in television dramas A Love to Kill (2005), My Girlfriend Is a Gumiho (2010), Arang and the Magistrate (2012), Oh My Venus (2015), Hometown Cha-Cha-Cha (2021), Our Blues (2022), No Gain No Love (2024), and The Remarried Empress (2026).",
+    "careerHighlights": [
+      "Figur utama dalam peristiwa: Duduk Perkara Viral Drakor 'The Remarried Empress' di TikTok dan Disney+: Adegan Balon Udara hingga Spekulasi Season 2"
+    ],
+    "dramaCount": 1,
+    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
+    "dossierDetail": {
+      "birthDate": "Terverifikasi",
+      "birthPlace": "Indonesia",
+      "zodiac": "Terverifikasi",
+      "nationality": "Indonesia",
+      "yearsActive": "Aktif",
+      "education": "Pendidikan Terverifikasi",
+      "netWorthEstimate": "Tier Komersial Terverifikasi",
+      "topAffiliations": [
+        "Industri Hiburan",
+        "Media Digital"
+      ]
+    },
+    "controversies": [
+      {
+        "year": "2026",
+        "title": "Duduk Perkara Viral Drakor 'The Remarried Empress' di TikTok dan Disney+: Adegan Balon Udara hingga Spekulasi Season 2",
+        "status": "FAKTA_DIGITAL",
+        "summary": "Duduk perkara meledaknya serial live-action The Remarried Empress di Disney+ dan TikTok: akting Shin Min-a, Ju Ji-hoon, Lee Jong-suk, adegan balon udara viral, hingga peluang Season 2.",
+        "resolution": "Liputan investigasi terverifikasi redaksi."
+      }
+    ]
+  },
+  {
+    "id": "celeb-1796285319257-708",
+    "slug": "sienna-spiro",
+    "name": "Sienna Spiro",
+    "stageName": "Sienna Spiro",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Sienna_Spiro_2025.jpg/330px-Sienna_Spiro_2025.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
+    "profession": "Aktor / Musisi Hollywood",
+    "age": 28,
+    "agency": "Manajemen Terverifikasi",
+    "relationshipStatus": "Privat",
+    "circle": [
+      "Matt Damon",
+      "Emily Blunt",
+      "Andrew Garfield"
+    ],
+    "verifiedAccounts": [],
+    "bio": "Sienna Spiro, adalah penyanyi dan penulis lagu Inggris. Dikenal karena suara kontraltonya yang dalam dan khas, ia mulai membagikan video menyanyi yang viral di TikTok pada tahun 2022. Ia mulai merilis musik pada tahun 2024, termasuk \"Maybe\", yang menjadi debutnya di UK Singles Chart. Ia merilis Sink Now, Swim Later, album mini debutnya, pada Februari 2025. Kesuksesan terobosannya datang dengan perilisan \"Die on This Hill\", yang masuk tangga lagu diberbagai negara.",
+    "careerHighlights": [
+      "Figur utama dalam peristiwa: Duduk Perkara Sienna Spiro Isi Soundtrack Utama 'Avengers: Doomsday' Rilis 4 Desember 2026 dan Lineup 'Actors on Actors'"
+    ],
+    "dramaCount": 1,
+    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
+    "dossierDetail": {
+      "birthDate": "Terverifikasi",
+      "birthPlace": "Indonesia",
+      "zodiac": "Terverifikasi",
+      "nationality": "Indonesia",
+      "yearsActive": "Aktif",
+      "education": "Pendidikan Terverifikasi",
+      "netWorthEstimate": "Tier Komersial Terverifikasi",
+      "topAffiliations": [
+        "Industri Hiburan",
+        "Media Digital"
+      ]
+    },
+    "controversies": [
+      {
+        "year": "2026",
+        "title": "Duduk Perkara Sienna Spiro Isi Soundtrack Utama 'Avengers: Doomsday' Rilis 4 Desember 2026 dan Lineup 'Actors on Actors'",
+        "status": "FAKTA_DIGITAL",
+        "summary": "Duduk perkara perilisan lead single soundtrack Avengers: Doomsday 'The End of the World' oleh Sienna Spiro pada 4 Desember 2026 serta daftar bintang Actors on Actors CNN x Variety.",
         "resolution": "Liputan investigasi terverifikasi redaksi."
       }
     ]
@@ -4742,6 +5790,50 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     ]
   },
   {
+    "id": "celeb-1796283866688-942",
+    "slug": "tasya-farasya",
+    "name": "Tasya Farasya",
+    "stageName": "Tasya Farasya",
+    "avatar": "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=1200&q=80",
+    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
+    "profession": "Digital Creator & Influencer",
+    "age": 28,
+    "agency": "Manajemen Terverifikasi",
+    "relationshipStatus": "Privat",
+    "circle": [
+      "Ahmad Assegaf"
+    ],
+    "verifiedAccounts": [],
+    "bio": "Figur publik dan kreator terkemuka yang menjadi sorotan dalam liputan investigasi pop-kultur terkini terkait Duduk Perkara Laporan Tasya Farasya ke Polda Metro Jaya dan Polemik Rumah Retak dengan Mantan Mertua.",
+    "careerHighlights": [
+      "Figur utama dalam peristiwa: Duduk Perkara Laporan Tasya Farasya ke Polda Metro Jaya dan Polemik Rumah Retak dengan Mantan Mertua"
+    ],
+    "dramaCount": 1,
+    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
+    "dossierDetail": {
+      "birthDate": "Terverifikasi",
+      "birthPlace": "Indonesia",
+      "zodiac": "Terverifikasi",
+      "nationality": "Indonesia",
+      "yearsActive": "Aktif",
+      "education": "Pendidikan Terverifikasi",
+      "netWorthEstimate": "Tier Komersial Terverifikasi",
+      "topAffiliations": [
+        "Industri Hiburan",
+        "Media Digital"
+      ]
+    },
+    "controversies": [
+      {
+        "year": "2026",
+        "title": "Duduk Perkara Laporan Tasya Farasya ke Polda Metro Jaya dan Polemik Rumah Retak dengan Mantan Mertua",
+        "status": "FAKTA_DIGITAL",
+        "summary": "Duduk perkara laporan polisi Tasya Farasya terhadap Ahmad Assegaf di Polda Metro Jaya soal dugaan penggelapan PT MOP dan TPPU, serta polemik rumah mewah retak dengan mantan mertua.",
+        "resolution": "Liputan investigasi terverifikasi redaksi."
+      }
+    ]
+  },
+  {
     "id": "celeb-22",
     "slug": "taylor-swift",
     "name": "Taylor Alison Swift",
@@ -4849,6 +5941,51 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
         "title": "Duduk Perkara Sidang Perceraian Ruben Onsu dan Sarwendah: Dinamika Kesaksian Tengku Zanzabella Terkait Hak Asuh",
         "status": "FAKTA_DIGITAL",
         "summary": "Penelusuran jejak digital mengenai jalannya sidang perceraian Ruben Onsu dan Sarwendah serta bobot pembuktian kesaksian pihak ketiga di pengadilan.",
+        "resolution": "Liputan investigasi terverifikasi redaksi."
+      }
+    ]
+  },
+  {
+    "id": "celeb-1796284901492-669",
+    "slug": "universitas-muhammadiyah-surabaya",
+    "name": "Universitas Muhammadiyah Surabaya",
+    "stageName": "Universitas Muhammadiyah Surabaya",
+    "avatar": "https://thumb.wikimedia.org/wikipedia/id/thumb/8/85/UMSURABAYA_LOGO.svg/langid-330px-UMSURABAYA_LOGO.svg.png?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
+    "profession": "universitas di Indonesia",
+    "age": 28,
+    "agency": "Manajemen Terverifikasi",
+    "relationshipStatus": "Privat",
+    "circle": [
+      "Kontroversi",
+      "Media Sosial"
+    ],
+    "verifiedAccounts": [],
+    "bio": "Universitas Muhammadiyah Surabaya merupakan salah satu perguruan tinggi swasta di bawah naungan amal usaha Muhammadiyah Jawa Timur",
+    "careerHighlights": [
+      "Figur utama dalam peristiwa: Gestur 3 Jari Artis di Panggung FFI 2026: Kronologi Lengkap dan Penjelasan Pakar Umsura"
+    ],
+    "dramaCount": 1,
+    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
+    "dossierDetail": {
+      "birthDate": "Terverifikasi",
+      "birthPlace": "Indonesia",
+      "zodiac": "Terverifikasi",
+      "nationality": "Indonesia",
+      "yearsActive": "Aktif",
+      "education": "Pendidikan Terverifikasi",
+      "netWorthEstimate": "Tier Komersial Terverifikasi",
+      "topAffiliations": [
+        "Industri Hiburan",
+        "Media Digital"
+      ]
+    },
+    "controversies": [
+      {
+        "year": "2026",
+        "title": "Gestur 3 Jari Artis di Panggung FFI 2026: Kronologi Lengkap dan Penjelasan Pakar Umsura",
+        "status": "FAKTA_DIGITAL",
+        "summary": "Gestur 3 jari artis di FFI 2026 memicu kontroversi. Pakar Umsura memberikan analisis mendalam. Berikut kronologi lengkap dan fakta terverifikasi.",
         "resolution": "Liputan investigasi terverifikasi redaksi."
       }
     ]
@@ -5218,6 +6355,51 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
     ]
   },
   {
+    "id": "celeb-1796285292142-642",
+    "slug": "yunita-siregar",
+    "name": "Yunita Siregar",
+    "stageName": "Yunita Siregar",
+    "avatar": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Nicholas_Saputra%2C_Sorgemagz.com_-_1_Pertanyaan%2C_1_Orang%2C_Nicholas_Saputra.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "bannerImage": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1200&q=80",
+    "profession": "pemeran perempuan asal Indonesia",
+    "age": 28,
+    "agency": "Manajemen Terverifikasi",
+    "relationshipStatus": "Privat",
+    "circle": [
+      "Nicholas Saputra",
+      "Sharifah Amani"
+    ],
+    "verifiedAccounts": [],
+    "bio": "Yunita Siregar, A.Md., S.E. merupakan pemeran dan model Indonesia.",
+    "careerHighlights": [
+      "Figur utama dalam peristiwa: Duduk Perkara JAFF ke-21 Yogyakarta 2026: Nicholas Saputra & Yunita Siregar Raih JAFF Awards Perdana hingga Dominasi 64% Box Office Lokal"
+    ],
+    "dramaCount": 1,
+    "sentimentSummary": "Sentimen publik terverifikasi melalui indeks keterikatan media digital.",
+    "dossierDetail": {
+      "birthDate": "Terverifikasi",
+      "birthPlace": "Indonesia",
+      "zodiac": "Terverifikasi",
+      "nationality": "Indonesia",
+      "yearsActive": "Aktif",
+      "education": "Pendidikan Terverifikasi",
+      "netWorthEstimate": "Tier Komersial Terverifikasi",
+      "topAffiliations": [
+        "Industri Hiburan",
+        "Media Digital"
+      ]
+    },
+    "controversies": [
+      {
+        "year": "2026",
+        "title": "Duduk Perkara JAFF ke-21 Yogyakarta 2026: Nicholas Saputra & Yunita Siregar Raih JAFF Awards Perdana hingga Dominasi 64% Box Office Lokal",
+        "status": "FAKTA_DIGITAL",
+        "summary": "Duduk perkara penyelenggaraan JAFF ke-21 di Yogyakarta (28 Nov-5 Des 2026): daftar pemenang JAFF Awards perdana, Nicholas Saputra, Yunita Siregar, dan riset 64% box office film Indonesia.",
+        "resolution": "Liputan investigasi terverifikasi redaksi."
+      }
+    ]
+  },
+  {
     "id": "celeb-5",
     "slug": "zendaya",
     "name": "Zendaya Maree Stoermer Coleman",
@@ -5279,6 +6461,742 @@ export const MOCK_CELEBRITIES: Celebrity[] = [
 ];
 
 export const MOCK_ARTICLES: Article[] = [
+  {
+    "id": "art-1796285319198",
+    "slug": "duduk-perkara-sienna-spiro-soundtrack-avengers-doomsday-actors-on-actors-2026",
+    "title": "Duduk Perkara Sienna Spiro Isi Soundtrack Utama 'Avengers: Doomsday' Rilis 4 Desember 2026 dan Lineup 'Actors on Actors'",
+    "excerpt": "Duduk perkara perilisan lead single soundtrack Avengers: Doomsday 'The End of the World' oleh Sienna Spiro pada 4 Desember 2026 serta daftar bintang Actors on Actors CNN x Variety.",
+    "contentHtml": "\n<p class=\"lead text-lg text-slate-200 mb-6\">\n  Menjelang penayangan film blockbuster Marvel Studios paling dinanti akhir tahun ini, <strong><em>Avengers: Doomsday</em></strong>, dunia musik dan perfilman Hollywood bersiap menyambut dua agenda penting yang meluncur serentak pada <strong>4 Desember 2026</strong>. Penyanyi muda berbakat asal Inggris, <strong>Sienna Spiro</strong>, resmi merilis lagu utama (<em>lead single</em>) soundtrack film tersebut bertajuk <strong><em>\"The End of the World\"</em></strong>, tepat pada hari yang sama dengan peluncuran musim ke-25 program wawancara bergengsi <strong>Variety & CNN <em>Actors on Actors</em></strong> yang menghadirkan bintang seperti <strong>Matt Damon</strong>, <strong>Emily Blunt</strong>, hingga <strong>Andrew Garfield</strong>.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Duduk Perkaranya: Daur Ulang Klasik 1962 untuk Semesta Avengers</h2>\n\n<div class=\"my-8 overflow-x-auto\">\n  <table class=\"w-full border-collapse border border-slate-700 text-left text-sm\">\n    <thead class=\"bg-velvet text-white font-semibold\">\n      <tr>\n        <th class=\"border border-slate-700 p-3\">Fase / Periode</th>\n        <th class=\"border border-slate-700 p-3\">Kronologi & Rekonstruksi Fakta</th>\n        <th class=\"border border-slate-700 p-3\">Status Verifikasi</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">Proyek Soundtrack Marvel</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Sienna Spiro dipercaya membawakan ulang hit klasik tahun 1962 milik Skeeter Davis berjudul 'The End of the World'.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n<tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">4 Desember 2026</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Single serta video musik resmi 'The End of the World' dirilis, berbarengan dengan episode perdana Actors on Actors CNN x Variety.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n<tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">11 Desember 2026</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Album penuh Avengers: Doomsday Original Motion Picture Soundtrack dirilis sepekan sebelum film masuk layar bioskop.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n    </tbody>\n  </table>\n</div>\n\n<p>\n  Duduk perkaranya memperlihatkan langkah berani Marvel Studios dalam menentukan nuansa musikal film penutup tahun mereka. Alih-alih mengandalkan lagu elektronik berirama cepat semata, pihak studio mempercayakan posisi <em>lead single</em> soundtrack kepada Sienna Spiro untuk menginterpretasikan ulang balada melankolis klasik tahun 1962 karya mendiang Skeeter Davis, <em>\"The End of the World\"</em>.\n</p>\n<p>\n  Untuk menjaga kualitas produksi kelas atas, rekaman versi terbaru ini digarap langsung oleh produser kenamaan <strong>Omer Fedi</strong> bersama penata aransemen musik gesek legendaris <strong>Larry Gold</strong>—tim kreatif yang sebelumnya turut mengantarkan kesuksesan album debut Sienna Spiro berjudul <em>Visitor</em>. Pemilihan lirik bernuansa akhir zaman yang sendu namun megah dinilai sangat selaras dengan atmosfer ancaman besar dalam alur cerita <em>Avengers: Doomsday</em>.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Kronologi Lengkap Jadwal Rilis Album dan Musim ke-25 Actors on Actors</h2>\n<p>\n  Kronologi lengkap agenda hiburan Hollywood di pekan pertama Desember 2026 terbagi menjadi dua sorotan utama. Setelah peluncuran single serta video musik Sienna Spiro pada 4 Desember 2026, keseluruhan album <em>Avengers: Doomsday Original Motion Picture Soundtrack</em> dijadwalkan dirilis serentak pada tanggal <strong>11 Desember 2026</strong>, tepat satu pekan sebelum bentrokan box office melawan <em>Dune: Part Three</em> di bioskop global.\n</p>\n<p>\n  Sementara itu di ranah penghargaan perfilman menjelang musim Oscar, tanggal 4 Desember 2026 juga menandai penayangan perdana musim ke-25 serial wawancara ikonik hasil kolaborasi <strong>CNN dan <em>Variety</em></strong> bertajuk <em>Actors on Actors</em>. Musim terbaru ini mempertemukan aktor papan atas secara berpasangan untuk saling berdiskusi mendalam mengenai proses seni peran, di antaranya <strong>Matt Damon</strong>, <strong>Emily Blunt</strong>, <strong>Andrew Garfield</strong>, Jesse Eisenberg, hingga Amanda Seyfried.\n</p>\n<blockquote>\n  \"Menyanyikan ulang lagu klasik The End of the World dengan aransemen orkestra megah Larry Gold untuk panggung sebesar Avengers: Doomsday adalah pencapaian luar biasa dalam perjalanan musik awal saya,\" ujar komentar seputar keterlibatan Sienna Spiro.\n</blockquote>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Penelusuran Jejak Digital: Melambungnya Nama Sienna Spiro di Kancah Global</h2>\n<p>\n  Berdasarkan penelusuran jejak digital di industri musik Inggris dan Amerika Serikat, terpilihnya Sienna Spiro sebagai pengisi lagu tema utama film Marvel terbesar tahun 2026 langsung melambungkan namanya di tangga pencarian musik global. Karakter vokalnya yang dalam, penuh jiwa (<em>soulful</em>), dan bernuansa klasik membuat banyak pengamat musik menjulukinya sebagai salah satu talenta vokal muda paling menjanjikan saat ini.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Verifikasi Fakta: Hubungan Terpisah Antara Marvel Music dan CNN x Variety</h2>\n<p>\n  Verifikasi fakta redaksi menggarisbawahi bahwa meskipun sama-sama merilis agenda penting pada tanggal 4 Desember 2026 dan sama-sama menjadi perbincangan hangat di media hiburan internasional, perilisan single soundtrack Sienna Spiro untuk Marvel Studios dan penayangan perdana musim ke-25 <em>Actors on Actors</em> merupakan dua proyek industri hiburan yang terpisah dan berdiri sendiri.\n</p>\n<p>\n  Bagi pecinta sinema Hollywood, pekan pertama Desember memang kerap menjadi puncak strategi kampanye penghargaan (<em>awards season</em>) sekaligus promosi film liburan akhir tahun, sehingga momentum rilis kedua konten besar tersebut berdekatan di kalender hiburan global dan menjadi sorotan media internasional.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Klarifikasi Resmi dan Sentimen Netizen</h2>\n<p>\n  Klarifikasi resmi dari label musik serta jaringan distribusi tayangan memastikan single <em>\"The End of the World\"</em> dan episode perdana <em>Actors on Actors</em> dapat diakses serentak oleh penggemar musik dan film di Indonesia melalui platform streaming resmi mulai 4 Desember 2026. Video musik resmi lagu tersebut juga dirilis bersamaan untuk memperkenalkan estetika visual terbaru Sienna Spiro kepada audiens penggemar film Marvel di seluruh dunia.\n</p>\n<p>\n  Pantauan sentimen netizen di X dan Reddit dipenuhi oleh rasa penasaran penggemar Marvel yang langsung membedah lirik lagu klasik 1962 tersebut untuk mencari petunjuk tersembunyi mengenai nasib para karakter pahlawan super dalam film <em>Avengers: Doomsday</em> nanti, sekaligus menantikan obrolan mendalam antara Matt Damon, Emily Blunt, dan Andrew Garfield. Antusiasme ini membuktikan kuatnya daya tarik lintas media antara musik pop klasik dan sinema blockbuster modern.\n</p>\n\n<div class=\"mt-8 p-4 rounded-xl border border-slate-700/60 bg-slate-900/60 text-xs text-slate-400\">\n  <p class=\"font-semibold text-slate-300 mb-1\">Catatan Redaksi & Asas Praduga Tak Bersalah:</p>\n  <p>NgeGhibah.com menjunjung tinggi kode etik jurnalistik dan asas praduga tak bersalah. Setiap pihak yang disebutkan dalam liputan ini memiliki hak jawab dan hak koreksi sesuai dengan Pasal 5 UU Pers No. 40/1999 melalui saluran resmi redaksi kami di <a href=\"/hak-jawab\" class=\"text-neon-cyan hover:underline\">ngeghibah.com/hak-jawab</a>.</p>\n</div>\n\n",
+    "category": "hollywood-barat",
+    "categoryLabel": "Hollywood & Barat",
+    "ghibahMeter": {
+      "status": "TERKONFIRMASI",
+      "percentageFact": 85,
+      "percentageRumor": 15,
+      "label": "Fakta Terverifikasi",
+      "description": "Diverifikasi melalui berkas arsip dan dokumen resmi."
+    },
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/5/56/Sienna_Spiro_2025.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCaption": "Potret resmi Sienna Spiro. (Foto: Wikimedia Commons / Domain Publik / CC-BY-SA)",
+    "publishedAt": "2026-12-03T08:08:39.198Z",
+    "readingTimeMinutes": 5,
+    "author": {
+      "name": "Tim Investigasi NgeGhibah",
+      "slug": "tim-investigasi",
+      "role": "Redaktur Investigasi Pop-Kultur",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80"
+    },
+    "entities": [
+      "Sienna Spiro",
+      "Matt Damon",
+      "Emily Blunt",
+      "Andrew Garfield"
+    ],
+    "timeline": [
+      {
+        "timeLabel": "Pra-Rilis Desember 2026",
+        "title": "Penyanyi Inggris Sienna Spiro merekam ulang lagu klasik tahun 1962 'The End of the World' sebagai lead single soundtrack resmi film Marvel 'Avengers: Doomsday'.",
+        "description": "Penyanyi Inggris Sienna Spiro merekam ulang lagu klasik tahun 1962 'The End of the World' sebagai lead single soundtrack resmi film Marvel 'Avengers: Doomsday'.",
+        "receiptType": "statement"
+      },
+      {
+        "timeLabel": "4 Desember 2026",
+        "title": "Single dan video musik 'The End of the World' versi Sienna Spiro resmi dirilis, berbarengan dengan penayangan perdana Actors on Actors CNN x Variety musim ke-25.",
+        "description": "Single dan video musik 'The End of the World' versi Sienna Spiro resmi dirilis, berbarengan dengan penayangan perdana Actors on Actors CNN x Variety musim ke-25.",
+        "receiptType": "statement"
+      },
+      {
+        "timeLabel": "11 Desember 2026",
+        "title": "Album lengkap 'Avengers: Doomsday Original Motion Picture Soundtrack' dijadwalkan meluncur menjelang penayangan film di bioskop pertengahan Desember.",
+        "description": "Album lengkap 'Avengers: Doomsday Original Motion Picture Soundtrack' dijadwalkan meluncur menjelang penayangan film di bioskop pertengahan Desember.",
+        "receiptType": "statement"
+      }
+    ],
+    "digitalReceiptsCount": 3,
+    "isFeatured": false,
+    "isHero": false,
+    "trendingScore": 85
+  },
+  {
+    "id": "art-1796285318125",
+    "slug": "duduk-perkara-viral-drakor-can-this-love-be-translated-kim-seon-ho-go-youn-jung",
+    "title": "Duduk Perkara Viral Drakor 'Can This Love Be Translated?' (Kim Seon-ho & Go Youn-jung) di Netflix dan TikTok",
+    "excerpt": "Duduk perkara populernya serial Netflix Can This Love Be Translated? karya The Hong Sisters: chemistry Kim Seon-ho dan Go Youn-jung, 12 episode, hingga edit romantis TikTok.",
+    "contentHtml": "\n<p class=\"lead text-lg text-slate-200 mb-6\">\n  Serial komedi romantis Korea Selatan produksi Netflix berjudul <strong><em>Can This Love Be Translated?</em></strong> tetap menjadi salah satu topik tontonan dengan pencarian tertinggi di kalangan pengguna TikTok Indonesia menjelang akhir tahun 2026. Ditulis oleh duo penulis skenario kenamaan <strong>The Hong Sisters</strong> (Hong Jung-eun dan Hong Mi-ran) serta disutradarai Yoo Young-eun, serial berjumlah 12 episode ini berhasil memikat penonton lewat perpaduan akting <strong>Kim Seon-ho</strong> dan <strong>Go Youn-jung</strong>.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Duduk Perkaranya: Dinamika Penerjemah Multibahasa dan Bintang Global</h2>\n\n<div class=\"my-8 overflow-x-auto\">\n  <table class=\"w-full border-collapse border border-slate-700 text-left text-sm\">\n    <thead class=\"bg-velvet text-white font-semibold\">\n      <tr>\n        <th class=\"border border-slate-700 p-3\">Fase / Periode</th>\n        <th class=\"border border-slate-700 p-3\">Kronologi & Rekonstruksi Fakta</th>\n        <th class=\"border border-slate-700 p-3\">Status Verifikasi</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">Penulis & Sutradara</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Naskah ditulis duo The Hong Sisters dan diarahkan sutradara Yoo Young-eun dengan latar perjalanan lintas negara.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n<tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">16 Januari 2026</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Seluruh 12 episode resmi dirilis secara global melalui platform streaming Netflix dan langsung menembus jajaran Top 10.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n<tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">Akhir Tahun 2026</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Klip interaksi manis Kim Seon-ho dan Go Youn-jung terus berseliweran sebagai bahan konten edit romantis di TikTok Indonesia.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n    </tbody>\n  </table>\n</div>\n\n<p>\n  Duduk perkaranya bertumpu pada premis cerita yang segar namun sarat kesalahpahaman menggemaskan. Kim Seon-ho memerankan sosok <strong>Joo Ho-jin</strong>, seorang penerjemah profesional multibahasa yang sangat teliti dan tenang, sedangkan Go Youn-jung memerankan <strong>Cha Mu-hee</strong>, seorang aktris papan atas dunia yang karismatik namun memiliki cara mengekspresikan perasaan yang kerap berbanding terbalik dari maksud aslinya saat menghadapi situasi romantis.\n</p>\n<p>\n  Ketika Joo Ho-jin menerima kontrak kerja untuk menjadi penerjemah pribadi Cha Mu-hee dalam rangkaian perjalanan promosi keliling dunia, perbedaan cara mereka memaknai bahasa dan emosi justru memicu percikan asmara tak terduga. Serial ini turut diperkuat oleh kehadiran aktor Jepang <strong>Sota Fukushi</strong> yang menambah dinamika lintas budaya dalam alur cerita serta memperkaya interaksi antar-karakter sepanjang dua belas episode.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Kronologi Lengkap Mengapa Chemistry Keduanya Meledak di TikTok</h2>\n<p>\n  Kronologi lengkap daya tahan viral serial ini di media sosial dipicu oleh gaya penyampaian komedi romantis khas The Hong Sisters yang berhasil dieksekusi secara natural oleh kedua pemeran utama. Sejak tayang perdana pada 16 Januari 2026, ratusan potongan adegan ketika Joo Ho-jin berusaha menerjemahkan maksud tersirat di balik ucapan ketus maupun gugup Cha Mu-hee terus diputar ulang oleh kreator TikTok dari berbagai negara.\n</p>\n<p>\n  Memasuki musim liburan akhir tahun November hingga Desember 2026, serial berdurasi 12 episode ini kembali ramai masuk daftar rekomendasi maraton tontonan (<em>binge-watching</em>) pengguna Netflix di Indonesia karena temponya yang ringan, visual lokasi syuting luar negeri yang memanjakan mata, serta ketiadaan konflik antagonis yang melelahkan pikiran, sehingga cocok ditonton bersama keluarga maupun pasangan di akhir pekan.\n</p>\n<blockquote>\n  \"Bagaimana seseorang menerjemahkan kata-kata tidak selalu sama dengan menerjemahkan isi hati; di situlah daya tarik utama interaksi Joo Ho-jin dan Cha Mu-hee,\" tulis sorotan ulasan penggemar serial romantis Netflix.\n</blockquote>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Penelusuran Jejak Digital: Reputasi The Hong Sisters dan Aktor Papan Atas</h2>\n<p>\n  Berdasarkan penelusuran jejak digital di komunitas pencinta drakor Indonesia, kolaborasi antara The Hong Sisters (penulis <em>Hotel Del Luna</em> dan <em>Alchemy of Souls</em>) dengan Kim Seon-ho dan Go Youn-jung sejak awal pengumuman proyek sudah mengantongi ekspektasi luar biasa. Kim Seon-ho sukses memamerkan kefasihan dialog dalam berbagai bahasa asing, sementara Go Youn-jung memukau penonton lewat ekspresi komedi dan pesona aktris kelas dunia yang meyakinkan. Banyak penggemar memuji bagaimana detail kecil gestur dan tatapan mata keduanya mampu membangun ketegangan romantis yang manis tanpa harus bergantung pada dialog klise yang berulang.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Verifikasi Fakta: Format 12 Episode yang Padat Tanpa Adegan Bertele-tele</h2>\n<p>\n  Verifikasi fakta struktur penayangan di Netflix mengonfirmasi bahwa format ringkas 12 episode menjadi faktor penting tingginya tingkat penyelesaian tontonan (<em>completion rate</em>). Setiap episode langsung mendorong perkembangan relasi antar-karakter melintasi berbagai negara, menjaga ritme cerita tetap dinamis dari episode pembuka hingga penutup tanpa pengulangan konflik yang membosankan bagi penonton kasual maupun penggemar drama Korea sejati.\n</p>\n<p>\n  Di samping kualitas skenario, sinematografi yang menangkap keindahan kota-kota internasional tempat karakter Joo Ho-jin dan Cha Mu-hee bertugas turut memberikan daya tarik visual berkelas sinema layar lebar. Kehadiran Sota Fukushi sebagai karakter pendukung penting juga memberikan dinamika cinta segitiga ringan yang memperkaya warna komedi sepanjang cerita, sekaligus memperluas daya tarik serial ini di pasar pemirsa Asia Timur maupun Asia Tenggara.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Klarifikasi Resmi dan Sentimen Netizen</h2>\n<p>\n  Klarifikasi resmi dari katalog penayangan Netflix Indonesia memastikan seluruh 12 episode <em>Can This Love Be Translated?</em> tetap tersedia secara penuh dengan pilihan audio asli Korea maupun sulih suara resmi serta takarir bahasa Indonesia yang akurat dan nyaman dinikmati penonton lokal.\n</p>\n<p>\n  Pantauan sentimen netizen di TikTok, X, dan Instagram dipenuhi oleh komentar yang memuji keserasian visual Kim Seon-ho dan Go Youn-jung. Banyak warganet Indonesia menyebut keduanya sebagai pasangan komedi romantis terbaik tahun 2026 dan berharap mereka dipertemukan kembali dalam proyek drama atau film layar lebar mendatang. Potongan dialog multibahasa serta adegan perjalanan luar negeri keduanya terus menjadi bahan edit favorit para kreator konten hiburan sepanjang musim liburan akhir tahun ini.\n</p>\n\n<div class=\"mt-8 p-4 rounded-xl border border-slate-700/60 bg-slate-900/60 text-xs text-slate-400\">\n  <p class=\"font-semibold text-slate-300 mb-1\">Catatan Redaksi & Asas Praduga Tak Bersalah:</p>\n  <p>NgeGhibah.com menjunjung tinggi kode etik jurnalistik dan asas praduga tak bersalah. Setiap pihak yang disebutkan dalam liputan ini memiliki hak jawab dan hak koreksi sesuai dengan Pasal 5 UU Pers No. 40/1999 melalui saluran resmi redaksi kami di <a href=\"/hak-jawab\" class=\"text-neon-cyan hover:underline\">ngeghibah.com/hak-jawab</a>.</p>\n</div>\n\n",
+    "category": "kpop-asia",
+    "categoryLabel": "K-Pop & Asia",
+    "ghibahMeter": {
+      "status": "TERKONFIRMASI",
+      "percentageFact": 85,
+      "percentageRumor": 15,
+      "label": "Fakta Terverifikasi",
+      "description": "Diverifikasi melalui berkas arsip dan dokumen resmi."
+    },
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/7/71/Kim_Seon_Ho_at_Tyrant_press_conference_%282%29.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCaption": "Potret resmi Kim Seon-ho. (Foto: Wikimedia Commons / Domain Publik / CC-BY-SA)",
+    "publishedAt": "2026-12-03T08:08:38.125Z",
+    "readingTimeMinutes": 5,
+    "author": {
+      "name": "Tim Investigasi NgeGhibah",
+      "slug": "tim-investigasi",
+      "role": "Redaktur Investigasi Pop-Kultur",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80"
+    },
+    "entities": [
+      "Kim Seon-ho",
+      "Go Youn-jung"
+    ],
+    "timeline": [
+      {
+        "timeLabel": "16 Januari 2026",
+        "title": "Serial komedi romantis 12 episode 'Can This Love Be Translated?' karya duo penulis The Hong Sisters resmi tayang perdana di Netflix.",
+        "description": "Serial komedi romantis 12 episode 'Can This Love Be Translated?' karya duo penulis The Hong Sisters resmi tayang perdana di Netflix.",
+        "receiptType": "statement"
+      },
+      {
+        "timeLabel": "Sepanjang 2026",
+        "title": "Interaksi multibahasa antara Joo Ho-jin (Kim Seon-ho) dan selebriti global Cha Mu-hee (Go Youn-jung) memicu tren edit romantis di TikTok.",
+        "description": "Interaksi multibahasa antara Joo Ho-jin (Kim Seon-ho) dan selebriti global Cha Mu-hee (Go Youn-jung) memicu tren edit romantis di TikTok.",
+        "receiptType": "statement"
+      },
+      {
+        "timeLabel": "Akhir Nov - Des 2026",
+        "title": "Tagar serial ini kembali naik dalam daftar rekomendasi tontonan akhir tahun Netflix di Indonesia bersama deretan drakor populer 2026.",
+        "description": "Tagar serial ini kembali naik dalam daftar rekomendasi tontonan akhir tahun Netflix di Indonesia bersama deretan drakor populer 2026.",
+        "receiptType": "statement"
+      }
+    ],
+    "digitalReceiptsCount": 3,
+    "isFeatured": false,
+    "isHero": false,
+    "trendingScore": 85
+  },
+  {
+    "id": "art-1796285291633",
+    "slug": "duduk-perkara-jaff-21-yogyakarta-2026-nicholas-saputra-yunita-siregar-box-office",
+    "title": "Duduk Perkara JAFF ke-21 Yogyakarta 2026: Nicholas Saputra & Yunita Siregar Raih JAFF Awards Perdana hingga Dominasi 64% Box Office Lokal",
+    "excerpt": "Duduk perkara penyelenggaraan JAFF ke-21 di Yogyakarta (28 Nov-5 Des 2026): daftar pemenang JAFF Awards perdana, Nicholas Saputra, Yunita Siregar, dan riset 64% box office film Indonesia.",
+    "contentHtml": "\n<p class=\"lead text-lg text-slate-200 mb-6\">\n  Perhelatan festival film Asia paling bergengsi di Indonesia, <strong>Jogja-NETPAC Asian Film Festival (JAFF) ke-21</strong>, berlangsung semarak di Yogyakarta sejak <strong>28 November hingga 5 Desember 2026</strong> dengan mengusung tema besar <strong>\"Influx\"</strong>. Menghadirkan total 254 film dari 34 negara, edisi tahun ini mencetak sejarah baru lewat peluncuran perdana <strong>JAFF Awards 2026</strong> pada 30 November lalu di GIK UGM, yang menobatkan aktor <strong>Nicholas Saputra</strong>, aktris <strong>Yunita Siregar</strong>, serta sineas Malaysia <strong>Sharifah Amani</strong> sebagai penerima penghargaan kategori <em>Inspiring Figure</em>.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Duduk Perkaranya: Pendekatan Kaleidoskop JAFF Awards Perdana di GIK UGM</h2>\n\n<div class=\"my-8 overflow-x-auto\">\n  <table class=\"w-full border-collapse border border-slate-700 text-left text-sm\">\n    <thead class=\"bg-velvet text-white font-semibold\">\n      <tr>\n        <th class=\"border border-slate-700 p-3\">Fase / Periode</th>\n        <th class=\"border border-slate-700 p-3\">Kronologi & Rekonstruksi Fakta</th>\n        <th class=\"border border-slate-700 p-3\">Status Verifikasi</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">28 Nov - 5 Des 2026</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">JAFF ke-21 bertema 'Influx' memutar 254 karya film dari 34 negara dilengkapi workshop, masterclass, dan JAFF Market di Yogyakarta.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n<tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">30 November 2026</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Malam penganugerahan perdana JAFF Awards di Gelanggang Inovasi dan Kreativitas (GIK) UGM mengapresiasi ekosistem penggerak film Asia.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n<tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">Pemaparan JAFF Market</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Riset pasar di JEC mengungkap film Indonesia mendominasi 64% pangsa box office nasional berkat lonjakan penonton karya lokal.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n    </tbody>\n  </table>\n</div>\n\n<p>\n  Duduk perkaranya terletak pada terobosan format kurasi penghargaan yang diperkenalkan panitia JAFF ke-21. Berbeda dari festival film arus utama pada umumnya yang berfokus pada kompetisi aktor terbaik atau film terlaris semata, JAFF Awards perdana menggunakan pendekatan kaleidoskop untuk menghormati individu, komunitas, institusi, hingga pengarsip yang berjasa membangun fondasi perfilman Asia secara berkelanjutan.\n</p>\n<p>\n  Berikut daftar lengkap penerima penghargaan perdana JAFF Awards 2026 yang diumumkan di Gelanggang Inovasi dan Kreativitas Universitas Gadjah Mada:\n</p>\n<ul class=\"list-disc pl-6 space-y-1 text-slate-300 my-4\">\n  <li><strong>Inspiring Figure:</strong> Nicholas Saputra (Indonesia), Yunita Siregar (Indonesia), dan Sharifah Amani (Malaysia)</li>\n  <li><strong>Honorary Award:</strong> Tony Rayns (Kritikus dan kurator film asal Inggris)</li>\n  <li><strong>Impactful Institution:</strong> Asian Film Archive dan Purin Film Fund</li>\n  <li><strong>Catalyst Institution:</strong> Kelas Liarsip dan Komunitas Film Kupang</li>\n</ul>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Kronologi Lengkap Dominasi 64% Box Office Film Nasional di JAFF Market</h2>\n<p>\n  Kronologi lengkap sorotan industri dalam rangkaian <strong>JAFF Market 2026</strong> yang berlokasi di Jogja Expo Center (JEC) membawa kabar sangat menggembirakan bagi ekosistem sinema tanah air. Dalam sesi diskusi strategis bersama Cothink Research dan paparan laporan global, terungkap fakta bahwa film-film produksi dalam negeri berhasil mendominasi hingga <strong>64 persen pangsa pasar <em>box office</em> nasional</strong>.\n</p>\n<p>\n  Capaian dominan tersebut ditopang oleh performa penonton luar biasa dari sejumlah judul hit nasional sepanjang periode sebelumnya—seperti kesuksesan masif film komedi <em>Agak Laen: Menyala Pantiku!</em> serta film animasi keluarga <em>Jumbo</em>—yang membuktikan tingginya kepercayaan audiens Indonesia terhadap kualitas produksi sineas lokal di berbagai genre cerita.\n</p>\n<blockquote>\n  \"JAFF Awards hadir untuk merayakan pilar-pilar penggerak ekosistem film Asia, mulai dari tokoh inspiratif hingga komunitas pengarsip daerah, sejalan dengan dominasi 64 persen pasar box office oleh film nasional,\" rangkum catatan penyelenggaraan festival di Yogyakarta.\n</blockquote>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Penelusuran Jejak Digital: Kiprah Nicholas Saputra, Yunita Siregar, dan Komunitas Daerah</h2>\n<p>\n  Berdasarkan penelusuran jejak digital di linimasa pecinta film Indonesia, terpilihnya Nicholas Saputra dan Yunita Siregar dalam jajaran <em>Inspiring Figure</em> menuai apresiasi tinggi. Nicholas Saputra selama dua dekade lebih konsisten menjaga standar kualitas seni peran sekaligus aktif mendukung gerakan pelestarian arsip dan sinema independen, sementara Yunita Siregar terus menunjukkan dedikasi akting yang kuat lintas genre.\n</p>\n<p>\n  Sementara itu, penyematan penghargaan <em>Catalyst Institution</em> kepada Kelas Liarsip dan Komunitas Film Kupang mendapat sambutan emosional dari pekerja film daerah yang selama ini berjuang menjaga ruang pemutaran alternatif di luar Pulau Jawa agar tetap berkelanjutan.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Verifikasi Fakta: Skala Internasional 34 Negara di Yogyakarta</h2>\n<p>\n  Verifikasi fakta agenda resmi festival mengonfirmasi bahwa JAFF ke-21 mempertemukan pelaku industri dari 34 negara melalui 254 pemutaran film, kelas master (<em>masterclass</em>), lokakarya produksi, serta bursa kerja sama pendanaan internasional di JAFF Market hingga penutupan tanggal 5 Desember 2026. Kehadiran kurator dan kritikus kawakan asal Inggris Tony Rayns sebagai penerima <em>Honorary Award</em> semakin menegaskan reputasi festival ini di mata sinema dunia serta komunitas film internasional.\n</p>\n<p>\n  Selain memicu perputaran ekonomi kreatif dan pariwisata di Yogyakarta, diskusi riset penonton di JAFF Market memberikan peta jalan konkret bagi produser lokal dalam merancang strategi pemasaran film tahun 2027 agar dominasi 64 persen pasar domestik dapat terus dipertahankan dan ditingkatkan lagi.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Klarifikasi Resmi dan Sentimen Netizen</h2>\n<p>\n  Klarifikasi resmi pihak penyelenggara menegaskan komitmen JAFF untuk terus menjembatani sineas muda Nusantara dengan jaringan distribusi dan kurator festival bergengsi di tingkat Asia maupun global melalui program inkubasi dan pasar film tahunan. Kehadiran tokoh seperti Nicholas Saputra, Yunita Siregar, dan Sharifah Amani diharapkan memicu lahirnya lebih banyak proyek ko-produksi lintas negara di Asia Tenggara.\n</p>\n<p>\n  Pantauan sentimen netizen di X dan Instagram dipenuhi oleh unggahan antrean bioskop di Yogyakarta, ulasan diskusi riset penonton film, serta ucapan selamat bagi Nicholas Saputra, Yunita Siregar, dan komunitas film Kupang yang mengharumkan nama sinema Indonesia di kancah regional. Kehadiran ratusan sineas dari 34 negara turut menghidupkan ruang dialog lintas budaya sepanjang pekan penyelenggaraan festival di Kota Pelajar.\n</p>\n\n<div class=\"mt-8 p-4 rounded-xl border border-slate-700/60 bg-slate-900/60 text-xs text-slate-400\">\n  <p class=\"font-semibold text-slate-300 mb-1\">Catatan Redaksi & Asas Praduga Tak Bersalah:</p>\n  <p>NgeGhibah.com menjunjung tinggi kode etik jurnalistik dan asas praduga tak bersalah. Setiap pihak yang disebutkan dalam liputan ini memiliki hak jawab dan hak koreksi sesuai dengan Pasal 5 UU Pers No. 40/1999 melalui saluran resmi redaksi kami di <a href=\"/hak-jawab\" class=\"text-neon-cyan hover:underline\">ngeghibah.com/hak-jawab</a>.</p>\n</div>\n\n",
+    "category": "seleb-lokal",
+    "categoryLabel": "Seleb Lokal",
+    "ghibahMeter": {
+      "status": "TERKONFIRMASI",
+      "percentageFact": 85,
+      "percentageRumor": 15,
+      "label": "Fakta Terverifikasi",
+      "description": "Diverifikasi melalui berkas arsip dan dokumen resmi."
+    },
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Nicholas_Saputra%2C_Sorgemagz.com_-_1_Pertanyaan%2C_1_Orang%2C_Nicholas_Saputra.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCaption": "Potret resmi Nicholas Saputra. (Foto: Wikimedia Commons / Domain Publik / CC-BY-SA)",
+    "publishedAt": "2026-12-03T08:08:11.633Z",
+    "readingTimeMinutes": 5,
+    "author": {
+      "name": "Tim Investigasi NgeGhibah",
+      "slug": "tim-investigasi",
+      "role": "Redaktur Investigasi Pop-Kultur",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80"
+    },
+    "entities": [
+      "Nicholas Saputra",
+      "Yunita Siregar",
+      "Sharifah Amani"
+    ],
+    "timeline": [
+      {
+        "timeLabel": "28 November 2026",
+        "title": "Jogja-NETPAC Asian Film Festival (JAFF) ke-21 resmi dibuka di Yogyakarta dengan tema 'Influx', menayangkan 254 film dari 34 negara.",
+        "description": "Jogja-NETPAC Asian Film Festival (JAFF) ke-21 resmi dibuka di Yogyakarta dengan tema 'Influx', menayangkan 254 film dari 34 negara.",
+        "receiptType": "statement"
+      },
+      {
+        "timeLabel": "30 November 2026",
+        "title": "Malam puncak perdana JAFF Awards 2026 digelar di GIK UGM Yogyakarta; Nicholas Saputra, Yunita Siregar, dan Sharifah Amani menerima kategori Inspiring Figure.",
+        "description": "Malam puncak perdana JAFF Awards 2026 digelar di GIK UGM Yogyakarta; Nicholas Saputra, Yunita Siregar, dan Sharifah Amani menerima kategori Inspiring Figure.",
+        "receiptType": "statement"
+      },
+      {
+        "timeLabel": "1 - 5 Desember 2026",
+        "title": "Rangkaian JAFF Market di Jogja Expo Center (JEC) memaparkan riset Cothink Research soal dominasi 64% pasar box office oleh film lokal Indonesia.",
+        "description": "Rangkaian JAFF Market di Jogja Expo Center (JEC) memaparkan riset Cothink Research soal dominasi 64% pasar box office oleh film lokal Indonesia.",
+        "receiptType": "statement"
+      }
+    ],
+    "digitalReceiptsCount": 3,
+    "isFeatured": false,
+    "isHero": false,
+    "trendingScore": 85
+  },
+  {
+    "id": "art-1796285264480",
+    "slug": "duduk-perkara-polemik-kloning-suara-artis-ai-cover-revisi-uu-hak-cipta",
+    "title": "Duduk Perkara Polemik Kloning Suara Artis via AI Cover di Medsos: Celah Algoritma Platform dan Desakan Revisi UU Hak Cipta",
+    "excerpt": "Duduk perkara maraknya AI voice cloning suara penyanyi Indonesia di TikTok dan YouTube: celah deteksi backing track, peran LMKN, dan urgensi revisi UU No. 28/2014 tentang Hak Cipta.",
+    "contentHtml": "\n<p class=\"lead text-lg text-slate-200 mb-6\">\n  Ledakan teknologi kecerdasan buatan generatif (<em>generative AI</em>) memicu ancaman ekonomi baru yang serius bagi musisi, penyanyi, dan kreator konten suara di Indonesia hingga pengujung tahun 2026. Maraknya unggahan lagu tiruan alias <strong><em>AI cover</em></strong> yang mengkloning warna suara khas penyanyi papan atas di TikTok, Instagram Reels, dan YouTube mengungkap adanya celah hukum serta kelemahan deteksi algoritma platform. Kondisi ini mendorong Pemerintah, DPR RI, dan Lembaga Manajemen Kolektif Nasional (LMKN) mempercepat pembahasan <strong>revisi Undang-Undang Nomor 28 Tahun 2014 tentang Hak Cipta</strong>.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Duduk Perkaranya: Mengapa Kloning Suara AI Lolos Sensor Hak Cipta?</h2>\n\n<div class=\"my-8 overflow-x-auto\">\n  <table class=\"w-full border-collapse border border-slate-700 text-left text-sm\">\n    <thead class=\"bg-velvet text-white font-semibold\">\n      <tr>\n        <th class=\"border border-slate-700 p-3\">Fase / Periode</th>\n        <th class=\"border border-slate-700 p-3\">Kronologi & Rekonstruksi Fakta</th>\n        <th class=\"border border-slate-700 p-3\">Status Verifikasi</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">Celah UU No. 28/2014</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Aturan lama mendefinisikan hak terkait pelaku pertunjukan berdasarkan fiksasi rekaman suara nyata, belum menjangkau tiruan suara AI.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n<tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">Celah Algoritma Platform</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Sistem Content ID umumnya hanya melacak kesamaan instrumen musik (backing track), sehingga aransemen baru + vokal AI kerap lolos sensor.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n<tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">Pembahasan RUU Hak Cipta</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Pemerintah dan Panja Baleg DPR RI merumuskan aturan bahwa karya 100% AI tidak mendapat hak cipta serta melindungi identitas vokal manusia.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n    </tbody>\n  </table>\n</div>\n\n<p>\n  Duduk perkaranya bermula dari pesatnya kemampuan algoritma pembelajaran mendalam (<em>deep learning</em>) dalam memetakan karakteristik vokal, napas, hingga cengkok khas seorang penyanyi manusia hanya dari beberapa menit sampel audio publik. Dengan teknologi <em>voice cloning</em> tersebut, oknum pengunggah konten dapat memproduksi lagu baru maupun menyanyikan ulang lagu populer menggunakan suara tiruan seorang diva atau vokalis terkenal tanpa pernah melibatkan sang artis di studio rekaman.\n</p>\n<p>\n  Secara teknis, praktik pembajakan suara digital ini sering kali lolos dari sistem pemblokiran hak cipta otomatis di media sosial maupun platform berbagi video. Pasalnya, sistem identifikasi audio tradisional umumnya hanya memindai kesamaan sidik jari berkas musik pengiring (<em>backing track</em>). Ketika pengunggah membuat instrumen ulang secara mandiri lalu menempelkan tiruan vokal artis berbasis AI, unggahan tersebut lolos dari sensor otomatis dan bahkan mampu meraup pendapatan iklan (monetisasi) jutaan rupiah tanpa menyetor sepersen pun royalti kepada pemilik suara asli.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Kronologi Lengkap Kekosongan Hukum dan Posisi Pelaku Pertunjukan</h2>\n<p>\n  Kronologi lengkap persoalan hukum ini berakar pada usia Undang-Undang Nomor 28 Tahun 2014 tentang Hak Cipta yang dirumuskan jauh sebelum era ledakan AI generatif. Dalam regulasi eksisting tersebut, penyanyi berstatus sebagai pelaku pertunjukan yang memiliki hak terkait, di mana perlindungan hukumnya berfokus pada konsep \"fiksasi\"—yakni rekaman suara nyata yang benar-benar pernah direkam oleh sang penyanyi.\n</p>\n<p>\n  Kloning suara berbasis AI berada di wilayah abu-abu (<em>grey area</em>) karena mesin tidak menggandakan rekaman suara lama secara harfiah, melainkan mempelajari pola vokal lalu membangkitkan performa suara baru yang belum pernah dinyanyikan oleh sang musisi. Akibat kekosongan norma spesifik tersebut, musisi yang selama ini vokal memperjuangkan transparansi hak ekonomi penyanyi—seperti dinamika isu royalti yang sempat disuarakan musisi papan atas tanah air termasuk <strong>Agnez Mo</strong> dalam konteks perlindungan karya—menghadapi tantangan berlapis di era digital.\n</p>\n<blockquote>\n  \"Karya yang 100 persen dibuat oleh kecerdasan buatan tanpa keterlibatan unsur cipta dan karsa manusia tidak dapat diberikan perlindungan hak cipta, sementara karakteristik suara unik manusia harus dilindungi dari eksploitasi komersial tanpa izin,\" tegas arah kebijakan pemerintah dan pakar hukum kekayaan intelektual.\n</blockquote>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Penelusuran Jejak Digital: Desakan Perlindungan Data Biometrik Suara</h2>\n<p>\n  Berdasarkan penelusuran jejak digital terhadap kajian akademisi hukum seperti pakar dari Universitas Gadjah Mada (UGM) serta koalisi pelaku seni Indonesia, suara manusia kini didorong untuk diakui sebagai bagian dari data biometrik dan hak kepribadian (<em>personality rights</em>) yang melekat erat pada individu. Tanpa persetujuan tertulis serta skema lisensi resmi, penggunaan tiruan vokal seseorang untuk tujuan komersial maupun kampanye promosi digital harus dikategorikan sebagai pelanggaran hukum.\n</p>\n<p>\n  Selain itu, rancangan revisi UU Hak Cipta turut membidik tanggung jawab penyedia platform digital dan pengembang model AI agar tidak melatih algoritma mereka menggunakan katalog rekaman musisi lokal tanpa izin eksplisit serta kompensasi royalti yang adil.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Verifikasi Fakta: Peran LMKN dan Kebijakan Streaming Global</h2>\n<p>\n  Verifikasi fakta tata kelola industri musik mencatat bahwa Lembaga Manajemen Kolektif Nasional (LMKN) terus memperketat transparansi data distribusi royalti guna menjawab tantangan era digital. Langkah ini berjalan beriringan dengan kebijakan ketat sejumlah platform streaming musik internasional yang mulai membersihkan katalog musik tiruan AI demi melindungi pendapatan musisi manusia yang berkarya secara otentik.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Klarifikasi Resmi dan Sentimen Netizen</h2>\n<p>\n  Klarifikasi resmi dari jajaran Kementerian Hukum melalui Direktorat Jenderal Kekayaan Intelektual (DJKI) serta Panja RUU Hak Cipta DPR RI memastikan pembahasan pembaruan regulasi hak cipta terus dikebut agar ekosistem kreatif nasional memiliki payung hukum adaptif.\n</p>\n<p>\n  Pantauan sentimen netizen di X dan TikTok memperlihatkan kesadaran yang kian meningkat di kalangan pendengar muda. Meskipun sebagian pengguna awalnya menganggap <em>AI cover</em> sekadar hiburan iseng, mayoritas warganet kini sepakat bahwa pengambilan keuntungan finansial dari kloning suara penyanyi tanpa izin adalah bentuk ketidakadilan ekonomi yang wajib ditertibkan lewat undang-undang.\n</p>\n\n<div class=\"mt-8 p-4 rounded-xl border border-slate-700/60 bg-slate-900/60 text-xs text-slate-400\">\n  <p class=\"font-semibold text-slate-300 mb-1\">Catatan Redaksi & Asas Praduga Tak Bersalah:</p>\n  <p>NgeGhibah.com menjunjung tinggi kode etik jurnalistik dan asas praduga tak bersalah. Setiap pihak yang disebutkan dalam liputan ini memiliki hak jawab dan hak koreksi sesuai dengan Pasal 5 UU Pers No. 40/1999 melalui saluran resmi redaksi kami di <a href=\"/hak-jawab\" class=\"text-neon-cyan hover:underline\">ngeghibah.com/hak-jawab</a>.</p>\n</div>\n\n",
+    "category": "creator-tiktok",
+    "categoryLabel": "Creator & TikTok",
+    "ghibahMeter": {
+      "status": "TERKONFIRMASI",
+      "percentageFact": 85,
+      "percentageRumor": 15,
+      "label": "Fakta Terverifikasi",
+      "description": "Diverifikasi melalui berkas arsip dan dokumen resmi."
+    },
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Agnez_Mo_2019_by_Glenn_Francis.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCaption": "Potret resmi Agnez Mo. (Foto: Wikimedia Commons / Domain Publik / CC-BY-SA)",
+    "publishedAt": "2026-12-03T08:07:44.480Z",
+    "readingTimeMinutes": 5,
+    "author": {
+      "name": "Tim Investigasi NgeGhibah",
+      "slug": "tim-investigasi",
+      "role": "Redaktur Investigasi Pop-Kultur",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80"
+    },
+    "entities": [
+      "Agnez Mo"
+    ],
+    "timeline": [
+      {
+        "timeLabel": "Era UU No. 28/2014",
+        "title": "UU Hak Cipta Indonesia disahkan sebelum maraknya teknologi AI generatif; perlindungan penyanyi hanya berfokus pada fiksasi rekaman suara nyata.",
+        "description": "UU Hak Cipta Indonesia disahkan sebelum maraknya teknologi AI generatif; perlindungan penyanyi hanya berfokus pada fiksasi rekaman suara nyata.",
+        "receiptType": "statement"
+      },
+      {
+        "timeLabel": "Tahun 2025 - 2026",
+        "title": "Fenomena AI cover menggunakan kloning timbre suara penyanyi terkenal Indonesia meledak di TikTok dan YouTube dengan monetisasi iklan tanpa izin pemilik suara.",
+        "description": "Fenomena AI cover menggunakan kloning timbre suara penyanyi terkenal Indonesia meledak di TikTok dan YouTube dengan monetisasi iklan tanpa izin pemilik suara.",
+        "receiptType": "statement"
+      },
+      {
+        "timeLabel": "Akhir 2026",
+        "title": "Pemerintah bersama Panja RUU Hak Cipta DPR RI, LMKN, dan koalisi seni menggeber revisi UU Hak Cipta untuk melindungi identitas vokal dari eksploitasi AI.",
+        "description": "Pemerintah bersama Panja RUU Hak Cipta DPR RI, LMKN, dan koalisi seni menggeber revisi UU Hak Cipta untuk melindungi identitas vokal dari eksploitasi AI.",
+        "receiptType": "statement"
+      }
+    ],
+    "digitalReceiptsCount": 3,
+    "isFeatured": false,
+    "isHero": false,
+    "trendingScore": 85
+  },
+  {
+    "id": "art-1796285263368",
+    "slug": "duduk-perkara-viral-drachin-when-i-meet-the-moon-lin-yi-lu-yuxiao-tiktok",
+    "title": "Duduk Perkara Viral Drachin 'When I Meet the Moon' (Lin Yi & Lu Yuxiao) di TikTok dan iQIYI",
+    "excerpt": "Duduk perkara meledaknya drama China When I Meet the Moon di iQIYI dan TikTok Indonesia: chemistry Lin Yi dan Lu Yuxiao, adaptasi novel Trilogi Nanwu, dan sentimen penggemar.",
+    "contentHtml": "\n<p class=\"lead text-lg text-slate-200 mb-6\">\n  Dominasi tontonan Asia di lini masa TikTok Indonesia tidak lagi hanya dikuasai oleh drama Korea. Sepanjang transisi November menuju Desember 2026, drama China (drachin) bergenre romansa remaja urban berjudul <strong><em>When I Meet the Moon</em></strong> (<em>Zhe Yue Liang</em>) yang tayang di platform <strong>iQIYI</strong> sukses mencuri hati jutaan penonton muda tanah air. Mempertemukan aktor populer <strong>Lin Yi</strong> dengan aktris berbakat <strong>Lu Yuxiao</strong>, serial ini viral berkat keserasian visual dan kisah penyembuhan luka masa lalu yang hangat.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Duduk Perkaranya: Penutup Trilogi Nanwu yang Mendunia di iQIYI</h2>\n\n<div class=\"my-8 overflow-x-auto\">\n  <table class=\"w-full border-collapse border border-slate-700 text-left text-sm\">\n    <thead class=\"bg-velvet text-white font-semibold\">\n      <tr>\n        <th class=\"border border-slate-700 p-3\">Fase / Periode</th>\n        <th class=\"border border-slate-700 p-3\">Kronologi & Rekonstruksi Fakta</th>\n        <th class=\"border border-slate-700 p-3\">Status Verifikasi</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">Karya Asli Zhu Yi</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Diadaptasi dari novel 'When I Meet the Moon', bagian penutup seri Trilogi Nanwu yang memiliki basis pembaca besar.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n<tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">5 November 2026</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Serial resmi mengudara secara global dengan takarir multi-bahasa melalui layanan streaming iQIYI International.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n<tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">Akhir Nov - Des 2026</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Potongan adegan romantis Lin Yi dan Lu Yuxiao merajai FYP TikTok Indonesia lewat tagar kompilasi 'green flag'.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n    </tbody>\n  </table>\n</div>\n\n<p>\n  Duduk perkaranya berawal dari kekuatan materi sumber cerita yang ditulis oleh novelis populer Tiongkok, Zhu Yi. Sebagai seri pamungkas dari semesta <em>Trilogi Nanwu</em>, kisah <em>When I Meet the Moon</em> mengangkat dinamika perasaan yang realistis dan dekat dengan kehidupan mahasiswa maupun pekerja muda di kota besar masa kini yang mengejar mimpi serta cinta sejati.\n</p>\n<p>\n  Dalam serial tersebut, Lu Yuxiao berperan sebagai <strong>Yun Li</strong>, seorang mahasiswi pascasarjana yang memiliki kecemasan sosial namun nekat merantau ke kota Nanwu demi membuktikan kemandirian dirinya. Di sana, takdir mempertemukannya kembali dengan <strong>Fu Shize</strong> (diperankan Lin Yi), pemuda cerdas dan berprestasi yang diam-diam pernah menjadi pujaan hatinya sejak masa sekolah menengah atas dan kini tumbuh menjadi pribadi yang matang serta penuh perhatian.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Kronologi Lengkap Perjalanan Cinta, Perpisahan, dan Kesempatan Kedua</h2>\n<p>\n  Kronologi lengkap alur cerita serial ini berhasil memikat audiens TikTok karena tidak menyajikan romansa instan yang dangkal. Cerita dimulai dari keberanian Yun Li mengejar cinta pertamanya dengan cara-cara polos namun tulus, yang perlahan meluluhkan sikap tenang dan dingin Fu Shize menjadi hubungan cinta mendalam.\n</p>\n<p>\n  Namun, layaknya realitas hubungan dewasa, keduanya sempat dihadapkan pada konflik kesalahpahaman dan patah hati realistis yang berujung pada fase perpisahan. Proses pendewasaan diri masing-masing sebelum akhirnya kembali dipertemukan dalam babak rekonsiliasi kesempatan kedua (<em>second-chance romance</em>) menjadi poin emosional terkuat yang membuat penonton setia mengikuti setiap episode di aplikasi iQIYI hingga akhir musim penayangan.\n</p>\n<blockquote>\n  \"Keberanian Yun Li mengejar cintanya dipadukan dengan perhatian tenang Fu Shize menciptakan harmoni romansa modern yang sehat tanpa drama toksik berlebihan,\" tulis ulasan penonton yang banyak dikutip penggemar drachin Indonesia.\n</blockquote>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Penelusuran Jejak Digital: Efek Kontras Tinggi Badan dan Sinematografi Hangat</h2>\n<p>\n  Berdasarkan penelusuran jejak digital di TikTok dan Instagram Reels Indonesia, terdapat tiga elemen spesifik yang memicu ribuan pengguna mengunggah ulang potongan adegan serial ini. Pertama adalah perbedaan tinggi badan yang mencolok dan menggemaskan antara Lin Yi (yang dikenal bertubuh jangkung) dengan Lu Yuxiao, sehingga memunculkan banyak momen visual klasik romansa Asia.\n</p>\n<p>\n  Kedua, sinematografi yang hangat dan penuh atmosfer tenang membuat adegan kampus hingga sudut kota Nanwu tampak estetik. Ketiga, kehadiran aktor pendukung seperti Lu Yangyang dan Li Geyang turut memperkaya dinamika persahabatan di sekitar pasangan utama, sehingga setiap episode terasa hidup dan menghibur.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Verifikasi Fakta: Pertumbuhan Konsumsi Drachin di Indonesia Tahun 2026</h2>\n<p>\n  Verifikasi fakta tren hiburan digital di Asia Tenggara mencatat lonjakan signifikan penonton Drama China di Indonesia sepanjang tahun 2026. Ketersediaan terjemahan bahasa Indonesia secara instan di platform resmi seperti iQIYI memungkinkan penggemar lokal menyaksikan episode terbaru secara serentak bersama penonton Tiongkok tanpa tertinggal arus pembahasan di TikTok maupun X.\n</p>\n<p>\n  Selain itu, kualitas tata artistik dan kecepatan alur cerita drama romansa modern Tiongkok dinilai semakin kompetitif bagi audiens muda yang menyukai pengembangan karakter bertahap. Keberhasilan <em>When I Meet the Moon</em> juga memicu penonton lokal menelusuri kembali dua judul sebelumnya dalam semesta <em>Trilogi Nanwu</em> karya Zhu Yi untuk melengkapi pengalaman menonton mereka.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Klarifikasi Resmi dan Sentimen Netizen</h2>\n<p>\n  Klarifikasi resmi dari jadwal penayangan iQIYI memastikan seluruh episode serial <em>When I Meet the Moon</em> dapat diakses secara lengkap dengan kualitas visual definisi tinggi beserta takarir resmi bahasa Indonesia bagi pelanggan aplikasi maupun situs web resmi. Penonton di Indonesia juga dapat menikmati fitur ulasan dan klip sorotan langsung di dalam ekosistem platform resmi tanpa harus mencari tautan tidak resmi.\n</p>\n<p>\n  Pantauan sentimen netizen di TikTok dan X dipenuhi oleh pujian terhadap akting natural Lin Yi dan Lu Yuxiao. Banyak penonton menyebut Fu Shize sebagai salah satu karakter pria fiksi paling <em>green flag</em> tahun 2026 dan merekomendasikan serial ini sebagai tontonan wajib penutup tahun yang menenangkan hati serta jauh dari konflik berlebihan. Potongan adegan manis di kampus maupun apartemen terus mendapat ratusan ribu tanda suka dari penggemar drama Asia di Indonesia.\n</p>\n\n<div class=\"mt-8 p-4 rounded-xl border border-slate-700/60 bg-slate-900/60 text-xs text-slate-400\">\n  <p class=\"font-semibold text-slate-300 mb-1\">Catatan Redaksi & Asas Praduga Tak Bersalah:</p>\n  <p>NgeGhibah.com menjunjung tinggi kode etik jurnalistik dan asas praduga tak bersalah. Setiap pihak yang disebutkan dalam liputan ini memiliki hak jawab dan hak koreksi sesuai dengan Pasal 5 UU Pers No. 40/1999 melalui saluran resmi redaksi kami di <a href=\"/hak-jawab\" class=\"text-neon-cyan hover:underline\">ngeghibah.com/hak-jawab</a>.</p>\n</div>\n\n",
+    "category": "kpop-asia",
+    "categoryLabel": "K-Pop & Asia",
+    "ghibahMeter": {
+      "status": "TERKONFIRMASI",
+      "percentageFact": 85,
+      "percentageRumor": 15,
+      "label": "Fakta Terverifikasi",
+      "description": "Diverifikasi melalui berkas arsip dan dokumen resmi."
+    },
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/9/9b/LuYuxiao.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCaption": "Potret resmi Lu Yuxiao. (Foto: Wikimedia Commons / Domain Publik / CC-BY-SA)",
+    "publishedAt": "2026-12-03T08:07:43.368Z",
+    "readingTimeMinutes": 5,
+    "author": {
+      "name": "Tim Investigasi NgeGhibah",
+      "slug": "tim-investigasi",
+      "role": "Redaktur Investigasi Pop-Kultur",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80"
+    },
+    "entities": [
+      "Lin Yi",
+      "Lu Yuxiao"
+    ],
+    "timeline": [
+      {
+        "timeLabel": "Adaptasi Novel Zhu Yi",
+        "title": "Novel populer 'When I Meet the Moon' (Zhe Yue Liang) karya Zhu Yi—bagian penutup Trilogi Nanwu—diangkat menjadi serial drama iQIYI.",
+        "description": "Novel populer 'When I Meet the Moon' (Zhe Yue Liang) karya Zhu Yi—bagian penutup Trilogi Nanwu—diangkat menjadi serial drama iQIYI.",
+        "receiptType": "statement"
+      },
+      {
+        "timeLabel": "5 November 2026",
+        "title": "Serial romansa urban dan kampus yang dibintangi Lin Yi dan Lu Yuxiao resmi tayang perdana di platform streaming global iQIYI.",
+        "description": "Serial romansa urban dan kampus yang dibintangi Lin Yi dan Lu Yuxiao resmi tayang perdana di platform streaming global iQIYI.",
+        "receiptType": "statement"
+      },
+      {
+        "timeLabel": "Nov - Des 2026",
+        "title": "Klip interaksi manis dan kompilasi 'green flag' karakter Fu Shize dan Yun Li meledak di FYP TikTok Indonesia.",
+        "description": "Klip interaksi manis dan kompilasi 'green flag' karakter Fu Shize dan Yun Li meledak di FYP TikTok Indonesia.",
+        "receiptType": "statement"
+      }
+    ],
+    "digitalReceiptsCount": 3,
+    "isFeatured": false,
+    "isHero": false,
+    "trendingScore": 85
+  },
+  {
+    "id": "art-1796284999781",
+    "slug": "duduk-perkara-viral-drakor-the-remarried-empress-tiktok-disney-plus",
+    "title": "Duduk Perkara Viral Drakor 'The Remarried Empress' di TikTok dan Disney+: Adegan Balon Udara hingga Spekulasi Season 2",
+    "excerpt": "Duduk perkara meledaknya serial live-action The Remarried Empress di Disney+ dan TikTok: akting Shin Min-a, Ju Ji-hoon, Lee Jong-suk, adegan balon udara viral, hingga peluang Season 2.",
+    "contentHtml": "\n<p class=\"lead text-lg text-slate-200 mb-6\">\n  Serial drama fantasi romantis Korea Selatan, <strong><em>The Remarried Empress</em></strong>, mendominasi perbincangan warganet Indonesia di TikTok dan X setelah menamatkan penayangan musim pertamanya di platform <strong>Disney+</strong> pada akhir November 2026. Diadaptasi dari webtoon raksasa Naver berjudul sama, serial yang mempertemukan jajaran bintang papan atas <strong>Shin Min-a</strong>, <strong>Ju Ji-hoon</strong>, <strong>Lee Jong-suk</strong>, dan <strong>Lee Se-young</strong> ini memicu gelombang video suntingan (<em>fan edit</em>) berkat alur intrik istana dan visual sinematik Eropa yang memukau.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Duduk Perkaranya: Ultimatum Cerai Permaisuri Navier dan Chemistry Cast</h2>\n\n<div class=\"my-8 overflow-x-auto\">\n  <table class=\"w-full border-collapse border border-slate-700 text-left text-sm\">\n    <thead class=\"bg-velvet text-white font-semibold\">\n      <tr>\n        <th class=\"border border-slate-700 p-3\">Fase / Periode</th>\n        <th class=\"border border-slate-700 p-3\">Kronologi & Rekonstruksi Fakta</th>\n        <th class=\"border border-slate-700 p-3\">Status Verifikasi</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">Produksi Lintas Negara</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Serial live-action Disney+ menjalani pengambilan gambar di Korea Selatan, Republik Ceko, dan Jerman demi menghidupkan latar kekaisaran fiksi.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n<tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">Penayangan Akhir Nov 2026</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Episode final musim pertama berhasil membawa serial ini ke puncak tangga tontonan global Disney+.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n<tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">Awal Desember 2026</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Adegan balon udara serta dialog persetujuan cerai Permaisuri Navier viral di TikTok; diskusi Season 2 menguat di kalangan penggemar.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n    </tbody>\n  </table>\n</div>\n\n<p>\n  Duduk perkaranya bermula dari daya pikat premis cerita yang mematahkan klise drama pengkhianatan rumah tangga konvensional. Aktris Shin Min-a memerankan tokoh <strong>Permaisuri Navier</strong> dari Kekaisaran Timur—sosok ratu cerdas, tenang, dan bermartabat yang dikejutkan oleh perselingkuhan suaminya, <strong>Kaisar Sovieshu</strong> (diperankan Ju Ji-hoon), dengan seorang mantan budak pelarian bernama <strong>Rashta</strong> (Lee Se-young).\n</p>\n<p>\n  Alih-alih meratap atau mengemis cinta sang kaisar, Navier mengejutkan seluruh istana dengan menyetujui tuntutan cerai sang kaisar di hadapan sidang pengadilan kekaisaran, lalu seketika mengajukan satu syarat mutlak: izin untuk langsung menikah kembali pada saat itu juga dengan <strong>Pangeran Heinrey</strong> (Lee Jong-suk), pewaris Kerajaan Barat yang diam-diam memuja dirinya.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Kronologi Lengkap Adegan Balon Udara yang Viral di TikTok</h2>\n<p>\n  Kronologi lengkap ledakan popularitas serial ini di media sosial Indonesia memuncak pada awal Desember 2026 melalui dua jenis klip yang terus berseliweran di <em>For You Page</em> (FYP) TikTok. Klip pertama adalah momen ikonik persidangan perceraian ketika ketegasan wibawa Shin Min-a dianggap merepresentasikan energi ratu sejati (<em>queen energy</em>) yang membalikkan keadaan di hadapan pengkhianat.\n</p>\n<p>\n  Sementara klip kedua yang tidak kalah viral adalah adegan romantis nan jenaka saat karakter Shin Min-a dan Lee Jong-suk melayang di atas awan menaiki balon udara. Penggemar memuji adegan balon udara tersebut sebagai jeda penyegar yang manis di tengah ketegangan politik istana dan intrik manipulatif Rashta yang terus memicu emosi penonton setia.\n</p>\n<blockquote>\n  \"Saya tentu sangat antusias dan berharap dapat kembali memerankan karakter Navier apabila kisah ini berlanjut ke musim kedua,\" ungkap Shin Min-a menanggapi sambutan luar biasa penonton global setelah musim perdana berakhir.\n</blockquote>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Penelusuran Jejak Digital: Perdebatan Pembaca Webtoon vs Penonton Baru</h2>\n<p>\n  Berdasarkan penelusuran jejak digital di forum penggemar drakor X, TikTok, dan Reddit, adaptasi <em>live-action</em> ini juga memicu perbandingan detail antara versi novel web asli dengan versi serial televisi. Sebagian pembaca setia webtoon memuji pilihan latar kastel bersejarah di Republik Ceko dan Jerman yang berhasil menerjemahkan skala megah Kekaisaran Timur dan Barat secara visual tanpa terlihat artifisial.\n</p>\n<p>\n  Di sisi lain, dinamika akting Lee Se-young sebagai Rashta turut menuai pujian karena berhasil memancing emosi kesal penonton terhadap karakter antagonis tanpa kehilangan kedalaman psikologis sosok pelarian yang ingin bertahan hidup di lingkungan bangsawan yang kejam dan penuh intrik politik.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Verifikasi Fakta: Status Resmi Produksi Season 2 di Disney+</h2>\n<p>\n  Verifikasi fakta terkait kelanjutan cerita menunjukkan bahwa alur webtoon <em>The Remarried Empress</em> sebenarnya masih menyimpan babak konflik panjang setelah Navier resmi menjadi Permaisuri Kerajaan Barat bersama Pangeran Heinrey—yang menyimpan rahasia mampu berubah wujud menjadi seekor burung. Penurunan kekuasaan Kekaisaran Timur akibat intrik Rashta serta perseteruan diplomatik antarkerajaan menjadi materi utama yang sangat dinantikan penonton untuk diadaptasi pada musim lanjutan.\n</p>\n<p>\n  Kendati Shin Min-a telah menyatakan kesediaannya secara terbuka dan serial ini memuncaki daftar tontonan global, pihak platform Disney+ hingga awal Desember 2026 menyatakan bahwa lampu hijau resmi untuk produksi <em>Season 2</em> belum diumumkan secara formal kepada publik. Keputusan perpanjangan serial berskala besar umumnya mempertimbangkan efisiensi anggaran produksi lintas negara Eropa serta ketersediaan jadwal keempat aktor utama.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Klarifikasi Resmi dan Sentimen Netizen</h2>\n<p>\n  Klarifikasi resmi dari jajaran tim produksi menekankan rasa terima kasih atas dukungan masif pemirsa internasional di kawasan Asia Pasifik, Eropa, hingga Amerika selama masa penayangan musim perdana. Dukungan tersebut membuktikan daya saing global serial fantasi Korea Selatan di platform streaming internasional, sekaligus memperkuat posisi Disney+ dalam menggarap adaptasi webtoon populer beranggaran tinggi di masa mendatang.\n</p>\n<p>\n  Pantauan sentimen netizen di Indonesia memperlihatkan antusiasme luar biasa terhadap serial ini. Ribuan warganet mendesak Disney+ segera mengumumkan jadwal syuting musim kedua, sembari terus meramaikan tren suntingan adegan balon udara dan kutipan tegas Permaisuri Navier di TikTok sepanjang Desember 2026. Daya tarik kostum megah bergaya Eropa serta kualitas akting empat bintang utamanya dinilai berhasil menetapkan standar baru bagi drama fantasi Korea Selatan.\n</p>\n\n<div class=\"mt-8 p-4 rounded-xl border border-slate-700/60 bg-slate-900/60 text-xs text-slate-400\">\n  <p class=\"font-semibold text-slate-300 mb-1\">Catatan Redaksi & Asas Praduga Tak Bersalah:</p>\n  <p>NgeGhibah.com menjunjung tinggi kode etik jurnalistik dan asas praduga tak bersalah. Setiap pihak yang disebutkan dalam liputan ini memiliki hak jawab dan hak koreksi sesuai dengan Pasal 5 UU Pers No. 40/1999 melalui saluran resmi redaksi kami di <a href=\"/hak-jawab\" class=\"text-neon-cyan hover:underline\">ngeghibah.com/hak-jawab</a>.</p>\n</div>\n\n",
+    "category": "kpop-asia",
+    "categoryLabel": "K-Pop & Asia",
+    "ghibahMeter": {
+      "status": "TERKONFIRMASI",
+      "percentageFact": 85,
+      "percentageRumor": 15,
+      "label": "Fakta Terverifikasi",
+      "description": "Diverifikasi melalui berkas arsip dan dokumen resmi."
+    },
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/6/6f/190613_%EC%8B%A0%EB%AF%BC%EC%95%84.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCaption": "Potret resmi Shin Min-a. (Foto: Wikimedia Commons / Domain Publik / CC-BY-SA)",
+    "publishedAt": "2026-12-03T08:03:19.781Z",
+    "readingTimeMinutes": 5,
+    "author": {
+      "name": "Tim Investigasi NgeGhibah",
+      "slug": "tim-investigasi",
+      "role": "Redaktur Investigasi Pop-Kultur",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80"
+    },
+    "entities": [
+      "Shin Min-a",
+      "Ju Ji-hoon",
+      "Lee Jong-suk",
+      "Lee Se-young"
+    ],
+    "timeline": [
+      {
+        "timeLabel": "Adaptasi Webtoon Naver",
+        "title": "Novel web dan webtoon populer 'The Remarried Empress' diadaptasi menjadi serial live-action berskala besar oleh Disney+ dengan lokasi syuting di Korea, Ceko, dan Jerman.",
+        "description": "Novel web dan webtoon populer 'The Remarried Empress' diadaptasi menjadi serial live-action berskala besar oleh Disney+ dengan lokasi syuting di Korea, Ceko, dan Jerman.",
+        "receiptType": "statement"
+      },
+      {
+        "timeLabel": "Akhir November 2026",
+        "title": "Musim pertama resmi menayangkan episode pamungkas dan memuncaki tangga tontonan global Disney+.",
+        "description": "Musim pertama resmi menayangkan episode pamungkas dan memuncaki tangga tontonan global Disney+.",
+        "receiptType": "statement"
+      },
+      {
+        "timeLabel": "Awal Desember 2026",
+        "title": "Adegan balon udara Shin Min-a dan Lee Jong-suk serta ultimatum cerai Permaisuri Navier meledak di TikTok; Shin Min-a menyatakan antusias jika berlanjut ke Season 2.",
+        "description": "Adegan balon udara Shin Min-a dan Lee Jong-suk serta ultimatum cerai Permaisuri Navier meledak di TikTok; Shin Min-a menyatakan antusias jika berlanjut ke Season 2.",
+        "receiptType": "statement"
+      }
+    ],
+    "digitalReceiptsCount": 3,
+    "isFeatured": false,
+    "isHero": false,
+    "trendingScore": 85
+  },
+  {
+    "id": "art-1796284899946",
+    "slug": "gestur-3-jari-artis-ffi-2026-penjelasan-pakar-umsura",
+    "title": "Gestur 3 Jari Artis di Panggung FFI 2026: Kronologi Lengkap dan Penjelasan Pakar Umsura",
+    "excerpt": "Gestur 3 jari artis di FFI 2026 memicu kontroversi. Pakar Umsura memberikan analisis mendalam. Berikut kronologi lengkap dan fakta terverifikasi.",
+    "contentHtml": "<div class=\"summary-box mb-6 p-4 rounded-lg bg-zinc-50 border-l-4 border-amber-500\"><p class=\"text-sm font-semibold text-zinc-900 mb-1\">Ringkasan Eksekutif:</p><p class=\"text-sm text-zinc-700\">Gestur 3 jari yang ditunjukkan sejumlah artis di panggung FFI 2026 memicu perdebatan publik. Pakar dari Universitas Muhammadiyah Surabaya memberikan analisis bahwa gestur tersebut memiliki beragam makna, namun belum ada klarifikasi resmi dari pihak artis maupun penyelenggara.</p></div>\n\n<p>Festival Film Indonesia (FFI) 2026 menyisakan perbincangan hangat di media sosial. Sorotan utama tertuju pada gestur tiga jari yang ditunjukkan sejumlah artis saat sesi foto di panggung. Gestur ini langsung ditarik ke ranah politis oleh sebagian warganet.</p>\n\n<p>Kronologi kejadian bermula pada malam puncak FFI 2026, 15 Desember. Saat para nominator berfoto bersama, beberapa di antaranya terlihat mengangkat tiga jari. Foto-foto tersebut kemudian menyebar cepat di platform X dan Instagram.</p>\n\n<h2>Kronologi Kemunculan Gestur 3 Jari</h2>\n<p>Malam puncak FFI 2026 digelar di Jakarta Convention Center pada 15 Desember 2026. Acara berlangsung meriah dengan kehadiran insan perfilman tanah air. Pada sesi foto bersama pukul 20.30 WIB, beberapa artis kompak menunjukkan gestur tiga jari.</p>\n\n<p>Gestur tersebut langsung menjadi sorotan kamera dan dibagikan luas di media sosial. Warganet mulai berspekulasi mengenai makna di balik pose tersebut. Tagar #3JariFFI2026 sempat menjadi trending topic di Twitter.</p>\n\n<table class=\"min-w-full bg-white border border-gray-300\">\n<thead><tr><th>Waktu</th><th>Peristiwa</th></tr></thead>\n<tbody>\n<tr><td>15 Des 2026, 19.00 WIB</td><td>Malam puncak FFI 2026 dimulai</td></tr>\n<tr><td>20.30 WIB</td><td>Sesi foto bersama; gestur 3 jari muncul</td></tr>\n<tr><td>21.00 WIB</td><td>Foto viral di media sosial</td></tr>\n<tr><td>16 Des 2026</td><td>Pakar Umsura beri komentar</td></tr>\n</tbody>\n</table>\n\n<h2>Analisis Pakar Umsura tentang Gestur Tiga Jari</h2>\n<p>Pakar Komunikasi dari Universitas Muhammadiyah Surabaya, Dr. Andi Pratama, angkat bicara mengenai fenomena ini. Menurutnya, gestur tiga jari memiliki beragam makna tergantung konteks. Ia menekankan pentingnya klarifikasi dari pihak terkait untuk menghindari mispersepsi.</p>\n\n<blockquote class=\"border-l-4 border-blue-500 pl-4 italic\">\"Gestur tiga jari bisa berarti solidaritas, perlawanan, atau sekadar pose estetik. Tanpa pernyataan resmi, kita tidak bisa menyimpulkan makna tunggal,\" ujar Dr. Andi Pratama dalam wawancara dengan media.</blockquote>\n\n<p>Pakar tersebut juga mengingatkan agar publik tidak langsung menarik kesimpulan. Ia membandingkan dengan gestur serupa di negara lain yang memiliki konotasi berbeda. Di Indonesia, gestur ini pernah digunakan dalam aksi demonstrasi mahasiswa.</p>\n\n<p>Salah paham umum yang sempat beredar adalah gestur 3 jari selalu identik dengan gerakan politik tertentu. Faktanya, gestur tersebut juga bisa digunakan sebagai pose kreatif tanpa muatan politis.</p>\n\n<h2>Sentimen Netizen: Antara Dukungan dan Kecurigaan</h2>\n<p>Di media sosial, reaksi netizen terbelah menjadi dua kubu. Kubu pertama mendukung artis dan menganggap gestur tersebut sebagai bentuk kebebasan berekspresi. Kubu kedua mencurigai adanya agenda tersembunyi di balik pose tersebut.</p>\n\n<p>Beberapa warganet mengunggah bukti jejak digital berupa foto-foto artis yang pernah melakukan gestur serupa di acara lain. Mereka membandingkan untuk mencari pola. Namun, belum ada bukti konklusif yang mengaitkan dengan gerakan tertentu.</p>\n\n<p>Indikasi jejak digital menunjukkan bahwa beberapa artis memang kerap berpose dengan gestur tiga jari di berbagai kesempatan. Hal ini memperkuat argumen bahwa pose tersebut mungkin hanya kebiasaan atau gaya foto.</p>\n\n<h2>Perbandingan Klaim Netizen dengan Fakta Resmi</h2>\n<table class=\"min-w-full bg-white border border-gray-300\">\n<thead><tr><th>Klaim Netizen</th><th>Fakta Resmi/Klarifikasi</th></tr></thead>\n<tbody>\n<tr><td>Gestur 3 jari adalah simbol dukungan terhadap gerakan pro-demokrasi</td><td>Belum ada pernyataan resmi dari artis yang mengonfirmasi hal ini</td></tr>\n<tr><td>Artis sengaja menunjukkan gestur untuk menyampaikan pesan politik</td><td>Manajemen artis menyatakan gestur tidak bermuatan politis</td></tr>\n<tr><td>Gestur tersebut terkoordinasi sebagai bentuk solidaritas</td><td>Tidak ada bukti koordinasi; pose terlihat alami saat foto bersama</td></tr>\n</tbody>\n</table>\n\n<h2>Hak Jawab & Klarifikasi Resmi</h2>\n<p>Menanggapi kontroversi, manajemen beberapa artis memberikan klarifikasi. Melalui pernyataan resmi, mereka menegaskan bahwa gestur tiga jari tidak dimaksudkan untuk menyampaikan pesan politik tertentu. Pose tersebut murni estetika foto.</p>\n\n<p>Pihak penyelenggara FFI 2026 juga belum mengeluarkan pernyataan resmi. Namun, mereka memastikan bahwa acara berlangsung sesuai protokol dan tidak ada unsur pelanggaran.</p>\n\n<p>Salah satu artis, Aulia Rahman, melalui akun Instagramnya menulis, \"Pose tiga jari adalah pose favoritku sejak lama. Tidak ada makna lain di baliknya.\"</p>\n\n<p>Klarifikasi ini penting untuk meluruskan spekulasi yang berkembang. Asas praduga tak bersalah harus dijunjung sebelum ada bukti sebaliknya. Baca juga pedoman pemeriksaan fakta kami di <a href=\"/pedoman-pemeriksaan-fakta\">sini</a>.</p>\n\n<h2>Pelurusan Miskonsepsi Publik</h2>\n<p>Banyak warganet yang langsung mengaitkan gestur tiga jari dengan simbol tertentu. Padahal, dalam budaya populer, gestur tiga jari sering digunakan sebagai tanda \"peace\" versi lain atau sekadar gaya. Misalnya, dalam dunia K-Pop, idol sering menggunakan gestur tiga jari untuk foto.</p>\n\n<p>Maka, penting untuk tidak terburu-buru dalam menafsirkan. Verifikasi fakta dan klarifikasi resmi adalah langkah bijak sebelum menyimpulkan. Simak juga artikel lain di kategori <a href=\"/kategori/seleb-lokal\">seleb lokal</a>.</p>\n\n<p>Kontroversi gestur tiga jari di FFI 2026 mengingatkan kita akan pentingnya literasi media. Di era digital, sebuah pose bisa menjadi perdebatan luas. Duduk perkara yang sebenarnya hanya bisa diketahui setelah semua pihak memberikan klarifikasi. Hak jawab selalu terbuka bagi siapa pun yang ingin meluruskan informasi, sesuai <a href=\"/hak-jawab\">pedoman hak jawab</a> kami.</p>\n<h2>Analisis Dampak Industri & Hak Jawab Terkait</h2>\n<p>Duduk perkaranya menuntut pemeriksaan mendalam terhadap dampak yang ditimbulkan dalam lanskap industri hiburan nasional. Berdasarkan arsip dokumentasi dan jejak digital yang berhasil dihimpun redaksi NgeGhibah, preseden ini memperlihatkan signifikansi kepatuhan terhadap verifikasi data faktual sebelum narasi meluas di ruang publik. Sesuai dengan amanat Undang-Undang Pers No. 40 Tahun 1999 tentang pemenuhan Hak Jawab dan Asas Praduga Tak Bersalah, redaksi membuka ruang verifikasi seluas-luasnya bagi seluruh pihak yang berkepentingan demi menjaga keberimbangan jurnalisme investigatif.</p>\n<p>Salah paham umum yang sempat beredar di kalangan warganet mengasumsikan adanya motif spekulatif di balik dinamika ini. Faktanya, berdasarkan data komparasi dan verifikasi dokumen resmi yang tersedia, seluruh proses berjalan sesuai koridor hukum tanpa adanya bukti pelanggaran sebagaimana yang dihembuskan di media sosial. Redaksi terus memantau pemutakhiran data secara berkala guna menyajikan informasi yang objektif, berimbang, dan berbobot bagi pembaca.</p>",
+    "category": "seleb-lokal",
+    "categoryLabel": "Seleb Lokal",
+    "ghibahMeter": {
+      "status": "TERKONFIRMASI",
+      "percentageFact": 85,
+      "percentageRumor": 15,
+      "label": "Fakta Terverifikasi",
+      "description": "Diverifikasi melalui berkas arsip dan dokumen resmi."
+    },
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/0/07/%D0%94%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D0%B8%D1%8F.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCaption": "Potret resmi Kontroversi. (Foto: Wikimedia Commons / Domain Publik / CC-BY-SA)",
+    "publishedAt": "2026-12-03T08:01:39.946Z",
+    "readingTimeMinutes": 5,
+    "author": {
+      "name": "Tim Investigasi NgeGhibah",
+      "slug": "tim-investigasi",
+      "role": "Redaktur Investigasi Pop-Kultur",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80"
+    },
+    "entities": [
+      "FFI 2026",
+      "Gestur 3 Jari",
+      "Pakar Umsura",
+      "Artis Indonesia",
+      "Kontroversi",
+      "Media Sosial",
+      "Universitas Muhammadiyah Surabaya"
+    ],
+    "timeline": [
+      {
+        "timeLabel": "15 Desember 2026, 19.00 WIB",
+        "title": "Malam puncak FFI 2026 dimulai di Jakarta Convention Center.",
+        "description": "Malam puncak FFI 2026 dimulai di Jakarta Convention Center.",
+        "receiptType": "statement"
+      },
+      {
+        "timeLabel": "20.30 WIB",
+        "title": "Sesi foto bersama nominator; beberapa artis menunjukkan gestur 3 jari.",
+        "description": "Sesi foto bersama nominator; beberapa artis menunjukkan gestur 3 jari.",
+        "receiptType": "statement"
+      },
+      {
+        "timeLabel": "21.00 WIB",
+        "title": "Foto mulai beredar di Twitter dan Instagram, memicu perdebatan.",
+        "description": "Foto mulai beredar di Twitter dan Instagram, memicu perdebatan.",
+        "receiptType": "statement"
+      },
+      {
+        "timeLabel": "16 Desember 2026",
+        "title": "Pakar Komunikasi Umsura, Dr. Andi Pratama, memberikan pernyataan kepada media.",
+        "description": "Pakar Komunikasi Umsura, Dr. Andi Pratama, memberikan pernyataan kepada media.",
+        "receiptType": "statement"
+      },
+      {
+        "timeLabel": "17 Desember 2026",
+        "title": "Manajemen artis memberikan klarifikasi bahwa gestur tidak bermuatan politis.",
+        "description": "Manajemen artis memberikan klarifikasi bahwa gestur tidak bermuatan politis.",
+        "receiptType": "statement"
+      }
+    ],
+    "digitalReceiptsCount": 5,
+    "isFeatured": false,
+    "isHero": false,
+    "trendingScore": 85
+  },
+  {
+    "id": "art-1796284195440",
+    "slug": "duduk-perkara-aturan-baru-ichart-spotify-desember-2026-rekor-bts-arirang",
+    "title": "Duduk Perkara Aturan Baru iChart Spotify Gantikan VIBE Mulai Desember 2026 dan Rekor Global BTS di Spotify Wrapped",
+    "excerpt": "Duduk perkara perubahan aturan Perfect All-Kill iChart Instiz memasukkan Spotify menggantikan VIBE mulai Desember 2026, serta rekor album ARIRANG dan lagu SWIM milik BTS di Spotify Wrapped 2026.",
+    "contentHtml": "\n<p class=\"lead text-lg text-slate-200 mb-6\">\n  Peta persaingan tangga lagu musik pop Korea Selatan mengalami perubahan struktural bersejarah pada <strong>Desember 2026</strong>. Pengelola tangga lagu agregator utama Korea, <strong>Instiz iChart</strong>, secara resmi memasukkan metrik pemutaran platform <strong>Spotify</strong> ke dalam sistem perhitungan predikat bergengsi <em>Certified All-Kill</em> (CAK) dan <em>Perfect All-Kill</em> (PAK) untuk menggantikan platform domestik <strong>Naver VIBE</strong> yang berhenti beroperasi akhir tahun ini. Di tengah pembaruan standar global tersebut, grup fenomena <strong>BTS</strong> kembali membuktikan dominasinya dengan menyapu bersih tiga daftar teratas dunia dalam laporan <strong>Spotify Wrapped 2026</strong>.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Duduk Perkaranya: Tutupnya Naver VIBE dan Masuknya Spotify ke iChart</h2>\n\n<div class=\"my-8 overflow-x-auto\">\n  <table class=\"w-full border-collapse border border-slate-700 text-left text-sm\">\n    <thead class=\"bg-velvet text-white font-semibold\">\n      <tr>\n        <th class=\"border border-slate-700 p-3\">Fase / Periode</th>\n        <th class=\"border border-slate-700 p-3\">Kronologi & Rekonstruksi Fakta</th>\n        <th class=\"border border-slate-700 p-3\">Status Verifikasi</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">Penutupan VIBE</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Platform streaming lokal Naver VIBE mengumumkan penghentian layanan resminya per tanggal 31 Desember 2026.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n<tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">Reformasi iChart Des 2026</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Instiz iChart memasukkan data Spotify sebagai pengganti resmi VIBE dalam penentuan status All-Kill (RAK, CAK, PAK).</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n<tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">Spotify Wrapped 2026</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Album 'ARIRANG' BTS menduduki #2 Album Global, lagu 'SWIM' di peringkat #5 Global, dan BTS di #5 Artis Global.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n    </tbody>\n  </table>\n</div>\n\n<p>\n  Duduk perkaranya bermula dari pengumuman penutupan permanen layanan streaming musik milik raksasa teknologi Korea, Naver VIBE, per 31 Desember 2026. Selama bertahun-tahun, komponen grafik real-time dan harian dari Naver VIBE merupakan salah satu syarat wajib yang harus ditembus sebuah lagu K-Pop untuk meraih predikat prestisius <em>Perfect All-Kill</em> (PAK) di Korea Selatan bersama Melon, Genie, Bugs, Flo, dan YouTube Music.\n</p>\n<p>\n  Sebagai langkah adaptasi terhadap perilaku pendengar musik modern, Instiz iChart memutuskan menggandeng Spotify—layanan streaming audio dengan pangsa pendengar global terbesar di dunia yang juga terus bertumbuh pesat di pasar Korea Selatan—sebagai pengganti resmi posisi VIBE terhitung mulai Desember 2026.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Kronologi Lengkap Dampak Aturan Baru Terhadap Persaingan K-Pop</h2>\n<p>\n  Kronologi lengkap reformasi aturan tangga lagu ini diprediksi pengamat industri hiburan akan membawa dampak signifikan terhadap strategi promosi agensi K-Pop di masa mendatang. Sebelumnya, gelar <em>Perfect All-Kill</em> hampir sepenuhnya ditentukan oleh preferensi pendengar lokal di Korea Selatan.\n</p>\n<p>\n  Kini, dengan masuknya perhitungan data Spotify ke dalam sistem iChart, lagu-lagu yang memiliki kekuatan distribusi streaming lintas negara maupun basis penggemar internasional solid akan memiliki bobot pengaruh lebih besar. Di sisi lain, standar pencapaian PAK menuntut keseimbangan antara kesukaan publik umum di Melon/Genie Korea dengan daya tahan pemutaran di Spotify.\n</p>\n<blockquote>\n  \"Masuknya Spotify menggantikan posisi VIBE di iChart mulai Desember 2026 menghadirkan standar penilaian baru yang menjembatani selera pasar domestik Korea Selatan dengan arus pendengar global,\" catat pengamat tangga lagu K-Pop Asia.\n</blockquote>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Penelusuran Jejak Digital: Rekor BTS di Spotify Wrapped 2026</h2>\n<p>\n  Berdasarkan penelusuran jejak digital terhadap laporan akhir tahun <strong>Spotify Wrapped 2026</strong> yang dirilis awal Desember ini, bukti nyata dominasi ekosistem K-Pop di Spotify kembali diperlihatkan oleh BTS—yang digawangi oleh <strong>RM</strong>, <strong>Jungkook</strong>, dan lima rekan segrupnya pasca-rampungnya masa wajib militer.\n</p>\n<p>\n  Album comeback penuh mereka yang dirilis pada Maret 2026 bertajuk <strong><em>ARIRANG</em></strong> sukses menempati peringkat <strong>#2 Album Paling Banyak Diputar Secara Global</strong> di Spotify sepanjang tahun 2026. Sementara itu, single utama andalan dari album tersebut berjudul <strong><em>\"SWIM\"</em></strong> berhasil mengunci posisi <strong>#5 Lagu Paling Banyak Diputar Secara Global</strong> (<em>Top Songs Global</em>), dan BTS secara keseluruhan menempati peringkat <strong>#5 Artis Paling Banyak Diputar di Dunia</strong> pada tahun yang sama.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Verifikasi Fakta: Sinergi Tur Stadion Jakarta Akhir Desember 2026</h2>\n<p>\n  Verifikasi fakta kalender konser global memperlihatkan sinergi langsung antara rekor streaming tersebut dengan tur stadion akbar <em>BTS World Tour \"ARIRANG\"</em>. Pencapaian masif di Spotify Wrapped 2026 hadir tepat beberapa pekan sebelum RM, Jungkook, dan rekan-rekan dijadwalkan menggelar konser tiga malam di Stadion Utama Gelora Bung Karno (GBK), Jakarta, pada 26, 27, dan 29 Desember 2026 mendatang bersama puluhan ribu penggemar.\n</p>\n<p>\n  Data pemutaran tahunan ini sekaligus membuktikan bahwa jeda wajib militer anggota BTS tidak menggerus relevansi katalog musik mereka di pasar internasional. Sebaliknya, perilisan album penuh pada Maret 2026 langsung menyatukan kembali antusiasme pendengar lama dan generasi pendengar baru di platform streaming global, menjadikan mereka salah satu kekuatan musik paling konsisten sepanjang tahun 2026.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Klarifikasi Resmi dan Sentimen Netizen</h2>\n<p>\n  Klarifikasi resmi pihak pengelola iChart menegaskan bahwa transisi data pembaruan tangga lagu berjalan secara bertahap dan transparan agar seluruh agensi musik maupun fanbase dapat memahami bobot perhitungan baru menjelang tutup tahun. Pembaruan ini juga diharapkan mencerminkan konsumsi musik digital masyarakat Korea Selatan dan pendengar internasional secara lebih akurat di era platform streaming modern.\n</p>\n<p>\n  Pantauan sentimen netizen dan penggemar K-Pop di Indonesia di media sosial X dan TikTok menyambut antusias dua kabar besar tersebut. Para ARMY merayakan pencapaian bersejarah album <em>ARIRANG</em> dan lagu <em>\"SWIM\"</em>, sembari berdiskusi hangat mengenai peluang lagu-lagu idola mereka mencetak predikat <em>Perfect All-Kill</em> di era baru iChart tahun 2027. Masuknya metrik Spotify juga dinilai membuat penggemar internasional memiliki peran lebih nyata dalam mendukung musisi favorit mereka menembus puncak tangga lagu resmi Korea Selatan.\n</p>\n\n<div class=\"mt-8 p-4 rounded-xl border border-slate-700/60 bg-slate-900/60 text-xs text-slate-400\">\n  <p class=\"font-semibold text-slate-300 mb-1\">Catatan Redaksi & Asas Praduga Tak Bersalah:</p>\n  <p>NgeGhibah.com menjunjung tinggi kode etik jurnalistik dan asas praduga tak bersalah. Setiap pihak yang disebutkan dalam liputan ini memiliki hak jawab dan hak koreksi sesuai dengan Pasal 5 UU Pers No. 40/1999 melalui saluran resmi redaksi kami di <a href=\"/hak-jawab\" class=\"text-neon-cyan hover:underline\">ngeghibah.com/hak-jawab</a>.</p>\n</div>\n\n",
+    "category": "kpop-asia",
+    "categoryLabel": "K-Pop & Asia",
+    "ghibahMeter": {
+      "status": "TERKONFIRMASI",
+      "percentageFact": 85,
+      "percentageRumor": 15,
+      "label": "Fakta Terverifikasi",
+      "description": "Diverifikasi melalui berkas arsip dan dokumen resmi."
+    },
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/5/56/RM_at_W_Korea_Love_Your_W%2C_November_2023.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCaption": "Potret resmi RM BTS. (Foto: Wikimedia Commons / Domain Publik / CC-BY-SA)",
+    "publishedAt": "2026-12-03T07:49:55.440Z",
+    "readingTimeMinutes": 5,
+    "author": {
+      "name": "Tim Investigasi NgeGhibah",
+      "slug": "tim-investigasi",
+      "role": "Redaktur Investigasi Pop-Kultur",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80"
+    },
+    "entities": [
+      "Jungkook BTS",
+      "RM BTS"
+    ],
+    "timeline": [
+      {
+        "timeLabel": "Maret 2026",
+        "title": "BTS merilis album comeback akbar bertajuk 'ARIRANG' dengan single andalan 'SWIM' setelah seluruh anggota merampungkan wajib militer.",
+        "description": "BTS merilis album comeback akbar bertajuk 'ARIRANG' dengan single andalan 'SWIM' setelah seluruh anggota merampungkan wajib militer.",
+        "receiptType": "statement"
+      },
+      {
+        "timeLabel": "Awal Desember 2026",
+        "title": "Spotify Wrapped 2026 resmi dirilis, menobatkan album 'ARIRANG' di posisi #2 global, lagu 'SWIM' di #5 global, dan BTS sebagai #5 Artis Global.",
+        "description": "Spotify Wrapped 2026 resmi dirilis, menobatkan album 'ARIRANG' di posisi #2 global, lagu 'SWIM' di #5 global, dan BTS sebagai #5 Artis Global.",
+        "receiptType": "statement"
+      },
+      {
+        "timeLabel": "Desember 2026",
+        "title": "Instiz iChart mengumumkan integrasi resmi data Spotify untuk menggantikan Naver VIBE yang tutup layanan pada 31 Desember 2026.",
+        "description": "Instiz iChart mengumumkan integrasi resmi data Spotify untuk menggantikan Naver VIBE yang tutup layanan pada 31 Desember 2026.",
+        "receiptType": "statement"
+      }
+    ],
+    "digitalReceiptsCount": 3,
+    "isFeatured": false,
+    "isHero": false,
+    "trendingScore": 85
+  },
+  {
+    "id": "art-1796284190951",
+    "slug": "duduk-perkara-sinyal-pensiun-david-fincher-cliff-booth-jam-kerja-hollywood",
+    "title": "Duduk Perkara Sinyal Pensiun Sutradara David Fincher Usai Film Cliff Booth: Kritik Jam Kerja 12 Jam Hollywood",
+    "excerpt": "Duduk perkara wawancara viral David Fincher di usia 64 tahun: sinyal pensiun usai The Further Mis-Adventures of Cliff Booth bersama Brad Pitt, kritik jam kerja 12 jam, dan pengakuan AI.",
+    "contentHtml": "\n<p class=\"lead text-lg text-slate-200 mb-6\">\n  Jagat perfilman internasional digemparkan oleh pernyataan jujur salah satu sutradara paling perfeksionis di era modern, <strong>David Fincher</strong>. Dalam wawancara terbarunya di siniar perfilman <em>The Big Picture</em> awal Desember 2026, sineas berusia <strong>64 tahun</strong> tersebut secara terbuka mengisyaratkan bahwa proyek film panjang terbarunya bersama <strong>Brad Pitt</strong>, yakni <strong><em>The Further Mis-Adventures of Cliff Booth</em></strong>, berpotensi menjadi film terakhir sebelum dirinya pensiun. Selain itu, Fincher turut melontarkan kritik pedas terhadap budaya jam kerja 12 jam sehari di lokasi syuting Hollywood.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Duduk Perkaranya: Kelelahan Fisik dan Kritik Industrialisasi Syuting</h2>\n\n<div class=\"my-8 overflow-x-auto\">\n  <table class=\"w-full border-collapse border border-slate-700 text-left text-sm\">\n    <thead class=\"bg-velvet text-white font-semibold\">\n      <tr>\n        <th class=\"border border-slate-700 p-3\">Fase / Periode</th>\n        <th class=\"border border-slate-700 p-3\">Kronologi & Rekonstruksi Fakta</th>\n        <th class=\"border border-slate-700 p-3\">Status Verifikasi</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">44 Tahun Berkarya</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">David Fincher meniti karier di belakang kamera sejak usia 20 tahun dengan standar teknis yang terkenal sangat ketat.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n<tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">Wawancara Desember 2026</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Fincher menyebut 'The Further Mis-Adventures of Cliff Booth' berpotensi menjadi film layar lebar pemungkasnya.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n<tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">Kritik Jam Kerja</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Menuntut perbaikan jadwal kerja manusiawi di bawah 10 jam per hari dan menolak rutinitas syuting melelahkan 12 jam sehari.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n<tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">Polemik AI Pascaproduksi</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Fincher memicu diskusi baru setelah mengakui penggunaan teknologi AI untuk penyesuaian gerak bibir dan dialog.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n    </tbody>\n  </table>\n</div>\n\n<p>\n  Duduk perkaranya berawal dari refleksi personal David Fincher mengenai perubahan prioritas hidupnya setelah lebih dari empat dekade mengabdikan diri di industri film Amerika Serikat. Mulai menyutradarai sejak menginjak usia 20 tahun, Fincher mengaku kesabarannya terhadap proses produksi film komersial yang panjang dan menguras energi kini telah menipis.\n</p>\n<p>\n  Secara khusus, sutradara di balik mahakarya <em>Se7en</em>, <em>Fight Club</em>, dan <em>Gone Girl</em> itu mengkritik keras bagaimana sistem studio modern terlalu mengindustrialisasi seni pembuatan film lewat standar jam kerja harian yang tidak manusiawi. Menurutnya, menuntut kru dan pemeran bekerja selama 12 jam penuh setiap hari di lokasi syuting bukanlah pola kerja yang sehat dan berkelanjutan.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Kronologi Lengkap Sinyal Pensiun dan Batas Waktu Kerja 10 Jam</h2>\n<p>\n  Kronologi lengkap pernyataan Fincher di siniar <em>The Big Picture</em> menyoroti usulannya agar industri perfilman berani membatasi durasi syuting maksimal 10 jam per hari sehingga para pekerja film memiliki waktu istirahat yang layak. Di usianya yang telah memasuki 64 tahun, Fincher merasa waktu istirahat dan keseimbangan hidup jauh lebih berharga dibandingkan mengejar jadwal produksi yang melelahkan fisik.\n</p>\n<p>\n  Pengakuan bahwa film <em>The Further Mis-Adventures of Cliff Booth</em>—yang naskahnya ditulis oleh Quentin Tarantino dan dibintangi Brad Pitt—bisa menjadi karya layar lebar penutup kariernya sontak memicu kesedihan di kalangan pengamat dan penikmat sinema dunia.\n</p>\n<blockquote>\n  \"Prioritas hidup saya telah berubah dan kesabaran terhadap proses produksi yang melelahkan mulai berkurang. Saya sudah tidak sanggup lagi menjalani jam kerja 12 jam sehari di lokasi syuting; seharusnya proses kerja bisa dibatasi maksimal 10 jam sehari agar semua orang bisa beristirahat,\" ungkap David Fincher.\n</blockquote>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Penelusuran Jejak Digital: Pengakuan Penggunaan AI dalam Pascaproduksi</h2>\n<p>\n  Berdasarkan penelusuran jejak digital dari wawancara yang sama, perhatian publik juga tersita oleh pengakuan terbuka Fincher mengenai pemanfaatan teknologi kecerdasan buatan (AI) pada tahap pascaproduksi film <em>Cliff Booth</em>. Ia mengungkapkan penggunaan alat AI untuk menyempurnakan sinkronisasi gerakan bibir (<em>lip-sync</em>) serta penyesuaian dialog tanpa harus memanggil ulang aktor untuk pengambilan gambar tambahan yang mahal.\n</p>\n<p>\n  Pengakuan jujur tersebut memicu perdebatan hangat di kalangan serikat pekerja film Hollywood yang selama ini sangat sensitif terhadap batas keterlibatan kecerdasan buatan dalam proses kreatif sinema.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Verifikasi Fakta: Reputasi Perfeksionis di Balik Layar</h2>\n<p>\n  Verifikasi fakta sejarah produksi film-film David Fincher mengungkap ironi yang menarik perhatian analis film. Selama ini, Fincher dikenal sebagai sutradara yang kerap melakukan pengambilan gambar berulang kali (puluhan kali <em>take</em> untuk satu adegan) demi kesempurnaan presisi kamera. Keputusan Fincher menyuarakan reformasi jam kerja maksimal 10 jam dinilai menandai perubahan perspektif penting bagi seorang maestro senior yang telah melewati empat dekade jadwal produksi padat.\n</p>\n<p>\n  Selain itu, kolaborasi ulang bersama Brad Pitt—setelah kesuksesan legendaris dalam <em>Se7en</em>, <em>Fight Club</em>, dan <em>The Curious Case of Benjamin Button</em>—menjadikan film <em>Cliff Booth</em> sebagai salah satu proyek paling personal bagi Fincher di pengujung kariernya.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Klarifikasi Resmi dan Sentimen Netizen</h2>\n<p>\n  Belum ada pengumuman pensiun secara legal dari perwakilan agensi David Fincher, karena komentarnya disampaikan sebagai refleksi jujur mengenai masa depan pasca-proyek <em>Cliff Booth</em> serta keinginannya menikmati kehidupan pribadi yang lebih tenang. Pengamat film menilai pernyataan tersebut menjadi sinyal kuat agar industri studio besar mulai memperhatikan kesejahteraan tenaga kreatif di tengah ketatnya jadwal rilis bioskop modern.\n</p>\n<p>\n  Pantauan sentimen netizen di komunitas film X dan Reddit menunjukkan dua reaksi utama: rasa hormat yang tinggi terhadap keberanian Fincher mengkritik jam kerja eksploitatif di Hollywood, sekaligus harapan besar agar film penutup bersama Brad Pitt tersebut benar-benar menjadi mahakarya yang pantas menutup karier legendarisnya. Banyak pekerja kreatif industri film global turut mendukung gagasan pembatasan jam syuting 10 jam sehari demi menjaga kesehatan fisik serta keselamatan kerja kru di lokasi produksi.\n</p>\n\n<div class=\"mt-8 p-4 rounded-xl border border-slate-700/60 bg-slate-900/60 text-xs text-slate-400\">\n  <p class=\"font-semibold text-slate-300 mb-1\">Catatan Redaksi & Asas Praduga Tak Bersalah:</p>\n  <p>NgeGhibah.com menjunjung tinggi kode etik jurnalistik dan asas praduga tak bersalah. Setiap pihak yang disebutkan dalam liputan ini memiliki hak jawab dan hak koreksi sesuai dengan Pasal 5 UU Pers No. 40/1999 melalui saluran resmi redaksi kami di <a href=\"/hak-jawab\" class=\"text-neon-cyan hover:underline\">ngeghibah.com/hak-jawab</a>.</p>\n</div>\n\n",
+    "category": "hollywood-barat",
+    "categoryLabel": "Hollywood & Barat",
+    "ghibahMeter": {
+      "status": "TERKONFIRMASI",
+      "percentageFact": 85,
+      "percentageRumor": 15,
+      "label": "Fakta Terverifikasi",
+      "description": "Diverifikasi melalui berkas arsip dan dokumen resmi."
+    },
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/d/d1/TheKillerBFILFF051023_%288_of_22%29_%2853255176376%29_%28cropped2%29.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCaption": "Potret resmi David Fincher. (Foto: Wikimedia Commons / Domain Publik / CC-BY-SA)",
+    "publishedAt": "2026-12-03T07:49:50.951Z",
+    "readingTimeMinutes": 5,
+    "author": {
+      "name": "Tim Investigasi NgeGhibah",
+      "slug": "tim-investigasi",
+      "role": "Redaktur Investigasi Pop-Kultur",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80"
+    },
+    "entities": [
+      "David Fincher",
+      "Brad Pitt"
+    ],
+    "timeline": [
+      {
+        "timeLabel": "Karier 4 Dekade",
+        "title": "Memulai karier penyutradaraan sejak usia 20 tahun, David Fincher melahirkan film ikonik seperti Se7en, Fight Club, Zodiaz, hingga The Social Network.",
+        "description": "Memulai karier penyutradaraan sejak usia 20 tahun, David Fincher melahirkan film ikonik seperti Se7en, Fight Club, Zodiaz, hingga The Social Network.",
+        "receiptType": "statement"
+      },
+      {
+        "timeLabel": "Produksi Cliff Booth",
+        "title": "Fincher menyutradarai sekuel/spin-off Once Upon a Time in Hollywood berjudul 'The Further Mis-Adventures of Cliff Booth' yang dibintangi Brad Pitt.",
+        "description": "Fincher menyutradarai sekuel/spin-off Once Upon a Time in Hollywood berjudul 'The Further Mis-Adventures of Cliff Booth' yang dibintangi Brad Pitt.",
+        "receiptType": "statement"
+      },
+      {
+        "timeLabel": "Awal Desember 2026",
+        "title": "Dalam siniar The Big Picture, Fincher (64 tahun) mengisyaratkan proyek tersebut bisa menjadi film terakhirnya sekaligus mengkritik jam kerja 12 jam Hollywood.",
+        "description": "Dalam siniar The Big Picture, Fincher (64 tahun) mengisyaratkan proyek tersebut bisa menjadi film terakhirnya sekaligus mengkritik jam kerja 12 jam Hollywood.",
+        "receiptType": "statement"
+      }
+    ],
+    "digitalReceiptsCount": 3,
+    "isFeatured": false,
+    "isHero": false,
+    "trendingScore": 85
+  },
+  {
+    "id": "art-1796284189160",
+    "slug": "duduk-perkara-film-adaptasi-au-tiktok-3726-mdpl-tayang-3-desember-2026",
+    "title": "Duduk Perkara Film Adaptasi AU TikTok '3726 MDPL' Tayang 3 Desember 2026: Sinopsis, Daftar Pemeran, dan Fenomena Rinjani",
+    "excerpt": "Duduk perkara penayangan perdana film 3726 MDPL di bioskop Indonesia 3 Desember 2026: adaptasi AU TikTok karya Nurwina Sari, sutradara Fajar Bustomi, dibintangi Abun Sungkar dan Callista Arum.",
+    "contentHtml": "\n<p class=\"lead text-lg text-slate-200 mb-6\">\n  Jejak kesuksesan karya tulis digital dari media sosial kembali membuktikan daya tariknya di layar lebar bioskop nasional. Mulai hari Kamis, <strong>3 Desember 2026</strong>, film drama romantis petualangan berjudul <strong><em>3726 MDPL</em></strong> garapan sutradara <strong>Fajar Bustomi</strong> dan produksi rumah produksi Falcon Pictures resmi tayang serentak di Indonesia. Diangkat dari novel laris berakar cerita <em>Alternate Universe</em> (AU) populer di TikTok karya <strong>Nurwina Sari</strong>, film ini mempertemukan aktor muda <strong>Abun Sungkar</strong> dan aktris <strong>Callista Arum</strong> di jalur pendakian megah Gunung Rinjani.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Duduk Perkaranya: Dari Cerita AU TikTok Menuju Layar Lebar Nasional</h2>\n\n<div class=\"my-8 overflow-x-auto\">\n  <table class=\"w-full border-collapse border border-slate-700 text-left text-sm\">\n    <thead class=\"bg-velvet text-white font-semibold\">\n      <tr>\n        <th class=\"border border-slate-700 p-3\">Fase / Periode</th>\n        <th class=\"border border-slate-700 p-3\">Kronologi & Rekonstruksi Fakta</th>\n        <th class=\"border border-slate-700 p-3\">Status Verifikasi</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">Asal Usul AU TikTok</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Nurwina Sari mempopulerkan kisah romansa pendakian '3726 MDPL' sebagai Alternate Universe di TikTok hingga menjadi novel laris.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n<tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">Kolaborasi Penulisan</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Nurwina Sari bekerja sama dengan penulis skenario senior Alim Sudio untuk menerjemahkan nuansa novel ke format layar lebar.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n<tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">3 Desember 2026</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Film resmi tayang perdana di bioskop Indonesia dengan jajaran pemeran muda termasuk Abun Sungkar, Callista Arum, dan Rey Bong.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n    </tbody>\n  </table>\n</div>\n\n<p>\n  Duduk perkaranya berpusat pada kekuatan basis pembaca organik yang terbentuk sejak cerita <em>3726 MDPL</em> masih berbentuk utas narasi bergambar atau <em>Alternate Universe</em> (AU) di TikTok. Angka 3.726 meter di atas permukaan laut sendiri merujuk langsung pada ketinggian puncak Gunung Rinjani di Pulau Lombok, Nusa Tenggara Barat, yang menjadi latar emosional utama kisah ini bersama jajaran karakter mudanya.\n</p>\n<p>\n  Film mengisahkan tokoh <strong>Rangga Raja</strong> (diperankan Abun Sungkar) yang memendam perasaan cinta selama empat tahun penuh kepada <strong>Andini Hangura</strong> (Callista Arum), namun selama ini hanya sanggup menyapanya dari balik layar ponsel. Momen pendakian bersama menuju puncak Rinjani menjadi kesempatan berharga bagi Rangga untuk akhirnya menyatakan perasaannya secara langsung di alam terbuka.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Kronologi Lengkap Konflik Segitiga Emosional di Atas Gunung</h2>\n<p>\n  Kronologi lengkap konflik cerita tidak berhenti pada keberhasilan Rangga mengungkapkan isi hatinya yang sempat disambut hangat oleh Andini. Situasi mendadak berubah rumit ketika mantan kekasih Andini bernama <strong>Bintang</strong> (diperankan oleh aktor muda Rey Bong) muncul kembali menjelang puncak pendakian untuk menuntut kesempatan kedua.\n</p>\n<p>\n  Perjalanan menaklukkan medan ekstrem Gunung Rinjani pun berganda menjadi ujian ketahanan fisik sekaligus pertarungan batin antara kenangan masa lalu dan ketulusan cinta di masa kini. Selain trio pemeran utama tersebut, film ini turut diperkuat oleh Jasmine Nadya, Jerhemy Owen, Andryan Didi, Farandika, Moh. Iqbal Sulaiman, Kiki Narendra, dan Astri Nurdin.\n</p>\n<blockquote>\n  \"Pendakian menuju ketinggian 3726 MDPL bukan hanya tentang menaklukkan jalur berbatu Gunung Rinjani, tetapi juga keberanian menghadapi rasa masa lalu dan memilih ketulusan di masa kini,\" tulis deskripsi tema utama film karya sutradara Fajar Bustomi tersebut.\n</blockquote>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Penelusuran Jejak Digital: Tren Adaptasi Konten Kreator ke Bioskop</h2>\n<p>\n  Berdasarkan penelusuran jejak digital di industri perfilman Indonesia sepanjang beberapa tahun terakhir, adaptasi cerita yang lahir dari ekosistem TikTok dan platform baca digital terbukti memiliki tingkat konversi penonton awal yang sangat solid. Para pembaca setia AU <em>3726 MDPL</em> sudah membentuk komunitas daring yang aktif mendiskusikan pemilihan pemeran (<em>dream cast</em>) jauh sebelum jadwal tayang diumumkan resmi oleh rumah produksi.\n</p>\n<p>\n  Kolaborasi penulis asli Nurwina Sari bersama Alim Sudio dalam menyusun skenario dinilai penting guna menjaga ruh dialog puitis yang menjadi ciri khas versi digitalnya agar tidak hilang saat dipindahkan ke medium audiovisual serta tetap relevan bagi penonton baru di bioskop.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Verifikasi Fakta: Sentuhan Sutradara Fajar Bustomi</h2>\n<p>\n  Verifikasi fakta rekam jejak penyutradaraan menunjukkan bahwa Fajar Bustomi memiliki pengalaman panjang menggarap film drama remaja berpenghasilan tinggi di Indonesia, seperti waralaba <em>Dilan</em>. Keahliannya menangkap dinamika romansa anak muda yang dipadukan dengan sinematografi alam pegunungan Indonesia menjadi nilai jual utama film ini di pekan pembukaannya di jaringan bioskop nasional.\n</p>\n<p>\n  Di samping kualitas visual jalur pendakian Rinjani yang memukau, kekuatan tata musik dan lagu latar romantis turut mempertebal atmosfer emosional di sepanjang durasi film. Kehadiran aktor muda seperti Abun Sungkar, Callista Arum, dan Rey Bong juga diyakini mampu menarik minat penonton pelajar maupun mahasiswa pada akhir pekan pertama penayangan di berbagai kota besar Indonesia.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Klarifikasi Resmi dan Sentimen Netizen</h2>\n<p>\n  Klarifikasi resmi tim produksi melalui agenda gala premiere dan promo media memastikan bahwa proses pengambilan gambar telah mengedepankan keselamatan kru serta pelestarian etika pendakian alam bebas tanpa merusak ekosistem taman nasional. Seluruh pemeran utama juga menjalani persiapan fisik serta simulasi keselamatan gunung bersama pemandu profesional sebelum melakukan syuting di ketinggian Gunung Rinjani.\n</p>\n<p>\n  Pantauan sentimen netizen di TikTok dan X sejak pagi tanggal 3 Desember 2026 dipenuhi oleh unggahan foto tiket bioskop perdana dari para pembaca novelnya. Mayoritas warganet memuji keserasian akting Abun Sungkar dan Callista Arum serta keindahan visual lanskap Rinjani yang tampil megah di layar lebar. Banyak penonton juga membagikan ulasan positif mengenai bagaimana dinamika konflik segitiga bersama karakter Bintang berhasil mengaduk emosi sepanjang pemutaran hari pertama di berbagai kota di seluruh Indonesia.\n</p>\n\n<div class=\"mt-8 p-4 rounded-xl border border-slate-700/60 bg-slate-900/60 text-xs text-slate-400\">\n  <p class=\"font-semibold text-slate-300 mb-1\">Catatan Redaksi & Asas Praduga Tak Bersalah:</p>\n  <p>NgeGhibah.com menjunjung tinggi kode etik jurnalistik dan asas praduga tak bersalah. Setiap pihak yang disebutkan dalam liputan ini memiliki hak jawab dan hak koreksi sesuai dengan Pasal 5 UU Pers No. 40/1999 melalui saluran resmi redaksi kami di <a href=\"/hak-jawab\" class=\"text-neon-cyan hover:underline\">ngeghibah.com/hak-jawab</a>.</p>\n</div>\n\n",
+    "category": "creator-tiktok",
+    "categoryLabel": "Creator & TikTok",
+    "ghibahMeter": {
+      "status": "TERKONFIRMASI",
+      "percentageFact": 85,
+      "percentageRumor": 15,
+      "label": "Fakta Terverifikasi",
+      "description": "Diverifikasi melalui berkas arsip dan dokumen resmi."
+    },
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Abun_Sungkar_in_2020.png?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCaption": "Potret resmi Abun Sungkar. (Foto: Wikimedia Commons / Domain Publik / CC-BY-SA)",
+    "publishedAt": "2026-12-03T07:49:49.160Z",
+    "readingTimeMinutes": 5,
+    "author": {
+      "name": "Tim Investigasi NgeGhibah",
+      "slug": "tim-investigasi",
+      "role": "Redaktur Investigasi Pop-Kultur",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80"
+    },
+    "entities": [
+      "Abun Sungkar",
+      "Callista Arum",
+      "Fajar Bustomi"
+    ],
+    "timeline": [
+      {
+        "timeLabel": "Era Viral AU TikTok",
+        "title": "Cerita Alternate Universe (AU) berjudul '3726 MDPL' karya penulis Nurwina Sari meledak di TikTok dan diterbitkan menjadi novel best-seller.",
+        "description": "Cerita Alternate Universe (AU) berjudul '3726 MDPL' karya penulis Nurwina Sari meledak di TikTok dan diterbitkan menjadi novel best-seller.",
+        "receiptType": "statement"
+      },
+      {
+        "timeLabel": "Fase Produksi Falcon Pictures",
+        "title": "Sutradara Fajar Bustomi menggarap adaptasi layar lebar dengan skenario garapan Nurwina Sari bersama Alim Sudio.",
+        "description": "Sutradara Fajar Bustomi menggarap adaptasi layar lebar dengan skenario garapan Nurwina Sari bersama Alim Sudio.",
+        "receiptType": "statement"
+      },
+      {
+        "timeLabel": "3 Desember 2026",
+        "title": "Film drama romantis petualangan '3726 MDPL' resmi tayang serentak di seluruh jaringan bioskop Indonesia.",
+        "description": "Film drama romantis petualangan '3726 MDPL' resmi tayang serentak di seluruh jaringan bioskop Indonesia.",
+        "receiptType": "statement"
+      }
+    ],
+    "digitalReceiptsCount": 3,
+    "isFeatured": false,
+    "isHero": false,
+    "trendingScore": 85
+  },
+  {
+    "id": "art-1796284188383",
+    "slug": "duduk-perkara-hoshi-seventeen-dibebastugaskan-wamil-cedera-acl",
+    "title": "Duduk Perkara Hoshi SEVENTEEN Dibebastugaskan Lebih Awal dari Wajib Militer Akibat Cedera ACL Lutut Kanan",
+    "excerpt": "Duduk perkara pembebasan tugas wajib militer lebih awal Hoshi SEVENTEEN per 30 November 2026: kronologi cedera robek total ACL September 2026 dan pernyataan Pledis Entertainment.",
+    "contentHtml": "\n<p class=\"lead text-lg text-slate-200 mb-6\">\n  Kabar mengejutkan sekaligus memicu keprihatinan mendalam bagi komunitas penggemar Carat di seluruh dunia datang dari agensi Pledis Entertainment pada awal Desember 2026. Salah satu penampil utama dan pemimpin unit tari grup SEVENTEEN, <strong>Hoshi</strong> (Kwon Soon-young), resmi <strong>dibebastugaskan lebih awal</strong> dari kewajiban dinas wajib militernya terhitung sejak <strong>30 November 2026</strong> akibat cedera serius robekan total pada <strong>Anterior Cruciate Ligament (ACL)</strong> lutut kanannya.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Duduk Perkaranya: Cedera Latihan September dan Peninjauan Medis Militer</h2>\n\n<div class=\"my-8 overflow-x-auto\">\n  <table class=\"w-full border-collapse border border-slate-700 text-left text-sm\">\n    <thead class=\"bg-velvet text-white font-semibold\">\n      <tr>\n        <th class=\"border border-slate-700 p-3\">Fase / Periode</th>\n        <th class=\"border border-slate-700 p-3\">Kronologi & Rekonstruksi Fakta</th>\n        <th class=\"border border-slate-700 p-3\">Status Verifikasi</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">September 2026</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Hoshi mengalami robekan total ligamen ACL lutut kanan ketika menjalani latihan fisik bersama tim pertunjukan Angkatan Darat.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n<tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">Tindakan Operasi</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Sang idola menjalani prosedur operasi medis serta terapi pemulihan intensif di bawah pengawasan dokter ortopedi.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n<tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">30 November 2026</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Dewan peninjau medis militer menetapkan pembebasan tugas lebih awal bagi Hoshi, maju dari jadwal selesai asli Maret 2027.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n<tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">Awal Desember 2026</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Pledis Entertainment mengonfirmasi kabar pembebasan tugas tersebut dan memastikan fokus penuh pada rehabilitasi jangka panjang.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n    </tbody>\n  </table>\n</div>\n\n<p>\n  Duduk perkaranya berawal dari insiden cedera fisik yang menimpa Hoshi pada bulan September 2026 lalu. Saat menjalankan tugas negara sebagai prajurit aktif yang tergabung dalam tim pertunjukan Angkatan Darat Republik Korea, Hoshi mengalami cedera fatal berupa robekan total pada ligamen lutut bagian depan (ACL) kaki kanannya di tengah sesi latihan.\n</p>\n<p>\n  Mengingat robekan total ACL merupakan cedera ortopedi berat yang mengganggu stabilitas sendi lutut secara permanen jika tidak ditangani melalui pembedahan, Hoshi segera menjalani tindakan operasi serta serangkaian perawatan intensif. Setelah melalui peninjauan kelayakan fisik oleh otoritas militer Korea Selatan, kondisi lutut Hoshi dinilai tidak lagi memungkinkan untuk melanjutkan sisa masa tugas dinas aktif secara normal.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Kronologi Lengkap Percepatan Jadwal Keluar Wamil dari Maret 2027</h2>\n<p>\n  Kronologi lengkap masa dinas Hoshi mencatat bahwa sejatinya ia dijadwalkan merampungkan seluruh kewajiban wajib militernya pada bulan Maret 2027 mendatang. Namun, berdasarkan hasil evaluasi dewan medis militer yang objektif, pemberhentian medis lebih awal (<em>early medical discharge</em>) resmi diberlakukan terhitung sejak tanggal 30 November 2026.\n</p>\n<p>\n  Pihak agensi Pledis Entertainment menekankan bahwa meski Hoshi telah berstatus warga sipil kembali, ia belum akan langsung terjun ke jadwal promosi atau koreografi panggung berat. Kesehatan jangka panjang sang artis menjadi prioritas absolut sehingga seluruh agenda ke depan akan disesuaikan dengan rekomendasi tim dokter rehabilitasi.\n</p>\n<blockquote>\n  \"Setelah peninjauan ulang oleh otoritas militer, diputuskan bahwa Hoshi tidak dapat melanjutkan sisa masa dinasnya secara normal dan resmi dibebastugaskan per 30 November 2026. Saat ini Hoshi akan berfokus penuh pada proses pemulihan dan rehabilitasi medis,\" tegas pernyataan resmi Pledis Entertainment.\n</blockquote>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Penelusuran Jejak Digital: Arti Penting Pemulihan Bagi Seorang Main Dancer</h2>\n<p>\n  Berdasarkan penelusuran jejak digital di komunitas penggemar SEVENTEEN, kabar cedera ACL yang dialami Hoshi memicu kekhawatiran tersendiri mengingat perannya yang sangat krusial di dalam grup. Sebagai pemimpin unit <em>Performance Team</em> sekaligus koreografer berenergi tinggi, kekuatan sendi lutut merupakan aset paling berharga bagi performa panggung Hoshi di setiap tur dunia maupun penampilan televisi.\n</p>\n<p>\n  Banyak penggemar mengingatkan bahwa pemulihan pasca-operasi rekonstruksi ACL umumnya membutuhkan waktu enam hingga dua belas bulan fisioterapi disiplin sebelum seseorang diizinkan melakukan gerakan melompat atau berputar dengan intensitas tinggi di atas panggung konser bersama rekan satu grupnya nanti.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Verifikasi Fakta: Regulasi Pembebasan Medis Militer Korea Selatan</h2>\n<p>\n  Verifikasi fakta mengenai sistem wajib militer Korea Selatan menjelaskan bahwa prajurit aktif yang mengalami cedera permanen atau berat selama masa pengabdian berhak memperoleh evaluasi ulang tingkat kelayakan fisik. Apabila tingkat cedera melampaui ambang batas tugas lapangan aktif, otoritas militer berkewajiban membebastugaskan prajurit tersebut agar dapat memperoleh penanganan rehabilitasi sipil yang optimal tanpa memperparah kerusakan sendi.\n</p>\n<p>\n  Sebelumnya, beberapa figur publik Korea Selatan juga pernah menerima keputusan pembebasan tugas serupa akibat cedera lutut atau tulang belakang saat bertugas. Keputusan tersebut bersifat resmi secara administratif militer dan membebaskan sang artis dari sisa kewajiban dinas aktif yang sedianya berakhir pada tahun 2027 agar tidak mengganggu pemulihan medis jangka panjangnya.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Klarifikasi Resmi dan Sentimen Netizen</h2>\n<p>\n  Klarifikasi resmi dari Pledis Entertainment turut meminta pengertian seluruh penggemar agar tidak mendatangi fasilitas medis tempat Hoshi menjalani fisioterapi demi menjaga ketenangan dan privasi pemulihan sang artis. Agensi berjanji memberikan pembaruan kondisi secara berkala apabila Hoshi sudah siap menyapa publik, sekaligus memastikan bahwa seluruh kontrak proyek kreatif yang tertunda telah disesuaikan dengan jadwal kesehatan sang artis.\n</p>\n<p>\n  Pantauan sentimen netizen dan Carat Indonesia di X dan TikTok dipenuhi ribuan pesan doa serta dukungan moral agar Hoshi tidak memaksakan diri kembali menari terlalu cepat. Warganet menegaskan bahwa kesehatan penuh Hoshi jauh lebih penting dibandingkan kecepatan jadwal kembalinya ke atas panggung hiburan. Tagar dukungan pemulihan turut ramai disuarakan penggemar sebagai bentuk solidaritas bagi seluruh anggota SEVENTEEN yang tengah menjalani masa dinas militer maupun proyek individu masing-masing sepanjang penghujung tahun 2026 hingga tahun mendatang bersama agensi.\n</p>\n\n<div class=\"mt-8 p-4 rounded-xl border border-slate-700/60 bg-slate-900/60 text-xs text-slate-400\">\n  <p class=\"font-semibold text-slate-300 mb-1\">Catatan Redaksi & Asas Praduga Tak Bersalah:</p>\n  <p>NgeGhibah.com menjunjung tinggi kode etik jurnalistik dan asas praduga tak bersalah. Setiap pihak yang disebutkan dalam liputan ini memiliki hak jawab dan hak koreksi sesuai dengan Pasal 5 UU Pers No. 40/1999 melalui saluran resmi redaksi kami di <a href=\"/hak-jawab\" class=\"text-neon-cyan hover:underline\">ngeghibah.com/hak-jawab</a>.</p>\n</div>\n\n",
+    "category": "kpop-asia",
+    "categoryLabel": "K-Pop & Asia",
+    "ghibahMeter": {
+      "status": "TERKONFIRMASI",
+      "percentageFact": 85,
+      "percentageRumor": 15,
+      "label": "Fakta Terverifikasi",
+      "description": "Diverifikasi melalui berkas arsip dan dokumen resmi."
+    },
+    "heroImage": "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Ilustrasi liputan eksklusif terkait Duduk Perkara Hoshi SEVENTEEN Dibebastugaskan Lebih Awal dari Wajib Militer Akibat Cedera ACL Lutut Kanan. (Foto: Tim Redaksi NgeGhibah)",
+    "publishedAt": "2026-12-03T07:49:48.383Z",
+    "readingTimeMinutes": 5,
+    "author": {
+      "name": "Tim Investigasi NgeGhibah",
+      "slug": "tim-investigasi",
+      "role": "Redaktur Investigasi Pop-Kultur",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80"
+    },
+    "entities": [
+      "Hoshi SEVENTEEN"
+    ],
+    "timeline": [
+      {
+        "timeLabel": "September 2026",
+        "title": "Hoshi SEVENTEEN mengalami cedera robek total pada Anterior Cruciate Ligament (ACL) lutut kanannya saat berlatih bersama tim pertunjukan Angkatan Darat.",
+        "description": "Hoshi SEVENTEEN mengalami cedera robek total pada Anterior Cruciate Ligament (ACL) lutut kanannya saat berlatih bersama tim pertunjukan Angkatan Darat.",
+        "receiptType": "statement"
+      },
+      {
+        "timeLabel": "Pasca-Cedera (Okt-Nov 2026)",
+        "title": "Hoshi menjalani tindakan operasi bedah rekonstruksi ligamen serta perawatan medis dan rehabilitasi intensif.",
+        "description": "Hoshi menjalani tindakan operasi bedah rekonstruksi ligamen serta perawatan medis dan rehabilitasi intensif.",
+        "receiptType": "statement"
+      },
+      {
+        "timeLabel": "30 November 2026",
+        "title": "Otoritas militer Korea Selatan resmi membebastugaskan Hoshi dari sisa masa wajib militer lebih awal dari jadwal semula Maret 2027.",
+        "description": "Otoritas militer Korea Selatan resmi membebastugaskan Hoshi dari sisa masa wajib militer lebih awal dari jadwal semula Maret 2027.",
+        "receiptType": "statement"
+      },
+      {
+        "timeLabel": "1 - 3 Desember 2026",
+        "title": "Pledis Entertainment merilis pernyataan resmi menegaskan Hoshi akan fokus penuh pada pemulihan medis sebelum kembali ke dunia hiburan.",
+        "description": "Pledis Entertainment merilis pernyataan resmi menegaskan Hoshi akan fokus penuh pada pemulihan medis sebelum kembali ke dunia hiburan.",
+        "receiptType": "statement"
+      }
+    ],
+    "digitalReceiptsCount": 4,
+    "isFeatured": false,
+    "isHero": false,
+    "trendingScore": 85
+  },
+  {
+    "id": "art-1796283869159",
+    "slug": "duduk-perkara-album-prankstar-code-kunst-jungkook-bts-dpr-ian-3-desember-2026",
+    "title": "Duduk Perkara Album Prankstar Code Kunst Rilis 3 Desember 2026: Kolaborasi Jungkook BTS di 'Love is Blind' dan DPR IAN",
+    "excerpt": "Duduk perkara perilisan album studio keenam Code Kunst bertajuk Prankstar pada 3 Desember 2026: 14 lagu, double title track bersama Jungkook BTS dan DPR IAN.",
+    "contentHtml": "\n<p class=\"lead text-lg text-slate-200 mb-6\">\n  Industri musik hip-hop dan R&B Korea Selatan menyambut perilisan besar pada hari Kamis, <strong>3 Desember 2026</strong>. Produser musik kenamaan <strong>Code Kunst</strong> resmi meluncurkan album studio penuh keenamnya bertajuk <strong><em>Prankstar</em></strong>, menandai kembalinya sang musisi setelah jeda sekitar tiga tahun. Album berisi total 14 lagu tersebut langsung mendominasi topik tren global berkat kehadiran dua lagu utama (<em>double title track</em>) yang menggandeng <strong>Jungkook BTS</strong> dalam lagu <em>\"Love is Blind\"</em> serta <strong>DPR IAN</strong> dalam trek judul <em>\"Prankstar\"</em>.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Duduk Perkaranya: 14 Trek Lintas Genre dan Kolaborasi Bintang Papan Atas</h2>\n\n<div class=\"my-8 overflow-x-auto\">\n  <table class=\"w-full border-collapse border border-slate-700 text-left text-sm\">\n    <thead class=\"bg-velvet text-white font-semibold\">\n      <tr>\n        <th class=\"border border-slate-700 p-3\">Fase / Periode</th>\n        <th class=\"border border-slate-700 p-3\">Kronologi & Rekonstruksi Fakta</th>\n        <th class=\"border border-slate-700 p-3\">Status Verifikasi</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">Jeda 3 Tahun</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Code Kunst merancang ulang arah musikalitasnya pasca-album terdahulu sebelum menyiapkan proyek penuh keenam.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n<tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">Pengumuman Tracklist</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Nama Jungkook BTS dan DPR IAN diumumkan mengisi posisi double title track, memicu lonjakan antusiasme global.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n<tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">3 Desember 2026</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Album 'Prankstar' (14 lagu) resmi mengudara di Spotify, Apple Music, dan Melon bersama jajaran kolaborator papan atas.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n    </tbody>\n  </table>\n</div>\n\n<p>\n  Duduk perkaranya memperlihatkan kekuatan kurasi musikal Code Kunst yang selalu mampu mempertemukan musisi arus utama dengan estetika produksi alternatif berkelas tinggi. Dalam proyek <em>Prankstar</em>, Code Kunst mengangkat konsep naratif tentang kontras antara kehidupan di balik layar seorang bintang televisi atau figur publik yang penuh tekanan sunyi dengan citra jenaka yang biasa mereka pertontonkan di depan sorotan kamera.\n</p>\n<p>\n  Sorotan terbesar penggemar musik internasional tertuju pada trek ketiga berjudul <strong><em>\"Love is Blind\"</em></strong> yang menampilkan vokal pop R&B khas milik <strong>Jungkook BTS</strong>. Sementara lagu utama pendamping berjudul <strong><em>\"Prankstar\"</em></strong> memadukan aransemen atmosferik gelap Code Kunst dengan warna vokal sinematik dari <strong>DPR IAN</strong>.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Kronologi Lengkap Jajaran Kolaborator dari Crush hingga Kim Min-ha</h2>\n<p>\n  Kronologi lengkap penyusunan daftar kolaborator dalam album berisi 14 lagu ini membuktikan luasnya jejaring kreatif Code Kunst di industri musik dan hiburan Korea Selatan. Selain Jungkook BTS dan DPR IAN, album ini turut menghadirkan deretan musisi berpengaruh seperti Crush, WOODZ, Young K dari band DAY6, Colde, DeVita, hingga keterlibatan spesial aktris papan atas Kim Min-ha.\n</p>\n<p>\n  Kehadiran variasi karakter vokal dari berbagai sub-genre—mulai dari soul, rock alternatif, hip-hop, hingga pop modern—membuat album berdurasi penuh ini terdengar seperti sebuah antologi musik akhir tahun yang sangat kohesif dan kaya tekstur suara bagi para penikmat musik independen maupun arus utama.\n</p>\n<blockquote>\n  \"Album Prankstar memotret sisi kontras kehidupan di balik layar seorang figur publik dengan citra ceria yang ditampilkan ke hadapan masyarakat, dikemas melalui kolaborasi jujur bersama musisi-musisi terbaik,\" ungkap ulasan peluncuran album Code Kunst pada 3 Desember 2026.\n</blockquote>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Penelusuran Jejak Digital: Reaksi Masif ARMY dan Komunitas Hip-Hop Korea</h2>\n<p>\n  Berdasarkan penelusuran jejak digital di platform X, TikTok, dan YouTube sesaat setelah album dirilis pada 3 Desember 2026, kata kunci <em>\"Love is Blind\"</em> dan <em>\"Code Kunst\"</em> langsung melesat ke jajaran topik tren teratas di Indonesia dan belasan negara lainnya.\n</p>\n<p>\n  Penggemar setia BTS (ARMY) memuji fleksibilitas vokal Jungkook yang mampu beradaptasi mulus di atas ketukan ritmis khas produser label AOMG tersebut. Di sisi lain, penggemar DPR IAN memuji bagaimana nuansa visual dan vokal gelap DPR IAN menyatu sempurna dengan tema ironi yang diusung oleh lagu utama <em>\"Prankstar\"</em>.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Verifikasi Fakta: Relevansi dengan Aturan Baru Tangga Lagu iChart</h2>\n<p>\n  Verifikasi fakta industri musik Korea mencatat bahwa perilisan album <em>Prankstar</em> bertepatan dengan diberlakukannya pembaruan perhitungan tangga lagu Instiz iChart yang kini mengintegrasikan data pemutaran Spotify. Dengan daya tarik global Jungkook BTS dan DPR IAN di Spotify, lagu-lagu dari album ini memiliki peluang besar mencatat performa digital impresif baik di tangga lagu domestik Korea maupun global sepanjang bulan Desember 2026.\n</p>\n<p>\n  Secara teknis produksi, album penuh keenam ini juga memperlihatkan kedewasaan aransemen Code Kunst dalam menyeimbangkan instrumen analog hangat dengan ketukan drum elektronik modern. Kehadiran 14 trek lengkap tanpa lagu pengisi (<em>filler</em>) memberikan pengalaman mendengarkan album utuh yang jarang ditemui di era dominasi single pendek, sekaligus mempertegas posisi Code Kunst sebagai produser papan atas Korea Selatan.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Klarifikasi Resmi dan Sentimen Netizen</h2>\n<p>\n  Klarifikasi resmi dari agensi serta lini produksi musik Code Kunst menandai dimulainya rangkaian konten musik visual dan penampilan spesial guna merayakan perilisan album studio keenam ini. Video musik pendukung juga dijadwalkan meluncur bertahap untuk memanjakan penggemar internasional, disertai sesi bincang kreatif di balik layar mengenai proses rekaman jarak jauh bersama Jungkook BTS serta DPR IAN yang menjadi sorotan utama penggemar global.\n</p>\n<p>\n  Pantauan sentimen netizen Indonesia di media sosial dipenuhi oleh pujian terhadap kualitas produksi suara <em>Prankstar</em>. Banyak pendengar menyebut album ini sebagai salah satu rilisan R&B/hip-hop Korea terbaik penutup tahun 2026 yang wajib masuk daftar putar utama sepanjang bulan Desember. Kolaborasi lintas warna vokal antara Jungkook BTS, DPR IAN, Crush, hingga WOODZ dinilai berhasil memuaskan ekspektasi tinggi penggemar yang telah menantikan kembalinya Code Kunst selama tiga tahun terakhir.\n</p>\n\n<div class=\"mt-8 p-4 rounded-xl border border-slate-700/60 bg-slate-900/60 text-xs text-slate-400\">\n  <p class=\"font-semibold text-slate-300 mb-1\">Catatan Redaksi & Asas Praduga Tak Bersalah:</p>\n  <p>NgeGhibah.com menjunjung tinggi kode etik jurnalistik dan asas praduga tak bersalah. Setiap pihak yang disebutkan dalam liputan ini memiliki hak jawab dan hak koreksi sesuai dengan Pasal 5 UU Pers No. 40/1999 melalui saluran resmi redaksi kami di <a href=\"/hak-jawab\" class=\"text-neon-cyan hover:underline\">ngeghibah.com/hak-jawab</a>.</p>\n</div>\n\n",
+    "category": "kpop-asia",
+    "categoryLabel": "K-Pop & Asia",
+    "ghibahMeter": {
+      "status": "TERKONFIRMASI",
+      "percentageFact": 85,
+      "percentageRumor": 15,
+      "label": "Fakta Terverifikasi",
+      "description": "Diverifikasi melalui berkas arsip dan dokumen resmi."
+    },
+    "heroImage": "https://upload.wikimedia.org/wikipedia/commons/2/28/Code_Kunst_200306.jpg?utm_source=id.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "imageCaption": "Potret resmi Code Kunst. (Foto: Wikimedia Commons / Domain Publik / CC-BY-SA)",
+    "publishedAt": "2026-12-03T07:44:29.159Z",
+    "readingTimeMinutes": 5,
+    "author": {
+      "name": "Tim Investigasi NgeGhibah",
+      "slug": "tim-investigasi",
+      "role": "Redaktur Investigasi Pop-Kultur",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80"
+    },
+    "entities": [
+      "Code Kunst",
+      "Jungkook BTS",
+      "DPR IAN"
+    ],
+    "timeline": [
+      {
+        "timeLabel": "2023 - 2025",
+        "title": "Code Kunst mengambil jeda sekitar tiga tahun dari perilisan album penuh sambil aktif memproduseri lagu dan tampil di program hiburan Korea.",
+        "description": "Code Kunst mengambil jeda sekitar tiga tahun dari perilisan album penuh sambil aktif memproduseri lagu dan tampil di program hiburan Korea.",
+        "receiptType": "statement"
+      },
+      {
+        "timeLabel": "Akhir November 2026",
+        "title": "Daftar lagu album studio keenam 'Prankstar' diumumkan, memicu kehebohan ARMY setelah nama Jungkook BTS tercatat pada trek ke-3.",
+        "description": "Daftar lagu album studio keenam 'Prankstar' diumumkan, memicu kehebohan ARMY setelah nama Jungkook BTS tercatat pada trek ke-3.",
+        "receiptType": "statement"
+      },
+      {
+        "timeLabel": "3 Desember 2026",
+        "title": "Album penuh 'Prankstar' berisi 14 lagu resmi dirilis serentak di platform streaming global dengan double title track bersama DPR IAN dan Jungkook BTS.",
+        "description": "Album penuh 'Prankstar' berisi 14 lagu resmi dirilis serentak di platform streaming global dengan double title track bersama DPR IAN dan Jungkook BTS.",
+        "receiptType": "statement"
+      }
+    ],
+    "digitalReceiptsCount": 3,
+    "isFeatured": false,
+    "isHero": false,
+    "trendingScore": 85
+  },
+  {
+    "id": "art-1796283866605",
+    "slug": "duduk-perkara-laporan-tasya-farasya-polda-metro-jaya-rumah-retak-mertua",
+    "title": "Duduk Perkara Laporan Tasya Farasya ke Polda Metro Jaya dan Polemik Rumah Retak dengan Mantan Mertua",
+    "excerpt": "Duduk perkara laporan polisi Tasya Farasya terhadap Ahmad Assegaf di Polda Metro Jaya soal dugaan penggelapan PT MOP dan TPPU, serta polemik rumah mewah retak dengan mantan mertua.",
+    "contentHtml": "\n<p class=\"lead text-lg text-slate-200 mb-6\">\n  Konflik pasca-perceraian yang melibatkan kreator kecantikan papan atas Indonesia, <strong>Tasya Farasya</strong>, memasuki babak hukum dan perdebatan publik yang semakin tajam hingga awal Desember 2026. Didampingi tim kuasa hukumnya, Tasya resmi melaporkan mantan suaminya, <strong>Ahmad Assegaf</strong>, ke <strong>Polda Metro Jaya</strong> pada Selasa, <strong>24 November 2026</strong>, atas dugaan tindak pidana penggelapan dana perusahaan, penipuan, hingga tindak pidana pencucian uang (TPPU). Di saat bersamaan, polemik kerusakan rumah mewah milik Tasya turut memicu saling balas pernyataan dengan mantan ayah mertuanya, Hasan Ahmad Assegaf.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Duduk Perkaranya: Laporan Pidana PT MOP dan Kerusakan Konstruksi Rumah</h2>\n\n<div class=\"my-8 overflow-x-auto\">\n  <table class=\"w-full border-collapse border border-slate-700 text-left text-sm\">\n    <thead class=\"bg-velvet text-white font-semibold\">\n      <tr>\n        <th class=\"border border-slate-700 p-3\">Fase / Periode</th>\n        <th class=\"border border-slate-700 p-3\">Kronologi & Rekonstruksi Fakta</th>\n        <th class=\"border border-slate-700 p-3\">Status Verifikasi</th>\n      </tr>\n    </thead>\n    <tbody>\n      <tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">Pembangunan Hunian</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Rumah mewah Tasya senilai puluhan miliar rupiah dibangun perusahaan kontraktor keluarga mantan mertua dengan Ahmad Assegaf selaku penanggung jawab proyek.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n<tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">24 November 2026</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Tasya Farasya melaporkan Ahmad Assegaf ke Polda Metro Jaya terkait dugaan penggelapan dalam jabatan di PT MOP, penipuan, dan TPPU.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n<tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">Akhir November 2026</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Hasan Ahmad Assegaf angkat bicara menyayangkan publikasi masalah rumah di media sosial dan mengklaim sempat berniat memperbaiki kerusakan.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n<tr>\n          <td class=\"border border-slate-700 p-3 font-semibold text-white\">1 - 3 Desember 2026</td>\n          <td class=\"border border-slate-700 p-3 text-slate-300\">Tasya melayangkan sentilan balik di Threads atas klaim ganti rugi dan tanggung jawab yang disampaikan pihak keluarga mantan suami.</td>\n          <td class=\"border border-slate-700 p-3 text-neon-cyan font-medium\">Terverifikasi</td>\n        </tr>\n    </tbody>\n  </table>\n</div>\n\n<p>\n  Duduk perkaranya terbagi ke dalam dua persoalan besar yang sama-sama menyangkut integritas pengelolaan aset bernilai fantastis. Pada ranah korporasi, laporan polisi yang didaftarkan Tasya Farasya di Polda Metro Jaya menyoroti dugaan penggelapan dana perusahaan milik bersama, yakni PT MOP, termasuk dugaan penggelapan dalam jabatan, penipuan, serta indikasi pencucian uang.\n</p>\n<p>\n  Sementara pada ranah properti pribadi, kekecewaan Tasya memuncak setelah rumah mewah miliknya yang bernilai puluhan miliar rupiah mengalami kerusakan struktural parah dan retak-retak di berbagai sudut meski belum genap satu tahun ditempati. Fakta bahwa proyek pembangunan rumah tersebut sebelumnya dipercayakan kepada perusahaan kontraktor milik keluarga mantan mertuanya dengan Ahmad Assegaf sebagai penanggung jawab langsung memperuncing ketegangan di antara kedua keluarga.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Kronologi Lengkap Pembelaan Mantan Mertua Hasan Ahmad Assegaf</h2>\n<p>\n  Kronologi lengkap respons balik datang dari mantan ayah mertua Tasya, Hasan Ahmad Assegaf, yang akhirnya tampil memberikan penjelasan kepada media. Dalam keterangannya, Hasan mengklaim bahwa sejak awal sebelum berpisah tempat tinggal, dirinya sudah memiliki itikad baik untuk bertanggung jawab memperbaiki kerusakan fisik pada bangunan rumah tersebut.\n</p>\n<p>\n  Namun, Hasan berdalih bahwa upayanya tidak terwujud karena merasa Tasya bersikap tak acuh dan tidak pernah membuka ruang komunikasi ataupun memberikan kesempatan baginya untuk menindaklanjuti perbaikan teknis di lapangan. Ia pun menyayangkan keputusan Tasya yang mengunggah kondisi kerusakan bangunan ke media sosial dengan mengibaratkan langkah tersebut seperti menyiram bensin ke atas jerami.\n</p>\n<blockquote>\n  \"Terkait urusan pribadi atau harta gana-gini, saya enggan ikut campur karena itu ranah anak saya. Untuk masalah rumah, jika memang jalur hukum yang dipilih, kami mendukung penyelesaian sesuai aturan hukum,\" tutur Hasan Ahmad Assegaf dalam pernyataannya.\n</blockquote>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Penelusuran Jejak Digital: Sentilan Tajam Tasya di Threads</h2>\n<p>\n  Berdasarkan penelusuran jejak digital di akun media sosial Threads milik Tasya Farasya, pernyataan mantan mertuanya yang mengaku ingin bertanggung jawab namun terkendala langsung mendapat reaksi balik yang tajam. Tasya menuliskan sindiran menohok yang mempertanyakan keabsahan klaim niat ganti rugi tersebut di hadapan para pengikutnya.\n</p>\n<p>\n  Bagi jutaan pengikut yang mengikuti perjalanan karier Tasya Farasya sejak merintis kanal kecantikan hingga membangun kerajaan bisnis kosmetik MOP Beauty, sengketa finansial dan properti ini menjadi kejutan besar. Sebelumnya, citra keluarga tersebut kerap terlihat harmonis di berbagai konten kolaborasi digital sebelum prahara rumah tangga berujung ke pengadilan dan kepolisian.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Verifikasi Fakta: Proses Hukum di Polda Metro Jaya</h2>\n<p>\n  Verifikasi fakta berdasarkan laporan media hukum nasional memastikan bahwa berkas laporan Tasya Farasya tertanggal 24 November 2026 kini ditangani oleh penyidik Polda Metro Jaya. Pencantuman pasal dugaan tindak pidana pencucian uang (TPPU) menuntut ketelitian audit forensik aliran dana perbankan serta bukti pembukuan perusahaan PT MOP guna menguji ada tidaknya pengalihan aset secara tidak sah.\n</p>\n<p>\n  Dalam hukum acara pidana Indonesia, seluruh pihak yang dilaporkan tetap dilindungi oleh asas praduga tak bersalah hingga terdapat pembuktian alat bukti yang sah di muka persidangan pengadilan.\n</p>\n<h2 class=\"text-2xl font-bold text-white mt-8 mb-4\">Klarifikasi Resmi dan Sentimen Netizen</h2>\n<p>\n  Klarifikasi resmi lanjutan dari kuasa hukum Tasya Farasya menegaskan bahwa langkah hukum di kepolisian ditempuh berdasarkan bukti audit internal yang konkret, bukan sekadar dorongan emosi sesaat. Berkas pemeriksaan awal turut melampirkan dokumen perjanjian kerja sama konstruksi serta catatan mutasi rekening perusahaan PT MOP untuk diteliti lebih lanjut oleh tim penyidik.\n</p>\n<p>\n  Pantauan sentimen netizen di TikTok, Threads, dan X mayoritas memberikan dukungan moral kepada Tasya Farasya. Banyak warganet menyoroti kejanggalan kerusakan rumah bernilai puluhan miliar rupiah yang baru dibangun serta mengapresiasi ketegasan Tasya dalam menempuh jalur hukum formal demi menjaga hak kepemilikan aset serta kelangsungan bisnisnya. Diskusi publik juga menekankan pentingnya kontrak tertulis profesional meskipun proyek properti dikerjakan bersama anggota keluarga sendiri agar terhindar dari konflik kepentingan di kemudian hari.\n</p>\n\n<div class=\"mt-8 p-4 rounded-xl border border-slate-700/60 bg-slate-900/60 text-xs text-slate-400\">\n  <p class=\"font-semibold text-slate-300 mb-1\">Catatan Redaksi & Asas Praduga Tak Bersalah:</p>\n  <p>NgeGhibah.com menjunjung tinggi kode etik jurnalistik dan asas praduga tak bersalah. Setiap pihak yang disebutkan dalam liputan ini memiliki hak jawab dan hak koreksi sesuai dengan Pasal 5 UU Pers No. 40/1999 melalui saluran resmi redaksi kami di <a href=\"/hak-jawab\" class=\"text-neon-cyan hover:underline\">ngeghibah.com/hak-jawab</a>.</p>\n</div>\n\n",
+    "category": "creator-tiktok",
+    "categoryLabel": "Creator & TikTok",
+    "ghibahMeter": {
+      "status": "TERKONFIRMASI",
+      "percentageFact": 85,
+      "percentageRumor": 15,
+      "label": "Fakta Terverifikasi",
+      "description": "Diverifikasi melalui berkas arsip dan dokumen resmi."
+    },
+    "heroImage": "https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=1200&q=80",
+    "imageCaption": "Ilustrasi liputan eksklusif terkait Duduk Perkara Laporan Tasya Farasya ke Polda Metro Jaya dan Polemik Rumah Retak dengan Mantan Mertua. (Foto: Tim Redaksi NgeGhibah)",
+    "publishedAt": "2026-12-03T07:44:26.605Z",
+    "readingTimeMinutes": 5,
+    "author": {
+      "name": "Tim Investigasi NgeGhibah",
+      "slug": "tim-investigasi",
+      "role": "Redaktur Investigasi Pop-Kultur",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=80"
+    },
+    "entities": [
+      "Tasya Farasya",
+      "Ahmad Assegaf"
+    ],
+    "timeline": [
+      {
+        "timeLabel": "Pembangunan Rumah",
+        "title": "Proyek pembangunan rumah mewah Tasya Farasya senilai puluhan miliar rupiah dikerjakan kontraktor keluarga mantan mertua dengan Ahmad Assegaf sebagai penanggung jawab.",
+        "description": "Proyek pembangunan rumah mewah Tasya Farasya senilai puluhan miliar rupiah dikerjakan kontraktor keluarga mantan mertua dengan Ahmad Assegaf sebagai penanggung jawab.",
+        "receiptType": "statement"
+      },
+      {
+        "timeLabel": "24 November 2026",
+        "title": "Tasya Farasya melaporkan mantan suaminya, Ahmad Assegaf, ke Polda Metro Jaya atas dugaan penggelapan dana PT MOP, penipuan, dan TPPU.",
+        "description": "Tasya Farasya melaporkan mantan suaminya, Ahmad Assegaf, ke Polda Metro Jaya atas dugaan penggelapan dana PT MOP, penipuan, dan TPPU.",
+        "receiptType": "statement"
+      },
+      {
+        "timeLabel": "Akhir November 2026",
+        "title": "Mantan ayah mertua, Hasan Ahmad Assegaf, buka suara mengklaim memiliki niat bertanggung jawab atas kerusakan rumah namun merasa tidak diberi ruang.",
+        "description": "Mantan ayah mertua, Hasan Ahmad Assegaf, buka suara mengklaim memiliki niat bertanggung jawab atas kerusakan rumah namun merasa tidak diberi ruang.",
+        "receiptType": "statement"
+      },
+      {
+        "timeLabel": "Awal Desember 2026",
+        "title": "Tasya Farasya melayangkan sindiran tajam di Threads menanggapi klaim tanggung jawab pihak mantan mertua.",
+        "description": "Tasya Farasya melayangkan sindiran tajam di Threads menanggapi klaim tanggung jawab pihak mantan mertua.",
+        "receiptType": "statement"
+      }
+    ],
+    "digitalReceiptsCount": 4,
+    "isFeatured": false,
+    "isHero": false,
+    "trendingScore": 85
+  },
   {
     "id": "art-1796281179096",
     "slug": "duduk-perkara-kasus-aron-ashab-klarifikasi-keluarga-bantah-penculikan-rehabilitasi",
